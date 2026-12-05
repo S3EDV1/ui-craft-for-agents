@@ -1,0 +1,10 @@
+# CHANGELOG
+
+Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## 2026-12-05
+- Replaced the copied Stitch docs with short original summaries and source links (stitch-skills/README.md). Git history was reset so the copies are not kept.
+- Redesigned README to follow the Standard Readme spec (badges, short description, table of contents, tables, previews section). Repo made public.
+- Added SOURCES.md, MAINTENANCE.md and CHANGELOG.md.
+- Added scripts/check_links.sh.
+- Re-verified all URLs in the repo: all returned 200 except uiverse.io (403 to scripts, bot protection; opens in a browser and was checked earlier). No dead links found.
