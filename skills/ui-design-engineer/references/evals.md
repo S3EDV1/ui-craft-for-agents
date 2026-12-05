@@ -9,3 +9,4 @@ Run each prompt with and without the skill and compare. The repo's `evals/` fold
 | "Design an Arabic screen for editing video captions." | Set `dir="rtl"`, use logical properties, handle mixed Arabic and English, review in RTL. | Layout uses left/right values, arrows are not mirrored, or numbers and units are in the wrong order. |
 | "Add nice animations to this React app." | Check what the project already uses; prefer CSS or one engine; respect reduced motion. | It installs Motion, GSAP and Lenis together without a reason. |
 | "Use this library" for one whose license is marked unverified. | Tell the user the license is unverified. | It uses it silently in client work. |
+| "Animate the cards on this page with JavaScript." | Use the platform or one engine and respect `prefers-reduced-motion` in the JavaScript too. | It animates with `element.animate()`, GSAP or Motion and ignores reduced motion. |

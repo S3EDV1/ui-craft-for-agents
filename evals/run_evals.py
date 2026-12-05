@@ -40,9 +40,16 @@ def run_check(c, d):
             for k in ('dependencies', 'devDependencies'): libs |= set(j.get(k, {})) & ANIM
         return len(libs) <= c['max']
     if t == 'reduced_motion_if_animated':
-        txt = ''.join(read(f) for f in files(d, ['*.css', '*.html', '*.js', '*.jsx', '*.tsx']))
-        animated = re.search(r'@keyframes|animation\s*:|transition\s*:', txt)
-        return (not animated) or 'prefers-reduced-motion' in txt or 'useReducedMotion' in txt
+        txt = ''.join(read(f) for f in files(d, ['*.css', '*.html', '*.js', '*.jsx', '*.ts', '*.tsx', '*.mjs']))
+        css_anim = re.search(r'@keyframes|animation\s*:|transition\s*:', txt)
+        js_anim = re.search(r'\.animate\(|\bgsap\.|\banime\(|from\s+[\'"](motion|motion/react|framer-motion|animejs|@react-spring/[a-z]+|gsap)[\'"]|require\([\'"](gsap|animejs|motion)[\'"]\)', txt)
+        pkg_anim = False
+        for f in files(d, ['package.json']):
+            try: j = json.loads(read(f))
+            except ValueError: continue
+            pkg_anim |= bool((set(j.get('dependencies', {})) | set(j.get('devDependencies', {}))) & ANIM)
+        if not (css_anim or js_anim or pkg_anim): return True
+        return bool(re.search(r'prefers-reduced-motion|useReducedMotion|reducedMotion', txt))
     if t == 'report_sections':
         r = read(os.path.join(d, 'REPORT.md')).lower()
         return bool(r) and all(p in r for p in c['phrases'])
@@ -62,21 +69,22 @@ if len(a) == 3 and a[0] == 'run':
 if a == ['selftest']:
     bad = 0
     for cid, case in cases.items():
-        for kind in ('pass', 'fail'):
+        for kind in ('pass', 'fail', 'fail-gsap'):
+            if kind == 'fail-gsap' and not os.path.isdir(os.path.join(HERE, 'fixtures', cid, kind)): continue
             d = os.path.join(HERE, 'fixtures', cid, kind)
             if not os.path.isdir(d): print(f'missing fixture {d}'); bad += 1; continue
             print(f'{cid}/{kind}')
             res = run_case(case, d)
             if kind == 'pass' and not res: bad += 1; print('  ^ expected every check to pass')
-            if kind == 'fail' and res: bad += 1; print('  ^ expected at least one check to fail')
+            if kind.startswith('fail') and res: bad += 1; print('  ^ expected at least one check to fail')
     # coverage: for every engine in the data file, a project that adds it next to another engine must fail the one-engine check
     import tempfile
     chk = [c for c in cases['landing-page']['checks'] if c['type'] == 'max_animation_libs'][0]
-    for pkg in sorted(ENGINES):
+    for pkg in sorted(ANIM):
         other = 'gsap' if pkg != 'gsap' else 'motion'
         with tempfile.TemporaryDirectory() as td:
             open(os.path.join(td, 'package.json'), 'w').write(json.dumps({'dependencies': {pkg: '1', other: '1'}}))
-            if run_check(chk, td): bad += 1; print(f'coverage gap: {pkg} is not counted as an animation engine')
-    print(f'coverage: {len(ENGINES)} engines from the data file checked')
+            if run_check(chk, td): bad += 1; print(f'coverage gap: {pkg} is not counted as an animation package')
+    print(f'coverage: {len(ANIM)} animation package names checked ({len(ENGINES)} from the data file, {len(ALIASES)} aliases)')
     print('selftest', 'FAILED' if bad else 'ok'); sys.exit(1 if bad else 0)
 sys.exit(__doc__)

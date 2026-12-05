@@ -15,7 +15,7 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/S3EDV1/ui-design-toolkit"></a>
   <a href="https://github.com/S3EDV1/ui-design-toolkit/releases"><img alt="Release" src="https://img.shields.io/github/v/release/S3EDV1/ui-design-toolkit?label=release"></a>
   <a href="https://github.com/S3EDV1/ui-design-toolkit/actions/workflows/link-check.yml"><img alt="Sources status" src="https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-design-toolkit/link-check.yml?branch=main&label=sources%20links"></a>
-  <a href="https://github.com/S3EDV1/ui-design-toolkit/commits/main"><img alt="Last updated" src="https://img.shields.io/github/last-commit/S3EDV1/ui-design-toolkit?label=last%20updated"></a>
+  <a href="CHANGELOG.md"><img alt="Last updated" src="https://img.shields.io/github/last-commit/S3EDV1/ui-design-toolkit?label=last%20updated"></a>
 </p>
 
 <p align="center">

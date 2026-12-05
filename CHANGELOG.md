@@ -2,6 +2,12 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (review round 4)
+- Evals: the reduced-motion check now also detects JavaScript animation (`element.animate()`, GSAP, Motion, anime.js, React Spring imports and animation packages in `package.json`), and a new `js-animation` case has pass and fail fixtures. The selftest coverage now covers every name the one-engine check counts (the data file plus the aliases), not only the data file.
+- `check_skill.py` validates the structure of `data/sources.json`: every measured size needs a source and a date, and sizes must be sane (0 < gzip <= min).
+- Link check: the "last updated" badge now links to CHANGELOG.md, because GitHub answered the commits page with HTTP 429 to the Actions runner and failed the run. `check_links.sh` now retries up to 3 times and waits longer on 429.
+- The README claim that mobile has no copy-paste component kits was already removed in the README redesign. No such claim remains.
+
 ## 2026-12-05 (README redesign)
 - New README: original light and dark SVG banner (`assets/`) served through `<picture>`, one badge row (validation, license, release, sources links, last updated), a quick-nav row, a short overview, a clickable table of the 4 example images, a reference categories table, a short agent usage section and a sources and maintenance section. The old Standard Readme layout and its badge were dropped.
 - Split the workflow in two: `validation.yml` (skill, generated files, evals) and `link-check.yml` (links, weekly). Each has its own badge.

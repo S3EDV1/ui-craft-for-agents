@@ -14,10 +14,11 @@ urls=$(find . -name '*.md' -not -path './.git/*' -print0 | xargs -0 cat \
 check_one() {
   u="$1"
   code=000
-  for try in 1 2; do
+  for try in 1 2 3; do
     code=$(curl -s -o /dev/null -L -m 25 -A "Mozilla/5.0 (link-check)" -w "%{http_code}" "$u")
     case "$code" in 2*) break;; esac
-    sleep 1
+    # 429 means rate limited, not broken: wait longer and try again
+    if [ "$code" = 429 ]; then sleep $((try * 8)); else sleep 1; fi
   done
   echo "$code $u"
 }

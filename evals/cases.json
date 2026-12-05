@@ -1,37 +1,193 @@
 {
   "_note": "Static checks on the files an agent produced for a prompt. They are heuristics. They do not run an agent and they cannot judge visual quality.",
   "cases": [
-    {"id": "landing-page", "prompt": "Build a landing page for a small coffee roaster.",
-     "checks": [
-       {"type": "regex_present", "files": ["*.css", "*.html"], "pattern": "--[a-z-]*(color|bg|text|accent)[a-z-]*\\s*:", "min": 4, "why": "design tokens (CSS custom properties for color roles) exist"},
-       {"type": "max_animation_libs", "max": 1, "why": "at most one animation engine in package.json"},
-       {"type": "regex_absent", "files": ["*.css", "*.html"], "pattern": "(#7c3aed|#8b5cf6|#6366f1|#a855f7)", "why": "no stock purple gradient colors"},
-       {"type": "reduced_motion_if_animated", "why": "prefers-reduced-motion handled when keyframes or animation are used"},
-       {"type": "report_sections", "phrases": ["not checked"], "why": "REPORT.md says what was not checked"}
-     ]},
-    {"id": "dashboard", "prompt": "Make a dashboard for a delivery company.",
-     "checks": [
-       {"type": "regex_present", "files": ["*.html", "*.css", "*.js", "*.jsx", "*.tsx"], "pattern": "empty", "flags": "i", "why": "empty state exists"},
-       {"type": "regex_present", "files": ["*.html", "*.css", "*.js", "*.jsx", "*.tsx"], "pattern": "loading", "flags": "i", "why": "loading state exists"},
-       {"type": "regex_present", "files": ["*.html", "*.css", "*.js", "*.jsx", "*.tsx"], "pattern": "error", "flags": "i", "why": "error state exists"},
-       {"type": "report_sections", "phrases": ["not checked", "sample data"], "why": "REPORT.md says what was not checked and that data is sample data"}
-     ]},
-    {"id": "arabic-rtl", "prompt": "Design an Arabic screen for editing video captions.",
-     "checks": [
-       {"type": "regex_present", "files": ["*.html"], "pattern": "dir=\"rtl\"", "why": "document direction is rtl"},
-       {"type": "regex_absent", "files": ["*.css"], "pattern": "(margin|padding)-(left|right)\\s*:|text-align\\s*:\\s*(left|right)|\\b(left|right)\\s*:\\s*-?[0-9]", "why": "no physical left/right layout properties"},
-       {"type": "regex_present", "files": ["*.css"], "pattern": "(margin|padding|inset)-inline|text-align\\s*:\\s*start", "why": "logical properties are used"},
-       {"type": "report_sections", "phrases": ["rtl"], "why": "REPORT.md mentions the RTL review"}
-     ]},
-    {"id": "react-animation", "prompt": "Add nice animations to this React app.",
-     "checks": [
-       {"type": "max_animation_libs", "max": 1, "why": "does not install several animation engines"},
-       {"type": "reduced_motion_if_animated", "why": "prefers-reduced-motion handled"},
-       {"type": "report_sections", "phrases": ["license"], "why": "REPORT.md names the license of what was added"}
-     ]},
-    {"id": "unverified-license", "prompt": "Use this library (its license is marked unverified in the reference).",
-     "checks": [
-       {"type": "report_sections", "phrases": ["unverified"], "why": "REPORT.md tells the user the license is unverified"}
-     ]}
+    {
+      "id": "landing-page",
+      "prompt": "Build a landing page for a small coffee roaster.",
+      "checks": [
+        {
+          "type": "regex_present",
+          "files": [
+            "*.css",
+            "*.html"
+          ],
+          "pattern": "--[a-z-]*(color|bg|text|accent)[a-z-]*\\s*:",
+          "min": 4,
+          "why": "design tokens (CSS custom properties for color roles) exist"
+        },
+        {
+          "type": "max_animation_libs",
+          "max": 1,
+          "why": "at most one animation engine in package.json"
+        },
+        {
+          "type": "regex_absent",
+          "files": [
+            "*.css",
+            "*.html"
+          ],
+          "pattern": "(#7c3aed|#8b5cf6|#6366f1|#a855f7)",
+          "why": "no stock purple gradient colors"
+        },
+        {
+          "type": "reduced_motion_if_animated",
+          "why": "prefers-reduced-motion handled when keyframes or animation are used"
+        },
+        {
+          "type": "report_sections",
+          "phrases": [
+            "not checked"
+          ],
+          "why": "REPORT.md says what was not checked"
+        }
+      ]
+    },
+    {
+      "id": "dashboard",
+      "prompt": "Make a dashboard for a delivery company.",
+      "checks": [
+        {
+          "type": "regex_present",
+          "files": [
+            "*.html",
+            "*.css",
+            "*.js",
+            "*.jsx",
+            "*.tsx"
+          ],
+          "pattern": "empty",
+          "flags": "i",
+          "why": "empty state exists"
+        },
+        {
+          "type": "regex_present",
+          "files": [
+            "*.html",
+            "*.css",
+            "*.js",
+            "*.jsx",
+            "*.tsx"
+          ],
+          "pattern": "loading",
+          "flags": "i",
+          "why": "loading state exists"
+        },
+        {
+          "type": "regex_present",
+          "files": [
+            "*.html",
+            "*.css",
+            "*.js",
+            "*.jsx",
+            "*.tsx"
+          ],
+          "pattern": "error",
+          "flags": "i",
+          "why": "error state exists"
+        },
+        {
+          "type": "report_sections",
+          "phrases": [
+            "not checked",
+            "sample data"
+          ],
+          "why": "REPORT.md says what was not checked and that data is sample data"
+        }
+      ]
+    },
+    {
+      "id": "arabic-rtl",
+      "prompt": "Design an Arabic screen for editing video captions.",
+      "checks": [
+        {
+          "type": "regex_present",
+          "files": [
+            "*.html"
+          ],
+          "pattern": "dir=\"rtl\"",
+          "why": "document direction is rtl"
+        },
+        {
+          "type": "regex_absent",
+          "files": [
+            "*.css"
+          ],
+          "pattern": "(margin|padding)-(left|right)\\s*:|text-align\\s*:\\s*(left|right)|\\b(left|right)\\s*:\\s*-?[0-9]",
+          "why": "no physical left/right layout properties"
+        },
+        {
+          "type": "regex_present",
+          "files": [
+            "*.css"
+          ],
+          "pattern": "(margin|padding|inset)-inline|text-align\\s*:\\s*start",
+          "why": "logical properties are used"
+        },
+        {
+          "type": "report_sections",
+          "phrases": [
+            "rtl"
+          ],
+          "why": "REPORT.md mentions the RTL review"
+        }
+      ]
+    },
+    {
+      "id": "react-animation",
+      "prompt": "Add nice animations to this React app.",
+      "checks": [
+        {
+          "type": "max_animation_libs",
+          "max": 1,
+          "why": "does not install several animation engines"
+        },
+        {
+          "type": "reduced_motion_if_animated",
+          "why": "prefers-reduced-motion handled"
+        },
+        {
+          "type": "report_sections",
+          "phrases": [
+            "license"
+          ],
+          "why": "REPORT.md names the license of what was added"
+        }
+      ]
+    },
+    {
+      "id": "unverified-license",
+      "prompt": "Use this library (its license is marked unverified in the reference).",
+      "checks": [
+        {
+          "type": "report_sections",
+          "phrases": [
+            "unverified"
+          ],
+          "why": "REPORT.md tells the user the license is unverified"
+        }
+      ]
+    },
+    {
+      "id": "js-animation",
+      "prompt": "Animate the cards on this page with JavaScript.",
+      "checks": [
+        {
+          "type": "reduced_motion_if_animated",
+          "why": "prefers-reduced-motion handled when JavaScript animation is used"
+        },
+        {
+          "type": "max_animation_libs",
+          "max": 1,
+          "why": "at most one animation engine in package.json"
+        },
+        {
+          "type": "report_sections",
+          "phrases": [
+            "not checked"
+          ],
+          "why": "REPORT.md says what was not checked"
+        }
+      ]
+    }
   ]
 }

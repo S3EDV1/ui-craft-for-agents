@@ -65,6 +65,19 @@ mt = open(f'{SK}/references/motion-engines.md', encoding='utf-8').read()
 for lib in data['motion']:
     if lib['urls'] and lib['urls'][0].rstrip('/') not in mt: err(f"data file lists {lib['name']} but its URL {lib['urls'][0]} is not in motion-engines.md")
 
+# 4b. data file structure
+for lib in data['motion']:
+    n = lib.get('npm')
+    if not n or 'version' not in n: continue
+    nm = lib['name']
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(n.get('published', ''))): err(f'{nm}: published must be YYYY-MM-DD')
+    if not isinstance(n.get('runtime_deps'), int) or n['runtime_deps'] < 0: err(f'{nm}: runtime_deps must be a non-negative integer')
+    if 'min_kb' in n or 'gzip_kb' in n:
+        if not n.get('size_source') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(n.get('size_checked', ''))): err(f'{nm}: measured size needs size_source and size_checked')
+        mk, gk = n.get('min_kb'), n.get('gzip_kb')
+        if not (isinstance(mk, (int, float)) and isinstance(gk, (int, float)) and 0 < gk <= mk): err(f'{nm}: sizes must satisfy 0 < gzip_kb <= min_kb')
+    elif n.get('size_source') or n.get('size_checked'): err(f'{nm}: size source given without a size')
+
 # 5. README: last-review date matches the data file, in-page anchors exist
 rd = open('README.md', encoding='utf-8').read()
 mm = re.search(r'Last review: (\d{4}-\d{2}-\d{2})', rd)
