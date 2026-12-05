@@ -29,3 +29,10 @@ List each problem with the screen and what is wrong. Fix. Take new screenshots. 
 ## Report
 
 Say which sizes and screens you looked at, which checks you ran with a tool (for example a contrast checker), and what you did not check.
+
+## Related references
+
+- [design-system.md](design-system.md): tokens, contrast, scales, states
+- [rtl-arabic.md](rtl-arabic.md): Arabic and RTL checklist
+- [evals.md](evals.md): acceptance prompts
+- [SKILL.md](../SKILL.md): the workflow these references belong to

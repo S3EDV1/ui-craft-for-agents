@@ -26,3 +26,10 @@ List the components you need (button, input, card, list row, tab bar, dialog, to
 - Use a clear grid and a consistent page margin per breakpoint.
 - Group related things with spacing, not only with boxes and lines.
 - One primary action per screen.
+
+## Related references
+
+- [visual-review.md](visual-review.md): check a UI from real screenshots
+- [rtl-arabic.md](rtl-arabic.md): Arabic and RTL checklist
+- [library-choice.md](library-choice.md): how to choose a library
+- [SKILL.md](../SKILL.md): the workflow these references belong to

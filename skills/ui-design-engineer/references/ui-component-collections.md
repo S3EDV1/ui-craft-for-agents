@@ -104,3 +104,10 @@ Motion engines for React Native (Reanimated, Skia) were covered separately.
 - **Attribution, redistribution, SaaS limits:** if a row does not mention one of these, that means it was not checked, not that it is allowed.
 - **Last verified:** 2026-12-05 for the rows that cite a LICENSE file or GitHub's license field. Other rows came from vendor pages on 2026-12-05 and were not re-read in the latest pass.
 - This is not legal advice. For client work, read the license text yourself.
+
+## Related references
+
+- [library-choice.md](library-choice.md): how to choose a library
+- [motion-engines.md](motion-engines.md): animation engines, licenses and compatibility table
+- [design-system.md](design-system.md): tokens, contrast, scales, states
+- [SKILL.md](../SKILL.md): the workflow these references belong to

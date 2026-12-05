@@ -80,7 +80,7 @@ for lib in data['motion']:
 
 # 5. README: last-review date matches the data file, in-page anchors exist
 rd = open('README.md', encoding='utf-8').read()
-mm = re.search(r'Last review: (\d{4}-\d{2}-\d{2})', rd)
+mm = re.search(r'Last review(?:ed)?(?::| \|) (\d{4}-\d{2}-\d{2})', rd)
 if not mm or mm.group(1) != data['checked']: err(f"README 'Last review' date ({mm.group(1) if mm else 'missing'}) does not match data file ({data['checked']})")
 heads = {re.sub(r'[^a-z0-9 -]', '', h.lower()).strip().replace(' ', '-') for h in re.findall(r'^#+ (.+)$', rd, re.M)}
 for a in re.findall(r'href="#([^"]+)"', rd):
@@ -89,3 +89,12 @@ for a in re.findall(r'href="#([^"]+)"', rd):
 if errors:
     print('FAILED'); [print(' -', e) for e in errors]; sys.exit(1)
 print('skill checks passed')
+
+# 6. blob/main links in README.md and llms.txt point to files that exist; no /tree/ or /raw/ links
+import os
+BLOB = 'https://github.com/S3EDV1/ui-design-toolkit/blob/main/'
+for f in ('README.md', 'llms.txt'):
+    s = open(f, encoding='utf-8').read()
+    for u in re.findall(r'https://github\.com/S3EDV1/ui-design-toolkit/(?:blob/main|tree|raw)[^\s)>"]*', s):
+        if not u.startswith(BLOB): err(f'{f}: internal link must use blob/main: {u}'); continue
+        if not os.path.isfile(u[len(BLOB):].split('#')[0]): err(f'{f}: blob/main link target missing: {u}')

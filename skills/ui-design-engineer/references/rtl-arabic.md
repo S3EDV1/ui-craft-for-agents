@@ -31,3 +31,10 @@ Read before writing layout code for an Arabic or other right-to-left UI.
 ## Test list
 
 Screenshot each screen in RTL and look at: layout order, icon direction, mixed Arabic and English strings, numbers and dates, truncated text, a form with an error, safe areas on phones.
+
+## Related references
+
+- [design-system.md](design-system.md): tokens, contrast, scales, states
+- [visual-review.md](visual-review.md): check a UI from real screenshots
+- [library-choice.md](library-choice.md): how to choose a library
+- [SKILL.md](../SKILL.md): the workflow these references belong to

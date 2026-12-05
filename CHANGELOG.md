@@ -2,6 +2,11 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (SEO and GEO batch)
+- GitHub description and topics set. README: real H1, plain intro, descriptive H2 sections, a project facts table, an eight-question FAQ and a tested install command (`npx skills add`, tested into Claude Code only). Added the example-designs provenance line.
+- New `llms.txt` with facts, links to all reference files and a scope and limitations list. Internal file links use `blob/main`. Reference files end with a "Related references" list (relative links, so the skill folder stays self-contained).
+- `check_skill.py` checks that `blob/main` links in README.md and llms.txt point to existing files; `check_links.sh` skips them and also reads llms.txt.
+
 ## 2026-12-05 (showcase grid)
 - The README showcase now uses thumbnails of the same size (`assets/showcase/`, built by `scripts/make_showcase_thumbs.sh`), so the 2x2 grid is even. Each thumbnail still opens the unchanged full-size image in `skills/ui-design-engineer/assets/examples/`.
 

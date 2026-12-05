@@ -47,3 +47,10 @@ Install commands change, so read the install section of the repo README. Verifie
 Link note: links to stitch.withgoogle.com/docs/skills/... redirect to stitch.google.com/docs/skills/... (checked 2026-12-05), so the stitch.google.com URLs used here are the final ones.
 
 Skills source repo: https://github.com/google-labs-code/stitch-skills . Taste skill by Leon Lin: https://github.com/Leonxlnx/taste-skill
+
+## Related references
+
+- [design-system.md](design-system.md): tokens, contrast, scales, states
+- [library-choice.md](library-choice.md): how to choose a library
+- [visual-review.md](visual-review.md): check a UI from real screenshots
+- [SKILL.md](../SKILL.md): the workflow these references belong to

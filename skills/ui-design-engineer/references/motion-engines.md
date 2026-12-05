@@ -114,3 +114,10 @@ Pick one engine per job and add another only when the project needs it. Combinin
 - React web app: Motion for component animation. Add GSAP only for complex timelines or scroll sequences. Add Lenis only if smooth scrolling is a design requirement and you have tested keyboard and anchor behavior.
 - Vector or illustrated animation: Rive (interactive) or Lottie (playback only). 3D: three.js or React Three Fiber, only when 3D is the point.
 - Mobile app (React Native): Reanimated + Gesture Handler. Rive or Lottie for vector animation, Skia for custom effects.
+
+## Related references
+
+- [library-choice.md](library-choice.md): how to choose a library
+- [ui-component-collections.md](ui-component-collections.md): free component collections and license limits
+- [visual-review.md](visual-review.md): check a UI from real screenshots
+- [SKILL.md](../SKILL.md): the workflow these references belong to

@@ -1,0 +1,49 @@
+# UI Design Toolkit for AI Coding Agents
+
+> An open-source UI design Agent Skill for AI coding agents: a design workflow, React and Tailwind component references, motion-library guidance, and Arabic/RTL UI checks.
+
+## Project facts
+
+- Name: UI Design Toolkit
+- Type: Agent Skill (Agent Skills format) with reference files and a data file
+- Skill name: ui-design-engineer
+- Format: SKILL.md plus references/, data/ and assets/ in one self-contained folder
+- Audience: AI coding agents and the developers who use them
+- License: MIT for the original text, scripts, skill files and example images. Third-party libraries keep their own licenses.
+- Last reviewed: 2026-12-05
+- Install: `npx skills add S3EDV1/ui-design-toolkit --skill ui-design-engineer` (tested into Claude Code only), or copy skills/ui-design-engineer/ by hand
+
+## Start here
+
+- [README](https://github.com/S3EDV1/ui-design-toolkit/blob/main/README.md): what it is, install, FAQ
+- [SKILL.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/SKILL.md): the workflow an agent follows, step by step
+
+## Reference files
+
+- [Library choice](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/library-choice.md): how to choose an animation or component library
+- [Motion and animation libraries](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/motion-engines.md): engines by job, licenses, compatibility table (versions, peer ranges, dependencies, size)
+- [UI component collections](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/ui-component-collections.md): free copy-paste React and Tailwind collections, CSS effects, loaders, animated icons, with license limits
+- [Design system basics](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/design-system.md): tokens, contrast, type and spacing scales, states
+- [Visual review checklist](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/visual-review.md): how to check a UI from real screenshots
+- [Arabic and RTL checklist](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/rtl-arabic.md): direction, logical properties, mixed text, mirrored icons
+- [Google Stitch skills summary](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/stitch-skills.md): original summaries of Stitch's agent skills with links to the official pages
+- [Acceptance prompts](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/evals.md): prompts and pass criteria for testing the skill
+
+## Data, sources and maintenance
+
+- [sources.json](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/data/sources.json): the data file that SOURCES.md and the generated tables are built from
+- [SOURCES.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/SOURCES.md): every source URL
+- [MAINTENANCE.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/MAINTENANCE.md): what is automated and what is reviewed by hand
+- [Evals](https://github.com/S3EDV1/ui-design-toolkit/blob/main/evals/README.md): static checks on files an agent produced, with fixtures
+- [CHANGELOG.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/CHANGELOG.md): dated history
+
+## Scope and limitations
+
+- Not a component package, not an MCP server, not a hosted design builder.
+- Does not ship component code. It points to third-party collections and states their licenses.
+- Not everything is MIT: only the original content. React Bits and Animate UI, for example, are MIT with a Commons Clause condition.
+- SSR support and Tailwind compatibility of the libraries are not recorded.
+- No React Native component kit list. React Native animation libraries are listed.
+- The evals are static checks. They do not run an agent, and no agent results are stored.
+- Install was tested only for the Claude Code target. How well a specific agent follows the skill has not been tested.
+- A license in a table is the npm field only. Each project's LICENSE file decides.
