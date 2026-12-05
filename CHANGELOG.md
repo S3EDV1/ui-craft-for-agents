@@ -2,6 +2,10 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (review round 5b fixes)
+- Wording fixes from the round 5b review: SKILL.md compatibility no longer claims it works in any agent; the README no longer calls the information trustworthy and states what CI does and does not check; the install section says only the Claude Code target was tested and the interactive flow was not; the example images are described as illustrative UI designs; the MIT statement covers the original text, scripts and skill files, and third-party libraries and linked resources keep their own licenses.
+- `check_skill.py` also validates the npm version format (x.y.z), the published date and that `runtime_deps` is an integer, in the full data-file check.
+
 ## 2026-12-05 (review round 5a fixes)
 - Evals: the reduced-motion check now also detects hand-written `requestAnimationFrame` animation loops. New fixtures `js-animation/fail-raf` (no reduced-motion handling, must fail) and `js-animation/pass-raf` (handles it, must pass). The selftest now runs every `fail-*` and `pass-*` fixture folder.
 - `check_skill.py` now validates every record type in `data/sources.json`: motion and component records (names unique, URLs, required text), npm records, Stitch pages, skills, community and conventions entries. The check also reports problems in the README and llms.txt `blob/main` link check, which had been placed after the exit point and never ran; it runs now. The new validation found one record with no URL (tw-animate-css), now filled with its repository URL that was already cited in the references.

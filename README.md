@@ -33,7 +33,7 @@ It comes with reference files for React and Tailwind component collections, anim
 
 AI-built interfaces tend to look the same. This repo is a reference for avoiding that, written to be read by a person or a coding agent before a UI task starts.
 
-An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/SKILL.md). The skill gives it a workflow (direction, tokens, library choice, build, visual review, honest report) and points to the reference files only when a step needs them. The information is trustworthy because every source is listed in [SOURCES.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/SOURCES.md), the tables are built from one data file, and CI checks the layout, the generated files and every link.
+An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/SKILL.md). The skill gives it a workflow (direction, tokens, library choice, build, visual review, honest report) and points to the reference files only when a step needs them. Sources are listed in [SOURCES.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/SOURCES.md). Reference tables are generated from one data file, and CI checks file structure, generated content consistency, and links. Source accuracy and library changes still require periodic manual verification.
 
 - A self-contained skill: copy one folder and everything it refers to comes with it.
 - Licenses are read from each project and noted with their conditions, including code vs asset differences.
@@ -51,7 +51,7 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 | Skill name | `ui-design-engineer` |
 | Format | `SKILL.md` plus `references/`, `data/` and `assets/` in one folder |
 | Audience | AI coding agents, and the developers who use them |
-| License | MIT for the original text, scripts, skill files and example images. Third-party libraries keep their own licenses. |
+| License | MIT for the original text, scripts and skill files. Third-party libraries and linked resources keep their own licenses. |
 | Last reviewed | 2026-12-05 |
 
 ### Contents
@@ -71,13 +71,19 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 
 ## Install
 
-For coding agents that support the open Agent Skills format, one command copies the skill into your project:
+For an interactive install, run:
 
 ```bash
 npx skills add S3EDV1/ui-design-toolkit --skill ui-design-engineer
 ```
 
-It asks which agents to link the skill to. To skip the prompts, name the agent: `npx skills add S3EDV1/ui-design-toolkit --skill ui-design-engineer -a claude-code -y --copy`. Tested on 2026-12-05 with the `skills` CLI: it cloned this repo, found the one skill, and copied the full folder (SKILL.md, references, data and example images) to `.claude/skills/ui-design-engineer`. Only the Claude Code target was tested.
+The interactive flow has not been tested. To skip the prompts and target Claude Code, use:
+
+```bash
+npx skills add S3EDV1/ui-design-toolkit --skill ui-design-engineer -a claude-code -y --copy
+```
+
+Tested on 2026-12-05 with the skills CLI for the Claude Code target only: the repo was cloned, the skill was discovered, and the full skill folder was copied to `.claude/skills/ui-design-engineer`. Other agent targets have not been tested.
 
 To install by hand, copy `skills/ui-design-engineer/` to where your agent loads skills from. The location depends on the agent. The folder is self-contained, and CI checks that every path in it resolves inside it.
 
@@ -90,7 +96,7 @@ How an agent should use it:
 
 ## Example UI designs
 
-Four example designs that show what can be built with this repo. Click an image to open it full size.
+Four illustrative UI designs. Click an image to open it full size.
 
 <table>
   <tr>
@@ -158,7 +164,7 @@ Yes, as a checklist and a review step. It is not a translation or localization t
 Partly. The motion references list React Native animation libraries (Reanimated, Gesture Handler, Skia and others) with their peer ranges, and the Stitch summary includes the react-native skill. There is no list of React Native component kits.
 
 **Is everything MIT?**
-No. The original text, scripts, skill files and example images are MIT. The third-party libraries and sites it links to keep their own licenses, and some add conditions. React Bits and Animate UI, for example, are MIT with a Commons Clause condition.
+No. The original text, scripts and skill files are MIT. Third-party libraries and linked resources keep their own licenses, and some add conditions. React Bits and Animate UI, for example, are MIT with a Commons Clause condition.
 
 **Does it guarantee good designs?**
 No. It gives an agent a process and checks. The evals are static checks on files an agent produced, they do not run an agent, and no agent results are stored here.
@@ -169,7 +175,7 @@ No. It gives an agent a process and checks. The evals are static checks on files
 
 Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/MAINTENANCE.md). History: [CHANGELOG.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/CHANGELOG.md).
 
-**License.** The original text, scripts, skill files and example images are under the [MIT License](https://github.com/S3EDV1/ui-design-toolkit/blob/main/LICENSE). The third-party libraries and sites this repo links to keep their own licenses. Stitch is a Google product, and the taste skill is by Leon Lin.
+**License.** The original text, scripts and skill files are under the [MIT License](https://github.com/S3EDV1/ui-design-toolkit/blob/main/LICENSE). The third-party libraries and sites this repo links to keep their own licenses. Stitch is a Google product, and the taste skill is by Leon Lin.
 
 **Contributing.** Suggestions are welcome as issues. A library belongs here if it is free for commercial use, actively maintained, and has an official site or repo.
 

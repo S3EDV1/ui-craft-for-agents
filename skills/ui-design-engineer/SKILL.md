@@ -2,7 +2,7 @@
 name: ui-design-engineer
 description: Builds and reviews user interfaces so they look designed, not generated. Use when asked to create or improve a web or mobile UI, screens, a landing page, a dashboard or an Arabic/RTL interface, or when choosing animation or component libraries for one. Covers design direction, design tokens, library choice, build, visual review and an honest test report.
 license: MIT
-compatibility: Works in any coding agent that reads Agent Skills. Visual review needs a way to run the app and take screenshots (headless browser or simulator).
+compatibility: Designed for coding agents that support the open Agent Skills format. Installation and agent behavior have not been verified across all compatible clients. Visual review needs a way to run the app and take screenshots (headless browser or simulator).
 metadata:
   repo: https://github.com/S3EDV1/ui-design-toolkit
   version: "1.0"
@@ -57,7 +57,7 @@ Never say a check passed if you did not run it.
 
 ## Examples to compare against
 
-`assets/examples/` holds four example designs (`assets/examples/design-1.png` to `assets/examples/design-4.png`). They show what can be built with this toolkit. Look at them for level of finish. Do not copy them.
+`assets/examples/` holds four example designs (`assets/examples/design-1.png` to `assets/examples/design-4.png`). They are illustrative UI designs. Look at them for level of finish. Do not copy them.
 
 ## Acceptance prompts
 

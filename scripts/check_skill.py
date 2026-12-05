@@ -118,6 +118,9 @@ for key in ('motion', 'components'):
             elif 'version' in n:
                 for k in ('version', 'license_field'):
                     if not isinstance(n.get(k), str) or not n[k]: err(f'{w}: npm.{k} must be a non-empty string')
+                if not re.fullmatch(r'\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?', str(n.get('version'))): err(f"{w}: npm.version must look like 1.2.3")
+                if not re.fullmatch(D, str(n.get('published', ''))): err(f'{w}: npm.published must be YYYY-MM-DD')
+                if not isinstance(n.get('runtime_deps'), int) or isinstance(n.get('runtime_deps'), bool) or n['runtime_deps'] < 0: err(f'{w}: npm.runtime_deps must be a non-negative integer')
                 for k in ('peer_react', 'peer_react_native'):
                     if k not in n or not (n[k] is None or isinstance(n[k], str)): err(f'{w}: npm.{k} must be a string or null')
                 if not isinstance(n.get('unpacked_kb'), (int, float)) or n['unpacked_kb'] <= 0: err(f'{w}: npm.unpacked_kb must be a positive number')
