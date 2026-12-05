@@ -4,7 +4,7 @@ description: Builds and reviews user interfaces so they look designed, not gener
 license: MIT
 compatibility: Designed for coding agents that support the open Agent Skills format. Installation and agent behavior have not been verified across all compatible clients. Visual review needs a way to run the app and take screenshots (headless browser or simulator).
 metadata:
-  repo: https://github.com/S3EDV1/ui-design-toolkit
+  repo: https://github.com/S3EDV1/ui-craft-for-agents
   version: "1.0"
 ---
 

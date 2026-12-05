@@ -11,7 +11,7 @@ ALLOW=scripts/link-allowlist.txt
 # Links to this repo's own files (blob/main) are checked as local paths by check_skill.py,
 # because a new file does not exist on GitHub until it is pushed.
 urls=$( (find . -name '*.md' -not -path './.git/*' -print0 | xargs -0 cat; cat llms.txt) \
-  | grep -v -E 'github\.com/S3EDV1/ui-design-toolkit/blob/main/' \
+  | grep -v -E 'github\.com/S3EDV1/ui-craft-for-agents/blob/main/' \
   | grep -oE 'https?://[^][ )>"`<]+' | sed -E 's/[.,;:*]+$//' | grep -v -E 'localhost|127\.0\.0\.1' | sort -u)
 
 check_one() {

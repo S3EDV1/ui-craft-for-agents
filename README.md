@@ -11,11 +11,11 @@ An open-source Agent Skill that gives AI coding agents a design workflow, librar
 It comes with reference files for React and Tailwind component collections, animation and motion libraries, Arabic and RTL interfaces, and Google Stitch's agent skills.
 
 <p align="center">
-  <a href="https://github.com/S3EDV1/ui-design-toolkit/actions/workflows/validation.yml"><img alt="Validation" src="https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-design-toolkit/validation.yml?branch=main&label=validation"></a>
-  <a href="https://github.com/S3EDV1/ui-design-toolkit/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/S3EDV1/ui-design-toolkit"></a>
-  <a href="https://github.com/S3EDV1/ui-design-toolkit/releases"><img alt="Release" src="https://img.shields.io/github/v/release/S3EDV1/ui-design-toolkit?label=release"></a>
-  <a href="https://github.com/S3EDV1/ui-design-toolkit/actions/workflows/link-check.yml"><img alt="Sources status" src="https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-design-toolkit/link-check.yml?branch=main&label=sources%20links"></a>
-  <a href="https://github.com/S3EDV1/ui-design-toolkit/blob/main/CHANGELOG.md"><img alt="Last updated" src="https://img.shields.io/github/last-commit/S3EDV1/ui-design-toolkit?label=last%20updated"></a>
+  <a href="https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml"><img alt="Validation" src="https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?branch=main&label=validation"></a>
+  <a href="https://github.com/S3EDV1/ui-craft-for-agents/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents"></a>
+  <a href="https://github.com/S3EDV1/ui-craft-for-agents/releases"><img alt="Release" src="https://img.shields.io/github/v/release/S3EDV1/ui-craft-for-agents?label=release"></a>
+  <a href="https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/link-check.yml"><img alt="Sources status" src="https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?branch=main&label=sources%20links"></a>
+  <a href="https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md"><img alt="Last updated" src="https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?label=last%20updated"></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ It comes with reference files for React and Tailwind component collections, anim
 
 AI-built interfaces tend to look the same. This repo is a reference for avoiding that, written to be read by a person or a coding agent before a UI task starts.
 
-An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/SKILL.md). The skill gives it a workflow (direction, tokens, library choice, build, visual review, honest report) and points to the reference files only when a step needs them. Sources are listed in [SOURCES.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/SOURCES.md). Reference tables are generated from one data file, and CI checks file structure, generated content consistency, and links. Source accuracy and library changes still require periodic manual verification.
+An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md). The skill gives it a workflow (direction, tokens, library choice, build, visual review, honest report) and points to the reference files only when a step needs them. Sources are listed in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md). Reference tables are generated from one data file, and CI checks file structure, generated content consistency, and links. Source accuracy and library changes still require periodic manual verification.
 
 - A self-contained skill: copy one folder and everything it refers to comes with it.
 - Licenses are read from each project and noted with their conditions, including code vs asset differences.
@@ -58,14 +58,14 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 
 | Category | What is included | Link |
 |---|---|---|
-| Agent skill | The workflow, library-choice rules and acceptance prompts | [SKILL.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/SKILL.md) |
-| Components | Free copy-paste animated components, transitions, loaders, animated icons, with license limits | [ui-component-collections.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/ui-component-collections.md) |
-| Motion | Animation engines by job, with licenses and a compatibility table | [motion-engines.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/motion-engines.md) |
-| Design references | Design system basics, visual review checklist, summary of Google Stitch's agent skills | [design-system.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/design-system.md), [stitch-skills.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/stitch-skills.md) |
-| Arabic and RTL | A checklist for right-to-left interfaces | [rtl-arabic.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/rtl-arabic.md) |
-| Sources and data | Every source URL, and the data file the tables are built from | [SOURCES.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/SOURCES.md), [sources.json](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/data/sources.json) |
-| Checks | Link checker, skill validator, eval runner and fixtures | [MAINTENANCE.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/MAINTENANCE.md), [evals/README.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/evals/README.md) |
-| For AI assistants | A plain summary of the repo with links | [llms.txt](https://github.com/S3EDV1/ui-design-toolkit/blob/main/llms.txt) |
+| Agent skill | The workflow, library-choice rules and acceptance prompts | [SKILL.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md) |
+| Components | Free copy-paste animated components, transitions, loaders, animated icons, with license limits | [ui-component-collections.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/ui-component-collections.md) |
+| Motion | Animation engines by job, with licenses and a compatibility table | [motion-engines.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/motion-engines.md) |
+| Design references | Design system basics, visual review checklist, summary of Google Stitch's agent skills | [design-system.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/design-system.md), [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md) |
+| Arabic and RTL | A checklist for right-to-left interfaces | [rtl-arabic.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/rtl-arabic.md) |
+| Sources and data | Every source URL, and the data file the tables are built from | [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), [sources.json](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json) |
+| Checks | Link checker, skill validator, eval runner and fixtures | [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md), [evals/README.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/evals/README.md) |
+| For AI assistants | A plain summary of the repo with links | [llms.txt](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/llms.txt) |
 
 ---
 
@@ -74,13 +74,13 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 For an interactive install, run:
 
 ```bash
-npx skills add S3EDV1/ui-design-toolkit --skill ui-design-engineer
+npx skills add S3EDV1/ui-craft-for-agents --skill ui-design-engineer
 ```
 
 The interactive flow has not been tested. To skip the prompts and target Claude Code, use:
 
 ```bash
-npx skills add S3EDV1/ui-design-toolkit --skill ui-design-engineer -a claude-code -y --copy
+npx skills add S3EDV1/ui-craft-for-agents --skill ui-design-engineer -a claude-code -y --copy
 ```
 
 Tested on 2026-12-05 with the skills CLI for the Claude Code target only: the repo was cloned, the skill was discovered, and the full skill folder was copied to `.claude/skills/ui-design-engineer`. Other agent targets have not been tested.
@@ -123,23 +123,23 @@ Four illustrative UI designs. Click an image to open it full size.
 
 ## React component collections
 
-Copy-paste collections for React and Tailwind, plus CSS effects, loaders and animated icons. Each entry says what its license allows. Code and asset licenses can differ, so read the notes before shipping. Details: [ui-component-collections.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/ui-component-collections.md).
+Copy-paste collections for React and Tailwind, plus CSS effects, loaders and animated icons. Each entry says what its license allows. Code and asset licenses can differ, so read the notes before shipping. Details: [ui-component-collections.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/ui-component-collections.md).
 
 ## Animation and motion libraries
 
-Engines for React, scroll and timeline work, vector animation, 3D and React Native, each with a start-with-this-job guide. The compatibility table lists version, peer ranges, dependencies and package size. Details: [motion-engines.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/motion-engines.md).
+Engines for React, scroll and timeline work, vector animation, 3D and React Native, each with a start-with-this-job guide. The compatibility table lists version, peer ranges, dependencies and package size. Details: [motion-engines.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/motion-engines.md).
 
 ## Arabic and RTL
 
-A checklist for right-to-left interfaces: direction, logical CSS properties, mixed Arabic and English text, mirrored icons, numbers and review in RTL. It is a checklist, not a localization library. Details: [rtl-arabic.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/rtl-arabic.md).
+A checklist for right-to-left interfaces: direction, logical CSS properties, mixed Arabic and English text, mirrored icons, numbers and review in RTL. It is a checklist, not a localization library. Details: [rtl-arabic.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/rtl-arabic.md).
 
 ## Google Stitch references
 
-Short original summaries of Google Stitch's agent skills and docs pages, each linked to the official page, including the taste skill that steers a project away from the generic AI look. Details: [stitch-skills.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/references/stitch-skills.md).
+Short original summaries of Google Stitch's agent skills and docs pages, each linked to the official page, including the taste skill that steers a project away from the generic AI look. Details: [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md).
 
 ## Compatibility, licenses and sources
 
-Every source URL is in [SOURCES.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/SOURCES.md), built from [sources.json](https://github.com/S3EDV1/ui-design-toolkit/blob/main/skills/ui-design-engineer/data/sources.json). License notes and their conditions are in the component and motion reference files. A license shown in a table is the npm field only: the LICENSE file in each project decides.
+Every source URL is in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), built from [sources.json](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json). License notes and their conditions are in the component and motion reference files. A license shown in a table is the npm field only: the LICENSE file in each project decides.
 
 ---
 
@@ -149,7 +149,7 @@ Every source URL is in [SOURCES.md](https://github.com/S3EDV1/ui-design-toolkit/
 An Agent Skill plus reference files that tell an AI coding agent how to design and review a UI: a workflow, rules for choosing libraries, and checklists. It is guidance, not code you run.
 
 **How do I install it?**
-Run `npx skills add S3EDV1/ui-design-toolkit --skill ui-design-engineer`, or copy the folder `skills/ui-design-engineer/` by hand. See [Install](#install).
+Run `npx skills add S3EDV1/ui-craft-for-agents --skill ui-design-engineer`, or copy the folder `skills/ui-design-engineer/` by hand. See [Install](#install).
 
 **Which agents does it work with?**
 It works with agents that load the open Agent Skills format (a folder with a SKILL.md). This repo has only tested the install into Claude Code. It has not tested how well any specific agent follows the skill.
@@ -173,9 +173,9 @@ No. It gives an agent a process and checks. The evals are static checks on files
 
 ## Maintenance
 
-Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/MAINTENANCE.md). History: [CHANGELOG.md](https://github.com/S3EDV1/ui-design-toolkit/blob/main/CHANGELOG.md).
+Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md). History: [CHANGELOG.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md).
 
-**License.** The original text, scripts and skill files are under the [MIT License](https://github.com/S3EDV1/ui-design-toolkit/blob/main/LICENSE). The third-party libraries and sites this repo links to keep their own licenses. Stitch is a Google product, and the taste skill is by Leon Lin.
+**License.** The original text, scripts and skill files are under the [MIT License](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/LICENSE). The third-party libraries and sites this repo links to keep their own licenses. Stitch is a Google product, and the taste skill is by Leon Lin.
 
 **Contributing.** Suggestions are welcome as issues. A library belongs here if it is free for commercial use, actively maintained, and has an official site or repo.
 

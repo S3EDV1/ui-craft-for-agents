@@ -2,6 +2,9 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (repo rename)
+- The repository was renamed in place from `ui-design-toolkit` to `ui-craft-for-agents` (same owner). GitHub redirects the old URL. README links and badges, `llms.txt`, the install command, every `blob/main` URL, the `repo` field in `SKILL.md` and the URLs in `check_skill.py` and `check_links.sh` now use the new name. The skill folder and skill name are unchanged: `ui-design-engineer`. The install command is the same as before with the new repo name and was re-run after the rename: it copied all 14 skill files to `.claude/skills/ui-design-engineer`.
+
 ## 2026-12-05 (review round 5b fixes)
 - Wording fixes from the round 5b review: SKILL.md compatibility no longer claims it works in any agent; the README no longer calls the information trustworthy and states what CI does and does not check; the install section says only the Claude Code target was tested and the interactive flow was not; the example images are described as illustrative UI designs; the MIT statement covers the original text, scripts and skill files, and third-party libraries and linked resources keep their own licenses.
 - `check_skill.py` also validates the npm version format (x.y.z), the published date and that `runtime_deps` is an integer, in the full data-file check.

@@ -89,10 +89,10 @@ for a in re.findall(r'href="#([^"]+)"', rd):
 
 # 6. blob/main links in README.md and llms.txt point to files that exist; no /tree/ or /raw/ links
 import os
-BLOB = 'https://github.com/S3EDV1/ui-design-toolkit/blob/main/'
+BLOB = 'https://github.com/S3EDV1/ui-craft-for-agents/blob/main/'
 for f in ('README.md', 'llms.txt'):
     s = open(f, encoding='utf-8').read()
-    for u in re.findall(r'https://github\.com/S3EDV1/ui-design-toolkit/(?:blob/main|tree|raw)[^\s)>"]*', s):
+    for u in re.findall(r'https://github\.com/S3EDV1/ui-craft-for-agents/(?:blob/main|tree|raw)[^\s)>"]*', s):
         if not u.startswith(BLOB): err(f'{f}: internal link must use blob/main: {u}'); continue
         if not os.path.isfile(u[len(BLOB):].split('#')[0]): err(f'{f}: blob/main link target missing: {u}')
 
