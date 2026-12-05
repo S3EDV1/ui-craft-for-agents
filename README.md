@@ -5,9 +5,17 @@
 ![Upkeep](https://img.shields.io/badge/upkeep-weekly-blue)
 [![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg)](https://github.com/RichardLitt/standard-readme)
 
-Curated skills, animation engines and free components for building a polished web or app UI.
+Design skills, motion engines, free UI components and example designs for building polished, non-generic UIs.
 
-Point your coding agent at this repo before starting a UI task. It tells you which design skills to use, which animation engine to pick, and where to get free ready-made components. The layout follows the Standard Readme spec, and the changelog follows Keep a Changelog.
+AI-built interfaces tend to look the same. This repo is a working reference for avoiding that, written to be read by you or by a coding agent before a UI task starts.
+
+- **Design skills.** A plain-language summary of Google Stitch's 13 agent skills, including the taste skill that steers a project away from the generic AI look. Each summary links to the official page.
+- **Motion engines.** A shortlist of animation libraries for web, React, vector and mobile, with the license of each and what it is best at.
+- **Free components.** Copy-paste animated components, transitions, loaders and animated icons, with license limits called out (for example, which ones forbid reselling the components).
+- **Example designs.** Four finished screen sets for iOS, Android, Windows and Mac, each with its own palette and style.
+- **Kept honest.** Every source is listed in [SOURCES.md](SOURCES.md), a script re-checks all links, and a weekly review updates the repo and logs it in [CHANGELOG.md](CHANGELOG.md).
+
+Layout follows the Standard Readme spec and the changelog follows Keep a Changelog.
 
 ## Table of Contents
 
