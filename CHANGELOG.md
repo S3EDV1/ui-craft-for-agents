@@ -2,7 +2,7 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## 2026-12-05 (new example designs)
+## v1.1.1 (2026-12-05, new example designs)
 - Replaced the four example designs and their README thumbnails with four new ones of the same size. New captions and alt texts describe what each screen shows. Removed the thumbnail crops, the crop step in `make_showcase_thumbs.sh` and the README line that explained the crops.
 
 ## 2026-12-05 (review round 6 fixes)
