@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="UI Craft for Agents, an AI coding agent skill for intentional React and Tailwind interfaces, motion guidance, and Arabic RTL reviews." width="900">
-  </picture>
+  <img src="assets/banner-dark.svg" alt="UI Craft for Agents, an AI coding agent skill for intentional React and Tailwind interfaces, motion guidance, and Arabic RTL reviews." width="900">
 </p>
 
 # UI Craft for Agents
@@ -183,7 +180,7 @@ Last review: 2026-12-05. Links are checked on every push, pull request and each 
 <summary>Repo layout</summary>
 
 ```
-assets/                     banner images (light and dark) and showcase thumbnails
+assets/                     banner image and showcase thumbnails
 skills/ui-design-engineer/  the agent skill: SKILL.md, references/, data/, assets/examples/
 evals/                      eval cases, runner and fixtures
 scripts/                    link checker, SOURCES builder, skill validator

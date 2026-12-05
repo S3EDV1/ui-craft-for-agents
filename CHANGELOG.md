@@ -2,6 +2,9 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (dark banner only)
+- Only the dark banner is kept, for both GitHub themes. The light SVG, the `<picture>` element and the light branch of `scripts/make_banner.py` were removed.
+
 ## 2026-12-05 (new banner, showcase crops)
 - New light and dark banner (`assets/banner-*.svg`, built by `scripts/make_banner.py`): project name as outlines of Inter ExtraBold (SIL Open Font License; the font file is not stored here), other text on the system font stack, three fanned cards on the right. Pills: MIT · text & code, 16 Stitch skills (the count in `data/sources.json`), 32 motion libraries & APIs (the 32 entries in the motion list: 24 npm packages and 8 platform or web APIs).
 - Showcase: designs 3 and 4 are wide three-window strips. Their thumbnails now use one window each (`assets/showcase/design-3-crop.png`, `design-4-crop.png`), so the text is readable. The thumbnails still open the unchanged full-size originals.

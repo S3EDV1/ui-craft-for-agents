@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds assets/banner-dark.svg and assets/banner-light.svg.
+"""Builds assets/banner-dark.svg (one dark banner, used for both GitHub themes).
 Usage: python3 scripts/make_banner.py PATH/TO/inter-latin-800-normal.woff   (Inter ExtraBold, SIL Open Font License; not stored in this repo)
 Only the project name is converted to outlines (so it renders without the font); all other text uses the system font stack.
 Needs fontTools (pip install fonttools). Run from the repo root."""
@@ -27,9 +27,6 @@ THEMES = {
  'dark': dict(bg1='#0E0B14', bg2='#17122A', glow='#7C5CFF', glow_op='.38', o='#FF8A3D', v='#7C5CFF', t='#2DD4BF',
               name='#F5F2FF', body='#B9B2CF', label='#FF8A3D', pill_fill='#FFFFFF', pill_op='.07', pill_stroke='#FFFFFF', pill_sop='.20', pill_text='#E9E5F5',
               card='#1C1632', card_stroke='#7C5CFF', card_sop='.55', card_title='#F5F2FF', ghost_op='.05', ghost_stroke_op='.16', ring_bg='#122630', ring_track='#2DD4BF', shadow='.45'),
- 'light': dict(bg1='#FBF9F4', bg2='#F1ECE0', glow='#5B3FE0', glow_op='.16', o='#E8691A', v='#5B3FE0', t='#0FA594',
-               name='#1B1530', body='#4B4563', label='#C4540F', pill_fill='#FFFFFF', pill_op='.85', pill_stroke='#1B1530', pill_sop='.16', pill_text='#2A2540',
-               card='#FFFFFF', card_stroke='#5B3FE0', card_sop='.35', card_title='#1B1530', ghost_op='.07', ghost_stroke_op='.20', ring_bg='#EAF7F4', ring_track='#0FA594', shadow='.18'),
 }
 
 def build(k, c):
@@ -75,4 +72,4 @@ def build(k, c):
 '''
 for k, c in THEMES.items():
     open(f'assets/banner-{k}.svg', 'w', encoding='utf-8').write(build(k, c))
-print('wrote assets/banner-dark.svg and assets/banner-light.svg')
+print('wrote assets/banner-dark.svg')
