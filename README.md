@@ -92,8 +92,6 @@ How an agent should use it:
 
 Four example designs that show what can be built with this repo. Click an image to open it full size.
 
-The four example designs were created in Google Stitch on the author's own account, using this repository's references as the main source. They are showcase visuals, not shipped products.
-
 <table>
   <tr>
     <td align="center" width="50%">
