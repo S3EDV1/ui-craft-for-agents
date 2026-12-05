@@ -9,7 +9,7 @@
 - Skill name: ui-design-engineer
 - Format: SKILL.md plus references/, data/ and assets/ in one self-contained folder
 - Audience: AI coding agents and the developers who use them
-- License: MIT for the original text, scripts and skill files. Third-party libraries and linked resources keep their own licenses.
+- License: MIT for the original text, scripts and skill files. Third-party libraries and linked resources keep their own licenses. The MIT License applies to the original text, scripts, and skill files only. It does not grant reuse rights for images or other visual assets. Reuse rights for these assets have not been verified.
 - Last reviewed: 2026-12-05
 - Install: `npx skills add S3EDV1/ui-craft-for-agents --skill ui-design-engineer` (tested into Claude Code only), or copy skills/ui-design-engineer/ by hand
 

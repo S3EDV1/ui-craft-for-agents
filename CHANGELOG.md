@@ -2,6 +2,11 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (repo review fixes)
+- Added a statement that the MIT License covers text, scripts and skill files only and that reuse rights for the images have not been verified (LICENSE, README, llms.txt).
+- README: manual install is described as an unverified fallback. Added a note that the evals do not measure whether the skill improves results (README FAQ, evals/README.md). Reworded the lead-in to the example images.
+- README sections reordered: What is it, Install, Project facts, How to use, Example UI designs, What's included, References, Compatibility, FAQ, Maintenance.
+
 ## v1.1.1 (2026-12-05, new example designs)
 - Replaced the four example designs and their README thumbnails with four new designs, all at 1200x896. Added captions and alt text describing what each design shows. Removed the thumbnail crop assets, the cropping step in make_showcase_thumbs.sh, and the README line explaining the crops.
 
