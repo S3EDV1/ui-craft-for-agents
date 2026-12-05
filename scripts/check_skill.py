@@ -86,9 +86,6 @@ heads = {re.sub(r'[^a-z0-9 -]', '', h.lower()).strip().replace(' ', '-') for h i
 for a in re.findall(r'href="#([^"]+)"', rd):
     if a not in heads: err(f'README anchor #{a} has no matching heading')
 
-if errors:
-    print('FAILED'); [print(' -', e) for e in errors]; sys.exit(1)
-print('skill checks passed')
 
 # 6. blob/main links in README.md and llms.txt point to files that exist; no /tree/ or /raw/ links
 import os
@@ -144,3 +141,7 @@ for r in (com if isinstance(com, list) else [com]):
 for r in data.get('conventions', []):
     need(r, 'conventions', ['used_for'])
     if not is_url(r.get('url')): err(f"conventions: url must be a URL ({r.get('used_for', '?')[:30]})")
+
+if errors:
+    print('FAILED'); [print(' -', e) for e in errors]; sys.exit(1)
+print('skill checks passed')

@@ -79,7 +79,7 @@ Verification status and dates for each license are in the reference files. Data 
 | Magic Animations | https://minimamente.com/project/magic/ , https://github.com/miniMAC/magic | Simple entrance/exit effects as CSS classes. | MIT |
 | CSShake | https://elrumordelaluz.github.io/csshake/ , https://github.com/elrumordelaluz/csshake | Shake/attention effects for errors and validation. | MIT |
 | AnimXYZ | https://animxyz.com , https://github.com/ingram-projects/animxyz | Composable CSS animation through attributes, for plain HTML or Vue/React. | MIT |
-| tw-animate-css | npm package, see the reference file | Tailwind v4 replacement for tailwindcss-animate; needed by several shadcn-style libraries. | MIT |
+| tw-animate-css | https://github.com/Wombosvideo/tw-animate-css | Tailwind v4 replacement for tailwindcss-animate; needed by several shadcn-style libraries. | MIT |
 | CSS Loaders | https://css-loaders.com , https://github.com/vineethtrv/css-loader | 600+ single-element CSS loading animations, copy one line of CSS. | MIT |
 | uiball Loaders (ldrs) | https://uiball.com/loaders/ | Modern, tasteful loaders as web components or React. Best-looking set here. | MIT (npm ldrs) |
 | SpinKit | https://tobiasahlin.com/spinkit/ , https://github.com/tobiasahlin/spinkit | The old reliable CSS spinners. | MIT |

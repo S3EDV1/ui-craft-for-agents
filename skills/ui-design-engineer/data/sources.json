@@ -892,7 +892,9 @@
   },
   {
    "name": "tw-animate-css",
-   "urls": [],
+   "urls": [
+    "https://github.com/Wombosvideo/tw-animate-css"
+   ],
    "best_for": "Tailwind v4 replacement for tailwindcss-animate; needed by several shadcn-style libraries.",
    "license": "MIT"
   },
