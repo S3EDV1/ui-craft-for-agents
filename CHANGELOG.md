@@ -2,6 +2,9 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (showcase grid)
+- The README showcase now uses thumbnails of the same size (`assets/showcase/`, built by `scripts/make_showcase_thumbs.sh`), so the 2x2 grid is even. Each thumbnail still opens the unchanged full-size image in `skills/ui-design-engineer/assets/examples/`.
+
 ## 2026-12-05 (review round 4)
 - Evals: the reduced-motion check now also detects JavaScript animation (`element.animate()`, GSAP, Motion, anime.js, React Spring imports and animation packages in `package.json`), and a new `js-animation` case has pass and fail fixtures. The selftest coverage now covers every name the one-engine check counts (the data file plus the aliases), not only the data file.
 - `check_skill.py` validates the structure of `data/sources.json`: every measured size needs a source and a date, and sizes must be sane (0 < gzip <= min).

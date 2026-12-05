@@ -45,21 +45,21 @@ Four example designs that show what can be built with this repo. Click an image 
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="skills/ui-design-engineer/assets/examples/design-1.png" alt="Example design 1: dark interface with a warm coral to amber accent" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/showcase/design-1-thumb.jpg" alt="Example design 1: dark interface with a warm coral to amber accent" width="440"></a><br>
       <sub>Dark, warm coral to amber accent</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="skills/ui-design-engineer/assets/examples/design-2.png" alt="Example design 2: light green and amber interface" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/showcase/design-2-thumb.jpg" alt="Example design 2: light green and amber interface" width="440"></a><br>
       <sub>Light and dark greens with amber</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="skills/ui-design-engineer/assets/examples/design-3.png" alt="Example design 3: deep navy interface with a violet accent" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/showcase/design-3-thumb.jpg" alt="Example design 3: deep navy interface with a violet accent" width="440"></a><br>
       <sub>Deep navy with a violet accent</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="skills/ui-design-engineer/assets/examples/design-4.png" alt="Example design 4: soft lilac interface with a pink to violet gradient" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/showcase/design-4-thumb.jpg" alt="Example design 4: soft lilac interface with a pink to violet gradient" width="440"></a><br>
       <sub>Soft lilac, pink to violet gradient</sub>
     </td>
   </tr>
@@ -113,7 +113,7 @@ Last review: 2026-12-05. Links are checked on every push, pull request and each 
 <summary>Repo layout</summary>
 
 ```
-assets/                     banner images (light and dark)
+assets/                     banner images (light and dark) and showcase thumbnails
 skills/ui-design-engineer/  the agent skill: SKILL.md, references/, data/, assets/examples/
 evals/                      eval cases, runner and fixtures
 scripts/                    link checker, SOURCES builder, skill validator
