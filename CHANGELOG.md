@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## v1.1.1 (2026-12-05, new example designs)
 - Replaced the four example designs and their README thumbnails with four new designs, all at 1200x896. Added captions and alt text describing what each design shows. Removed the thumbnail crop assets, the cropping step in make_showcase_thumbs.sh, and the README line explaining the crops.
+- Revised the four example designs, correcting twelve text issues across the interfaces and reframing the video editor so its windows fill the frame.
 
 ## 2026-12-05 (review round 6 fixes)
 - README: one line under the example images explains that thumbnails 3 and 4 are crops of one window. SKILL.md `metadata.version` is now 1.1.0 for the v1.1.0 release.
