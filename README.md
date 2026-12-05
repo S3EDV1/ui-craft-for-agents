@@ -14,7 +14,6 @@ Point your coding agent at this repo before starting a UI task. It tells you whi
 - [Background](#background)
 - [Contents](#contents)
 - [Usage](#usage)
-- [Previews](#previews)
 - [Example designs](#example-designs)
 - [Maintenance](#maintenance)
 - [Contributing](#contributing)
@@ -45,18 +44,6 @@ AI-built interfaces tend to look alike. This repo collects what is needed to avo
 5. On mobile there are no copy-paste component kits. Use Rive or Lottie.
 
 To re-check every link: `scripts/check_links.sh`
-
-## Previews
-
-Screens designed in Google Stitch for a sample Arabic RTL location-sharing app, in one consistent style.
-
-![Stitch canvas with 11 screens](images/stitch-canvas-overview.png)
-*All 11 screens on the Stitch canvas: home, live map, share link, request, settings, history and more.*
-
-| Live map | Settings |
-|---|---|
-| ![Live map screen](images/stitch-live-map-screen.png) | ![Settings screen with confirm dialog](images/stitch-settings-screen.png) |
-| *Live map with active shares and a share-link button* | *Settings with a confirm dialog for stopping all shares* |
 
 ## Example designs
 

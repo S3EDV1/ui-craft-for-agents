@@ -3,6 +3,7 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## 2026-12-05 (later)
+- Removed the earlier sample Stitch preview images and the Previews section. Only the 4 approved example designs remain.
 - Added 4 example designs (iOS Arabic video editor, Android dubbing, Windows VPN, Mac voice changer) in images/examples/ and a README section.
 
 ## 2026-12-05
