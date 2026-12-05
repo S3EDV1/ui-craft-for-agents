@@ -185,7 +185,7 @@ assets/                     banner image and showcase thumbnails
 skills/ui-design-engineer/  the agent skill: SKILL.md, references/, data/, assets/examples/
 evals/                      eval cases, runner and fixtures
 scripts/                    link checker, SOURCES builder, skill validator
-llms.txt  SOURCES.md  MAINTENANCE.md  CHANGELOG.md  LICENSE
+llms.txt  SOURCES.md  MAINTENANCE.md  CHANGELOG.md  LICENSE  NOTICE.md
 ```
 
 </details>
