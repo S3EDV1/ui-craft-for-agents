@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="UI Design Toolkit: skills, motion engines and free components for UIs that look designed." width="900">
+    <img src="assets/banner-light.svg" alt="UI Craft for Agents, an AI coding agent skill for intentional React and Tailwind interfaces, motion guidance, and Arabic RTL reviews." width="900">
   </picture>
 </p>
 
-# UI Design Toolkit for AI Coding Agents
+# UI Craft for Agents
 
-An open-source Agent Skill that gives AI coding agents a design workflow, library-choice rules and review steps for building UIs that do not look generated.
+An open-source UI design skill for AI coding agents. It gives them a design workflow, library-choice rules and review steps for building UIs that do not look generated.
 It comes with reference files for React and Tailwind component collections, animation and motion libraries, Arabic and RTL interfaces, and Google Stitch's agent skills.
 
 <p align="center">
@@ -46,7 +46,7 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 
 | | |
 |---|---|
-| Name | UI Design Toolkit |
+| Name | UI Craft for Agents |
 | Type | Agent Skill (Agent Skills format) with reference files and a data file |
 | Skill name | `ui-design-engineer` |
 | Format | `SKILL.md` plus `references/`, `data/` and `assets/` in one folder |

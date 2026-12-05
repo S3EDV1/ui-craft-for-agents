@@ -1,10 +1,10 @@
-# UI Design Toolkit for AI Coding Agents
+# UI Craft for Agents
 
 > An open-source UI design Agent Skill for AI coding agents: a design workflow, React and Tailwind component references, motion-library guidance, and Arabic/RTL UI checks.
 
 ## Project facts
 
-- Name: UI Design Toolkit
+- Name: UI Craft for Agents
 - Type: Agent Skill (Agent Skills format) with reference files and a data file
 - Skill name: ui-design-engineer
 - Format: SKILL.md plus references/, data/ and assets/ in one self-contained folder

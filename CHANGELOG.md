@@ -2,6 +2,9 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (display name)
+- The project display name is now "UI Craft for Agents" to match the repo name: README H1 and facts table, `llms.txt`, and the banner alt text. The intro starts with "An open-source UI design skill for AI coding agents". The skill name and folder stay `ui-design-engineer`.
+
 ## 2026-12-05 (repo rename)
 - The repository was renamed in place from `ui-design-toolkit` to `ui-craft-for-agents` (same owner). GitHub redirects the old URL. README links and badges, `llms.txt`, the install command, every `blob/main` URL, the `repo` field in `SKILL.md` and the URLs in `check_skill.py` and `check_links.sh` now use the new name. The skill folder and skill name are unchanged: `ui-design-engineer`. The install command is the same as before with the new repo name and was re-run after the rename: it copied all 14 skill files to `.claude/skills/ui-design-engineer`.
 
