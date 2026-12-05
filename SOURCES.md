@@ -95,7 +95,7 @@ Verification status and dates for each license are in the reference files. Data 
 
 | Source | Used for |
 |---|---|
-| https://github.com/RichardLitt/standard-readme | README section order and rules |
+| https://github.com/RichardLitt/standard-readme | Earlier README layout reference, no longer followed after the README redesign |
 | https://keepachangelog.com/en/1.1.0/ | CHANGELOG format |
 | https://shields.io | Badges in README.md |
 | https://agentskills.io/specification | Layout and frontmatter of skills/ui-design-engineer |

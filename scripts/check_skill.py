@@ -26,11 +26,11 @@ if len(fm.get('compatibility', '')) > 500: err('compatibility longer than 500 ch
 
 # 2. paths inside the skill resolve inside the skill folder
 PATH = re.compile(r'`([A-Za-z0-9_][A-Za-z0-9_./-]*\.(?:md|json|png|py|sh|txt|yml))`')
-LINK = re.compile(r'\]\((?!https?://|#|mailto:)([^)#\s]+)')
+LINK = re.compile(r'\]\((?!https?://|#|mailto:)([^)#\s]+)|(?:src|srcset|href)="(?!https?://|#|mailto:)([^"#\s]+)"')
 skill_files = [os.path.join(dp, f) for dp, _, fs in os.walk(SK) for f in fs if f.endswith('.md')]
 for f in skill_files:
     t = open(f, encoding='utf-8').read()
-    for ref in set(PATH.findall(t)) | set(LINK.findall(t)):
+    for ref in set(PATH.findall(t)) | {a or b for a, b in LINK.findall(t)}:
         cands = [os.path.normpath(os.path.join(SK, ref)), os.path.normpath(os.path.join(os.path.dirname(f), ref))]
         hit = [c for c in cands if os.path.exists(c)]
         if not hit:
@@ -47,7 +47,7 @@ for dp, dn, fs in os.walk('.'):
     for f in fs:
         if not f.endswith('.md'): continue
         p = os.path.join(dp, f); t = open(p, encoding='utf-8').read()
-        for ref in LINK.findall(t):
+        for ref in {a or b for a, b in LINK.findall(t)}:
             if not os.path.exists(os.path.normpath(os.path.join(dp, ref))): err(f'{p}: broken relative link {ref}')
 
 # 4. Stitch counts
@@ -64,6 +64,14 @@ else:
 mt = open(f'{SK}/references/motion-engines.md', encoding='utf-8').read()
 for lib in data['motion']:
     if lib['urls'] and lib['urls'][0].rstrip('/') not in mt: err(f"data file lists {lib['name']} but its URL {lib['urls'][0]} is not in motion-engines.md")
+
+# 5. README: last-review date matches the data file, in-page anchors exist
+rd = open('README.md', encoding='utf-8').read()
+mm = re.search(r'Last review: (\d{4}-\d{2}-\d{2})', rd)
+if not mm or mm.group(1) != data['checked']: err(f"README 'Last review' date ({mm.group(1) if mm else 'missing'}) does not match data file ({data['checked']})")
+heads = {re.sub(r'[^a-z0-9 -]', '', h.lower()).strip().replace(' ', '-') for h in re.findall(r'^#+ (.+)$', rd, re.M)}
+for a in re.findall(r'href="#([^"]+)"', rd):
+    if a not in heads: err(f'README anchor #{a} has no matching heading')
 
 if errors:
     print('FAILED'); [print(' -', e) for e in errors]; sys.exit(1)

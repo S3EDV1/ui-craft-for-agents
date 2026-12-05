@@ -2,6 +2,11 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (README redesign)
+- New README: original light and dark SVG banner (`assets/`) served through `<picture>`, one badge row (validation, license, release, sources links, last updated), a quick-nav row, a short overview, a clickable table of the 4 example images, a reference categories table, a short agent usage section and a sources and maintenance section. The old Standard Readme layout and its badge were dropped.
+- Split the workflow in two: `validation.yml` (skill, generated files, evals) and `link-check.yml` (links, weekly). Each has its own badge.
+- `check_skill.py` now also checks image paths in HTML, that the README "Last review" date matches the data file, and that README anchors have headings.
+
 ## 2026-12-05 (review round 3)
 - Fixed `references/library-choice.md`: it told the agent to compare a Tailwind version against a table with no Tailwind data. It now points to the React and React Native peer ranges and says SSR and Tailwind compatibility are not recorded.
 - The eval runner no longer uses a hardcoded list of animation libraries. It derives them from the data file, and `selftest` now fails if any engine in the data is not counted by the one-engine check (this caught `rive-react-native`). Tools that are not engines (Leva, use-gesture, Gesture Handler, tw-animate-css) are marked `counts_as_engine: false` in the data file.

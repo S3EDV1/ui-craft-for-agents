@@ -987,7 +987,7 @@
  "conventions": [
   {
    "url": "https://github.com/RichardLitt/standard-readme",
-   "used_for": "README section order and rules"
+   "used_for": "Earlier README layout reference, no longer followed after the README redesign"
   },
   {
    "url": "https://keepachangelog.com/en/1.1.0/",
