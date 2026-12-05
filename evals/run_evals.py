@@ -42,7 +42,7 @@ def run_check(c, d):
     if t == 'reduced_motion_if_animated':
         txt = ''.join(read(f) for f in files(d, ['*.css', '*.html', '*.js', '*.jsx', '*.ts', '*.tsx', '*.mjs']))
         css_anim = re.search(r'@keyframes|animation\s*:|transition\s*:', txt)
-        js_anim = re.search(r'\.animate\(|\bgsap\.|\banime\(|from\s+[\'"](motion|motion/react|framer-motion|animejs|@react-spring/[a-z]+|gsap)[\'"]|require\([\'"](gsap|animejs|motion)[\'"]\)', txt)
+        js_anim = re.search(r'\.animate\(|\bgsap\.|\banime\(|from\s+[\'"](motion|motion/react|framer-motion|animejs|@react-spring/[a-z]+|gsap)[\'"]|require\([\'"](gsap|animejs|motion)[\'"]\)|\brequestAnimationFrame\s*\(', txt)
         pkg_anim = False
         for f in files(d, ['package.json']):
             try: j = json.loads(read(f))
@@ -69,13 +69,15 @@ if len(a) == 3 and a[0] == 'run':
 if a == ['selftest']:
     bad = 0
     for cid, case in cases.items():
-        for kind in ('pass', 'fail', 'fail-gsap'):
-            if kind == 'fail-gsap' and not os.path.isdir(os.path.join(HERE, 'fixtures', cid, kind)): continue
+        fx = os.path.join(HERE, 'fixtures', cid)
+        extra = sorted(k for k in os.listdir(fx) if k.startswith(('fail-', 'pass-'))) if os.path.isdir(fx) else []
+        kinds = ['pass', 'fail'] + extra
+        for kind in kinds:
             d = os.path.join(HERE, 'fixtures', cid, kind)
             if not os.path.isdir(d): print(f'missing fixture {d}'); bad += 1; continue
             print(f'{cid}/{kind}')
             res = run_case(case, d)
-            if kind == 'pass' and not res: bad += 1; print('  ^ expected every check to pass')
+            if kind.startswith('pass') and not res: bad += 1; print('  ^ expected every check to pass')
             if kind.startswith('fail') and res: bad += 1; print('  ^ expected at least one check to fail')
     # coverage: for every engine in the data file, a project that adds it next to another engine must fail the one-engine check
     import tempfile

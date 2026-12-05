@@ -2,6 +2,10 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (review round 5a fixes)
+- Evals: the reduced-motion check now also detects hand-written `requestAnimationFrame` animation loops. New fixtures `js-animation/fail-raf` (no reduced-motion handling, must fail) and `js-animation/pass-raf` (handles it, must pass). The selftest now runs every `fail-*` and `pass-*` fixture folder.
+- `check_skill.py` now validates every record type in `data/sources.json`: motion and component records (names unique, URLs, required text), npm records, Stitch pages, skills, community and conventions entries.
+
 ## 2026-12-05 (SEO and GEO batch)
 - GitHub description and topics set. README: real H1, plain intro, descriptive H2 sections, a project facts table, an eight-question FAQ and a tested install command (`npx skills add`, tested into Claude Code only).
 - New `llms.txt` with facts, links to all reference files and a scope and limitations list. Internal file links use `blob/main`. Reference files end with a "Related references" list (relative links, so the skill folder stays self-contained).
