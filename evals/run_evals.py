@@ -7,7 +7,12 @@ The checks read files only. They do not run an agent."""
 import fnmatch, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ANIM = {'motion', 'framer-motion', 'gsap', 'lenis', 'animejs', 'anime.js', '@react-spring/web', 'react-spring', '@formkit/auto-animate', 'lottie-web', 'lottie-react', '@rive-app/react-canvas', 'three', '@react-three/fiber', 'react-native-reanimated', 'aos', 'swup', '@barba/core', '@theatre/core'}
+DATA = json.load(open(os.path.join(HERE, '..', 'skills', 'ui-design-engineer', 'data', 'sources.json'), encoding='utf-8'))
+# Packages that count as animation engines: every motion entry in the data file with an npm package
+# (unless marked counts_as_engine false), plus a few known aliases and sibling packages.
+ALIASES = {'framer-motion', 'anime.js', 'react-spring', 'lottie-react', '@rive-app/react', '@rive-app/canvas', '@lottiefiles/dotlottie-web', '@lottiefiles/dotlottie-react', '@react-spring/three', '@react-three/drei', '@babylonjs/core'}
+ENGINES = {m['npm']['npm'] for m in DATA['motion'] if m.get('npm') and m.get('counts_as_engine', True)}
+ANIM = ENGINES | ALIASES
 
 def files(d, pats):
     out = []
@@ -64,5 +69,14 @@ if a == ['selftest']:
             res = run_case(case, d)
             if kind == 'pass' and not res: bad += 1; print('  ^ expected every check to pass')
             if kind == 'fail' and res: bad += 1; print('  ^ expected at least one check to fail')
+    # coverage: for every engine in the data file, a project that adds it next to another engine must fail the one-engine check
+    import tempfile
+    chk = [c for c in cases['landing-page']['checks'] if c['type'] == 'max_animation_libs'][0]
+    for pkg in sorted(ENGINES):
+        other = 'gsap' if pkg != 'gsap' else 'motion'
+        with tempfile.TemporaryDirectory() as td:
+            open(os.path.join(td, 'package.json'), 'w').write(json.dumps({'dependencies': {pkg: '1', other: '1'}}))
+            if run_check(chk, td): bad += 1; print(f'coverage gap: {pkg} is not counted as an animation engine')
+    print(f'coverage: {len(ENGINES)} engines from the data file checked')
     print('selftest', 'FAILED' if bad else 'ok'); sys.exit(1 if bad else 0)
 sys.exit(__doc__)

@@ -23,19 +23,21 @@ def stitch_skills():
     return '\n'.join(L)
 
 def compat():
-    L = ['| Tool | npm package | Latest version | Published | License (npm field) | React peer range | Runtime deps | Min / gzip KB |', '|---|---|---|---|---|---|---|---|']
+    L = ['| Tool | npm package | Latest version | Published | License (npm field) | React peer | React Native peer | Runtime deps | Min / gzip KB | Size source |', '|---|---|---|---|---|---|---|---|---|---|']
+    def rng(v): return 'none declared' if not v else esc(v.replace(' || ', ' or ').replace('*', 'any'))
     for m in data['motion']:
         n = m.get('npm')
         if not n or 'version' not in n: continue
         lic = n.get('license_field') or 'not stated on npm'
         if lic.startswith('Standard'): lic = "GSAP 'no charge' license"
-        peer = n.get('peer_react') or n.get('peer_react_native') and 'react-native ' + n['peer_react_native'] or 'none declared'
-        peer = peer.replace(' || ', ' or ').replace('*', 'any')
         if lic == 'None': lic = 'not stated on npm'
-        size = f"{n['min_kb']} / {n['gzip_kb']}" if 'min_kb' in n else 'not measured'
-        L.append(f"| {esc(m['name'].split(' (')[0])} | {n['npm']} | {n['version']} | {n['published']} | {esc(lic)} | {esc(peer)} | {n['runtime_deps']} | {size} |")
+        if 'min_kb' in n:
+            size = f"{n['min_kb']} / {n['gzip_kb']}"
+            src = f"[{n['size_source']}](https://bundlephobia.com/package/{n['npm']}@{n['version']}), {n['size_checked']}"
+        else: size, src = 'not measured', 'none'
+        L.append(f"| {esc(m['name'].split(' (')[0])} | {n['npm']} | {n['version']} | {n['published']} | {esc(lic)} | {rng(n.get('peer_react'))} | {rng(n.get('peer_react_native'))} | {n['runtime_deps']} | {size} | {src} |")
     L += ['', f"Data read on {data['checked']} from the npm registry (version, publish date, license field, peer and runtime dependencies) and the Bundlephobia API (minified and gzip size of the whole package, default import, so tree-shaking can make real bundles smaller).",
-          'Not recorded: SSR support and framework-specific behavior. These need a test in your own stack, so check the project docs. A license shown here is the npm field only. The license notes above and the LICENSE file in each repo decide.',
+          'Not recorded: SSR support, Tailwind compatibility and other framework-specific behavior. These need a test in your own stack, so check the project docs. A license shown here is the npm field only. The license notes above and the LICENSE file in each repo decide.',
           'Not listed: native and built-in tools (SwiftUI, Jetpack Compose, Flutter, View Transition API, Web Animations API), which have no npm package.']
     return '\n'.join(L)
 

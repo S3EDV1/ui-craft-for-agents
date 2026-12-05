@@ -159,7 +159,9 @@
     "runtime_deps": 1,
     "unpacked_kb": 1074,
     "min_kb": 196.2,
-    "gzip_kb": 68.2
+    "gzip_kb": 68.2,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -178,7 +180,9 @@
     "runtime_deps": 0,
     "unpacked_kb": 73,
     "min_kb": 10.4,
-    "gzip_kb": 4.0
+    "gzip_kb": 4.0,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -198,7 +202,9 @@
     "runtime_deps": 5,
     "unpacked_kb": 55,
     "min_kb": 50.1,
-    "gzip_kb": 19.8
+    "gzip_kb": 19.8,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -218,7 +224,9 @@
     "runtime_deps": 0,
     "unpacked_kb": 6127,
     "min_kb": 69.0,
-    "gzip_kb": 26.8
+    "gzip_kb": 26.8,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -238,7 +246,9 @@
     "runtime_deps": 0,
     "unpacked_kb": 520,
     "min_kb": 21.9,
-    "gzip_kb": 6.2
+    "gzip_kb": 6.2,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -258,7 +268,9 @@
     "runtime_deps": 0,
     "unpacked_kb": 2403,
     "min_kb": 127.4,
-    "gzip_kb": 44.5
+    "gzip_kb": 44.5,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -289,7 +301,9 @@
     "runtime_deps": 1,
     "unpacked_kb": 50,
     "min_kb": 375.7,
-    "gzip_kb": 93.3
+    "gzip_kb": 93.3,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -311,7 +325,9 @@
     "runtime_deps": 0,
     "unpacked_kb": 24820,
     "min_kb": 298.7,
-    "gzip_kb": 75.0
+    "gzip_kb": 75.0,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -331,7 +347,9 @@
     "runtime_deps": 0,
     "unpacked_kb": 20538,
     "min_kb": 724.9,
-    "gzip_kb": 181.3
+    "gzip_kb": 181.3,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -352,7 +370,9 @@
     "runtime_deps": 10,
     "unpacked_kb": 2343,
     "min_kb": 178.6,
-    "gzip_kb": 56.3
+    "gzip_kb": 56.3,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -372,7 +392,9 @@
     "runtime_deps": 4,
     "unpacked_kb": 28,
     "min_kb": 4.0,
-    "gzip_kb": 1.9
+    "gzip_kb": 1.9,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -408,7 +430,8 @@
     "peer_react_native": "*",
     "runtime_deps": 2,
     "unpacked_kb": 3241
-   }
+   },
+   "counts_as_engine": false
   },
   {
    "name": "React Native Skia",
@@ -514,7 +537,9 @@
     "runtime_deps": 2,
     "unpacked_kb": 689,
     "min_kb": 25.9,
-    "gzip_kb": 9.0
+    "gzip_kb": 9.0,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -534,7 +559,9 @@
     "runtime_deps": 2,
     "unpacked_kb": 688,
     "min_kb": 30.5,
-    "gzip_kb": 9.6
+    "gzip_kb": 9.6,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -554,7 +581,9 @@
     "runtime_deps": 1,
     "unpacked_kb": 882,
     "min_kb": 97.7,
-    "gzip_kb": 30.7
+    "gzip_kb": 30.7,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -573,8 +602,11 @@
     "runtime_deps": 1,
     "unpacked_kb": 36,
     "min_kb": 27.9,
-    "gzip_kb": 8.7
-   }
+    "gzip_kb": 8.7,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
+   },
+   "counts_as_engine": false
   },
   {
    "name": "Babylon.js",
@@ -592,7 +624,9 @@
     "runtime_deps": 0,
     "unpacked_kb": 72646,
     "min_kb": 8158.5,
-    "gzip_kb": 1819.1
+    "gzip_kb": 1819.1,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -612,7 +646,9 @@
     "runtime_deps": 3,
     "unpacked_kb": 288,
     "min_kb": 13.8,
-    "gzip_kb": 4.6
+    "gzip_kb": 4.6,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
    }
   },
   {
@@ -631,7 +667,8 @@
     "runtime_deps": 0,
     "unpacked_kb": 46,
     "size_error": "HTTP Error 422: Unprocessable Entity"
-   }
+   },
+   "counts_as_engine": false
   },
   {
    "name": "Expo GL",
@@ -663,8 +700,11 @@
     "runtime_deps": 11,
     "unpacked_kb": 661,
     "min_kb": 195.9,
-    "gzip_kb": 65.1
-   }
+    "gzip_kb": 65.1,
+    "size_source": "Bundlephobia API",
+    "size_checked": "2026-12-05"
+   },
+   "counts_as_engine": false
   }
  ],
  "components": [

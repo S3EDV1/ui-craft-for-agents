@@ -72,35 +72,35 @@ Licenses come from the GitHub license field or the vendor's own page.
 ## Compatibility data
 
 <!-- BEGIN generated:compat -->
-| Tool | npm package | Latest version | Published | License (npm field) | React peer range | Runtime deps | Min / gzip KB |
-|---|---|---|---|---|---|---|---|
-| Motion | motion | 15.0.1 | 2026-12-04 | MIT | ^18.0.0 or ^19.0.0 | 1 | 196.2 / 68.2 |
-| AutoAnimate | @formkit/auto-animate | 0.11.0 | 2026-11-23 | MIT | none declared | 0 | 10.4 / 4.0 |
-| React Spring | @react-spring/web | 10.1.2 | 2026-06-24 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0.0 | 5 | 50.1 / 19.8 |
-| GSAP | gsap | 3.15.1 | 2026-11-04 | GSAP 'no charge' license | none declared | 0 | 69.0 / 26.8 |
-| Lenis | lenis | 1.3.30 | 2026-12-01 | MIT | >=17.0.0 | 0 | 21.9 / 6.2 |
-| Anime.js | animejs | 5.0.0 | 2026-12-01 | MIT | none declared | 0 | 127.4 / 44.5 |
-| Rive | @rive-app/react-canvas | 4.42.0 | 2026-12-03 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0 | 1 | 375.7 / 93.3 |
-| Lottie | lottie-web | 5.13.0 | 2025-05-21 | MIT | none declared | 0 | 298.7 / 75.0 |
-| three.js | three | 0.187.0 | 2026-10-30 | MIT | none declared | 0 | 724.9 / 181.3 |
-| React Three Fiber | @react-three/fiber | 9.8.2 | 2026-10-14 | MIT | >=19 <19.4 | 10 | 178.6 / 56.3 |
-| Spline | @splinetool/react-spline | 4.2.0 | 2026-11-05 | not stated on npm | any | 4 | 4.0 / 1.9 |
-| React Native Reanimated | react-native-reanimated | 4.8.1 | 2026-12-04 | MIT | any | 2 | not measured |
-| React Native Gesture Handler | react-native-gesture-handler | 3.5.1 | 2026-12-01 | MIT | any | 2 | not measured |
-| React Native Skia | @shopify/react-native-skia | 2.14.0 | 2026-10-01 | MIT | >=19.0 | 6 | not measured |
-| lottie-react-native | lottie-react-native | 7.5.1 | 2026-11-13 | Apache-2.0 | >=19.2 | 0 | not measured |
-| Rive for React Native | rive-react-native | 9.8.6 | 2026-10-15 | MIT | any | 0 | not measured |
-| Swup | swup | 4.10.0 | 2026-09-03 | MIT | none declared | 2 | 25.9 / 9.0 |
-| Barba.js | @barba/core | 2.10.3 | 2024-08-12 | MIT | none declared | 2 | 30.5 / 9.6 |
-| Theatre.js | @theatre/core | 0.7.2 | 2024-05-19 | Apache-2.0 | none declared | 1 | 97.7 / 30.7 |
-| use-gesture | @use-gesture/react | 10.3.1 | 2024-03-21 | MIT | >= 16.8.0 | 1 | 27.9 / 8.7 |
-| Babylon.js | @babylonjs/core | 9.38.1 | 2026-12-01 | Apache-2.0 | none declared | 0 | 8158.5 / 1819.1 |
-| AOS | aos | 2.3.4 | 2018-10-03 | MIT | none declared | 3 | 13.8 / 4.6 |
-| tw-animate-css | tw-animate-css | 1.4.0 | 2025-09-24 | MIT | none declared | 0 | not measured |
-| Leva | leva | 0.10.1 | 2025-10-31 | MIT | ^18.0.0 or ^19.0.0 | 11 | 195.9 / 65.1 |
+| Tool | npm package | Latest version | Published | License (npm field) | React peer | React Native peer | Runtime deps | Min / gzip KB | Size source |
+|---|---|---|---|---|---|---|---|---|---|
+| Motion | motion | 15.0.1 | 2026-12-04 | MIT | ^18.0.0 or ^19.0.0 | none declared | 1 | 196.2 / 68.2 | [Bundlephobia API](https://bundlephobia.com/package/motion@15.0.1), 2026-12-05 |
+| AutoAnimate | @formkit/auto-animate | 0.11.0 | 2026-11-23 | MIT | none declared | none declared | 0 | 10.4 / 4.0 | [Bundlephobia API](https://bundlephobia.com/package/@formkit/auto-animate@0.11.0), 2026-12-05 |
+| React Spring | @react-spring/web | 10.1.2 | 2026-06-24 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0.0 | none declared | 5 | 50.1 / 19.8 | [Bundlephobia API](https://bundlephobia.com/package/@react-spring/web@10.1.2), 2026-12-05 |
+| GSAP | gsap | 3.15.1 | 2026-11-04 | GSAP 'no charge' license | none declared | none declared | 0 | 69.0 / 26.8 | [Bundlephobia API](https://bundlephobia.com/package/gsap@3.15.1), 2026-12-05 |
+| Lenis | lenis | 1.3.30 | 2026-12-01 | MIT | >=17.0.0 | none declared | 0 | 21.9 / 6.2 | [Bundlephobia API](https://bundlephobia.com/package/lenis@1.3.30), 2026-12-05 |
+| Anime.js | animejs | 5.0.0 | 2026-12-01 | MIT | none declared | none declared | 0 | 127.4 / 44.5 | [Bundlephobia API](https://bundlephobia.com/package/animejs@5.0.0), 2026-12-05 |
+| Rive | @rive-app/react-canvas | 4.42.0 | 2026-12-03 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0 | none declared | 1 | 375.7 / 93.3 | [Bundlephobia API](https://bundlephobia.com/package/@rive-app/react-canvas@4.42.0), 2026-12-05 |
+| Lottie | lottie-web | 5.13.0 | 2025-05-21 | MIT | none declared | none declared | 0 | 298.7 / 75.0 | [Bundlephobia API](https://bundlephobia.com/package/lottie-web@5.13.0), 2026-12-05 |
+| three.js | three | 0.187.0 | 2026-10-30 | MIT | none declared | none declared | 0 | 724.9 / 181.3 | [Bundlephobia API](https://bundlephobia.com/package/three@0.187.0), 2026-12-05 |
+| React Three Fiber | @react-three/fiber | 9.8.2 | 2026-10-14 | MIT | >=19 <19.4 | >=0.78 | 10 | 178.6 / 56.3 | [Bundlephobia API](https://bundlephobia.com/package/@react-three/fiber@9.8.2), 2026-12-05 |
+| Spline | @splinetool/react-spline | 4.2.0 | 2026-11-05 | not stated on npm | any | none declared | 4 | 4.0 / 1.9 | [Bundlephobia API](https://bundlephobia.com/package/@splinetool/react-spline@4.2.0), 2026-12-05 |
+| React Native Reanimated | react-native-reanimated | 4.8.1 | 2026-12-04 | MIT | any | 0.87 - 0.89 | 2 | not measured | none |
+| React Native Gesture Handler | react-native-gesture-handler | 3.5.1 | 2026-12-01 | MIT | any | any | 2 | not measured | none |
+| React Native Skia | @shopify/react-native-skia | 2.14.0 | 2026-10-01 | MIT | >=19.0 | >=0.78 | 6 | not measured | none |
+| lottie-react-native | lottie-react-native | 7.5.1 | 2026-11-13 | Apache-2.0 | >=19.2 | >=0.84 | 0 | not measured | none |
+| Rive for React Native | rive-react-native | 9.8.6 | 2026-10-15 | MIT | any | any | 0 | not measured | none |
+| Swup | swup | 4.10.0 | 2026-09-03 | MIT | none declared | none declared | 2 | 25.9 / 9.0 | [Bundlephobia API](https://bundlephobia.com/package/swup@4.10.0), 2026-12-05 |
+| Barba.js | @barba/core | 2.10.3 | 2024-08-12 | MIT | none declared | none declared | 2 | 30.5 / 9.6 | [Bundlephobia API](https://bundlephobia.com/package/@barba/core@2.10.3), 2026-12-05 |
+| Theatre.js | @theatre/core | 0.7.2 | 2024-05-19 | Apache-2.0 | none declared | none declared | 1 | 97.7 / 30.7 | [Bundlephobia API](https://bundlephobia.com/package/@theatre/core@0.7.2), 2026-12-05 |
+| use-gesture | @use-gesture/react | 10.3.1 | 2024-03-21 | MIT | >= 16.8.0 | none declared | 1 | 27.9 / 8.7 | [Bundlephobia API](https://bundlephobia.com/package/@use-gesture/react@10.3.1), 2026-12-05 |
+| Babylon.js | @babylonjs/core | 9.38.1 | 2026-12-01 | Apache-2.0 | none declared | none declared | 0 | 8158.5 / 1819.1 | [Bundlephobia API](https://bundlephobia.com/package/@babylonjs/core@9.38.1), 2026-12-05 |
+| AOS | aos | 2.3.4 | 2018-10-03 | MIT | none declared | none declared | 3 | 13.8 / 4.6 | [Bundlephobia API](https://bundlephobia.com/package/aos@2.3.4), 2026-12-05 |
+| tw-animate-css | tw-animate-css | 1.4.0 | 2025-09-24 | MIT | none declared | none declared | 0 | not measured | none |
+| Leva | leva | 0.10.1 | 2025-10-31 | MIT | ^18.0.0 or ^19.0.0 | none declared | 11 | 195.9 / 65.1 | [Bundlephobia API](https://bundlephobia.com/package/leva@0.10.1), 2026-12-05 |
 
 Data read on 2026-12-05 from the npm registry (version, publish date, license field, peer and runtime dependencies) and the Bundlephobia API (minified and gzip size of the whole package, default import, so tree-shaking can make real bundles smaller).
-Not recorded: SSR support and framework-specific behavior. These need a test in your own stack, so check the project docs. A license shown here is the npm field only. The license notes above and the LICENSE file in each repo decide.
+Not recorded: SSR support, Tailwind compatibility and other framework-specific behavior. These need a test in your own stack, so check the project docs. A license shown here is the npm field only. The license notes above and the LICENSE file in each repo decide.
 Not listed: native and built-in tools (SwiftUI, Jetpack Compose, Flutter, View Transition API, Web Animations API), which have no npm package.
 <!-- END generated:compat -->
 

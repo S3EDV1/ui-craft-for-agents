@@ -35,6 +35,6 @@ Motion, GSAP and Lenis can all control animation or scroll. Using them together 
 ## Before you use a library
 
 - Is the license in the reference file marked verified, with a date? If not, treat it as unverified.
-- Does it match the project's framework and version? Compare the React peer range and Tailwind version with the compatibility table in `references/motion-engines.md`. SSR behavior is not recorded there, so check the project's docs and test it.
+- Does it match the project's framework and version? Compare the project's React (or React Native) version with the peer ranges in the compatibility table in `references/motion-engines.md`. SSR behavior and Tailwind compatibility are not recorded there, so check the project's docs and test it.
 - Is the repo active? Check the last release date yourself, do not assume.
 - Copying components from a collection is not the same as depending on a package. Read the license for redistribution limits.

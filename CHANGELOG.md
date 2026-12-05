@@ -2,6 +2,11 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (review round 3)
+- Fixed `references/library-choice.md`: it told the agent to compare a Tailwind version against a table with no Tailwind data. It now points to the React and React Native peer ranges and says SSR and Tailwind compatibility are not recorded.
+- The eval runner no longer uses a hardcoded list of animation libraries. It derives them from the data file, and `selftest` now fails if any engine in the data is not counted by the one-engine check (this caught `rive-react-native`). Tools that are not engines (Leva, use-gesture, Gesture Handler, tw-animate-css) are marked `counts_as_engine: false` in the data file.
+- Compatibility table: separate React and React Native peer columns, and a per-row size source (Bundlephobia link) with the date it was read.
+
 ## 2026-12-05 (review round 2)
 Fixes after a second review. Each point was checked against the repo first.
 - Made the skill portable. Its references, data and example images now live inside `skills/ui-design-engineer/` (`references/`, `data/`, `assets/examples/`), and nothing in SKILL.md points outside the folder. The old `animation/`, `stitch-skills/` and `images/` folders were moved into it.
