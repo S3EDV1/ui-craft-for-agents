@@ -47,7 +47,15 @@ To re-check every link: `scripts/check_links.sh`
 
 ## Previews
 
-Design screenshots will be added here when available.
+Screens designed in Google Stitch for a sample Arabic RTL location-sharing app, in one consistent style.
+
+![Stitch canvas with 11 screens](images/stitch-canvas-overview.png)
+*All 11 screens on the Stitch canvas: home, live map, share link, request, settings, history and more.*
+
+| Live map | Settings |
+|---|---|
+| ![Live map screen](images/stitch-live-map-screen.png) | ![Settings screen with confirm dialog](images/stitch-settings-screen.png) |
+| *Live map with active shares and a share-link button* | *Settings with a confirm dialog for stopping all shares* |
 
 ## Maintenance
 
