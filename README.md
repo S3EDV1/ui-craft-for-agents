@@ -98,27 +98,25 @@ Four illustrative UI designs. Click an image to open it full size.
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/showcase/design-1-thumb.jpg" alt="Arabic mobile video editor with export settings, caption controls, a video timeline, and a project list." width="440"></a><br>
-      <sub>Dark, warm coral to amber accent</sub>
+      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/showcase/design-1-thumb.jpg" alt="Arabic video editor with a scene properties panel, a vertical video preview, a three-track timeline, a media library and export settings." width="440"></a><br>
+      <sub>Video editor with a scene timeline, media library and export settings</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/showcase/design-2-thumb.jpg" alt="Arabic video translation workflow with source captions, English translations, audio status, and language selection." width="440"></a><br>
-      <sub>Light and dark greens with amber</sub>
+      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/showcase/design-2-thumb.jpg" alt="Three screens showing a translation project's progress steps, source captions beside English translations in a review table, and export settings." width="440"></a><br>
+      <sub>Translation review with source captions beside English translations</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/showcase/design-3-thumb.jpg" alt="Dark secure-connection desktop dashboard showing protection status, session time, and network speed metrics." width="440"></a><br>
-      <sub>Deep navy with a violet accent</sub>
+      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/showcase/design-3-thumb.jpg" alt="Three screens showing a server location list, secure connection status with speed and session information, and privacy controls." width="440"></a><br>
+      <sub>Connection status, server list and privacy controls</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/showcase/design-4-thumb.jpg" alt="Light voice-selection desktop interface with speaker profiles and an audio waveform preview." width="440"></a><br>
-      <sub>Soft lilac, pink to violet gradient</sub>
+      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/showcase/design-4-thumb.jpg" alt="Audio editor showing original and cleaned waveforms on a timeline, a voice profile with tone and pitch controls, and export and recording options." width="440"></a><br>
+      <sub>Audio editor with original and cleaned waveforms, voice profile and export</sub>
     </td>
   </tr>
 </table>
-
-The last two thumbnails (3 and 4) show cropped views of a single window. Click either thumbnail to open the original image with all three windows.
 
 ## React component collections
 
