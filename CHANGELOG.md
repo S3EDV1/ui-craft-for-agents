@@ -3,6 +3,7 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## 2026-12-05 (review round 6 fixes)
+- README: one line under the example images explains that thumbnails 3 and 4 are crops of one window. SKILL.md `metadata.version` is now 1.1.0 for the v1.1.0 release.
 - SOURCES.md no longer cuts license text at 160 characters, so the redistribution limits of React Bits and Animate UI are shown in full.
 - `check_skill.py` now rejects dates that are not real calendar dates (for example 2026-99-99).
 - Both workflows use `actions/checkout@v7` (Node 24) and `permissions: contents: read`.

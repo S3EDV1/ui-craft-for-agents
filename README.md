@@ -118,6 +118,8 @@ Four illustrative UI designs. Click an image to open it full size.
   </tr>
 </table>
 
+The last two thumbnails (3 and 4) show cropped views of a single window. Click either thumbnail to open the original image with all three windows.
+
 ## React component collections
 
 Copy-paste collections for React and Tailwind, plus CSS effects, loaders and animated icons. Each entry says what its license allows. Code and asset licenses can differ, so read the notes before shipping. Details: [ui-component-collections.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/ui-component-collections.md).
