@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Validates skills/ui-design-engineer. Run from the repo root: python3 scripts/check_skill.py
+Exit 1 on any problem. Checks: frontmatter and folder name, every path in the skill resolves
+inside the skill folder, relative Markdown links in the repo exist, Stitch counts match the data file."""
+import json, os, re, sys
+
+ROOT = os.getcwd()
+SK = 'skills/ui-design-engineer'
+errors = []
+def err(m): errors.append(m)
+
+# 1. frontmatter
+text = open(f'{SK}/SKILL.md', encoding='utf-8').read()
+m = re.match(r'---\n(.*?)\n---\n', text, re.S)
+if not m: sys.exit('SKILL.md has no frontmatter')
+fm = {}
+for line in m.group(1).split('\n'):
+    if re.match(r'^[A-Za-z_-]+:', line):
+        k, _, v = line.partition(':'); fm[k] = v.strip()
+name = fm.get('name', '')
+if name != os.path.basename(SK): err(f"frontmatter name '{name}' does not match folder '{os.path.basename(SK)}'")
+if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', name) or len(name) > 64: err('name must be lowercase letters, digits and single hyphens, max 64 chars')
+d = fm.get('description', '')
+if not d or len(d) > 1024: err(f'description must be 1-1024 chars (is {len(d)})')
+if len(fm.get('compatibility', '')) > 500: err('compatibility longer than 500 chars')
+
+# 2. paths inside the skill resolve inside the skill folder
+PATH = re.compile(r'`([A-Za-z0-9_][A-Za-z0-9_./-]*\.(?:md|json|png|py|sh|txt|yml))`')
+LINK = re.compile(r'\]\((?!https?://|#|mailto:)([^)#\s]+)')
+skill_files = [os.path.join(dp, f) for dp, _, fs in os.walk(SK) for f in fs if f.endswith('.md')]
+for f in skill_files:
+    t = open(f, encoding='utf-8').read()
+    for ref in set(PATH.findall(t)) | set(LINK.findall(t)):
+        cands = [os.path.normpath(os.path.join(SK, ref)), os.path.normpath(os.path.join(os.path.dirname(f), ref))]
+        hit = [c for c in cands if os.path.exists(c)]
+        if not hit:
+            # allow references to repo files outside the skill only if written as a plain word, not a path in backticks
+            err(f'{f}: path `{ref}` not found inside the skill folder'); continue
+        if not any(c == SK or c.startswith(SK + '/') for c in hit): err(f'{f}: path `{ref}` points outside the skill folder')
+# files the skill relies on must exist
+for need in ['data/sources.json', 'assets/examples/design-1.png', 'assets/examples/design-2.png', 'assets/examples/design-3.png', 'assets/examples/design-4.png']:
+    if not os.path.exists(f'{SK}/{need}'): err(f'missing {SK}/{need}')
+
+# 3. relative links in all repo Markdown files exist
+for dp, dn, fs in os.walk('.'):
+    dn[:] = [x for x in dn if x != '.git']
+    for f in fs:
+        if not f.endswith('.md'): continue
+        p = os.path.join(dp, f); t = open(p, encoding='utf-8').read()
+        for ref in LINK.findall(t):
+            if not os.path.exists(os.path.normpath(os.path.join(dp, ref))): err(f'{p}: broken relative link {ref}')
+
+# 4. Stitch counts
+data = json.load(open(f'{SK}/data/sources.json', encoding='utf-8'))
+skills = data['stitch']['skills']
+st = open(f'{SK}/references/stitch-skills.md', encoding='utf-8').read()
+mm = re.search(r'\*\*(\d+) skills\*\*: (\d+) in stitch-design, (\d+) in stitch-build, (\d+) in stitch-utilities', st)
+if not mm: err('stitch-skills.md: count sentence not found')
+else:
+    got = tuple(int(x) for x in mm.groups())
+    want = (len(skills),) + tuple(sum(1 for s in skills if s['plugin'] == p) for p in ('stitch-design', 'stitch-build', 'stitch-utilities'))
+    if got != want: err(f'stitch-skills.md says {got}, data file has {want}')
+# every motion library's first URL appears in the reference prose
+mt = open(f'{SK}/references/motion-engines.md', encoding='utf-8').read()
+for lib in data['motion']:
+    if lib['urls'] and lib['urls'][0].rstrip('/') not in mt: err(f"data file lists {lib['name']} but its URL {lib['urls'][0]} is not in motion-engines.md")
+
+if errors:
+    print('FAILED'); [print(' -', e) for e in errors]; sys.exit(1)
+print('skill checks passed')

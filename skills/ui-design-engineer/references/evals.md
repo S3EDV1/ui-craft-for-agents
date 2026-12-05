@@ -1,6 +1,6 @@
 # Acceptance prompts (manual)
 
-These are manual checks. They are not automated. Run each prompt with and without the skill and compare.
+Run each prompt with and without the skill and compare. The repo's `evals/` folder (outside this skill folder) has a runner that checks the files an agent produced for these prompts, with pass and fail fixtures. Its checks are static heuristics, and judging the design itself is still manual.
 
 | Prompt | The skill should make the agent... | Fail if... |
 |---|---|---|

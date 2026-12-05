@@ -1,0 +1,3 @@
+:root{--color-bg:#1b1410;--color-surface:#241a14;--color-text:#f3e9df;--color-accent:#d98e3a;}
+body{background:var(--color-bg);color:var(--color-text)}
+@media (prefers-reduced-motion: no-preference){.hero{transition:transform .3s}}

@@ -2,6 +2,16 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (review round 2)
+Fixes after a second review. Each point was checked against the repo first.
+- Made the skill portable. Its references, data and example images now live inside `skills/ui-design-engineer/` (`references/`, `data/`, `assets/examples/`), and nothing in SKILL.md points outside the folder. The old `animation/`, `stitch-skills/` and `images/` folders were moved into it.
+- One data file, `skills/ui-design-engineer/data/sources.json`, is now the source for SOURCES.md, the Stitch pages table, the Stitch skills table and the compatibility table. `scripts/build_sources.py` builds them, and `--check` fails if they are stale.
+- Added a compatibility table for the motion engines: latest version, publish date, license field, React peer range, runtime dependencies and package size, read from the npm registry and the Bundlephobia API on 2026-12-05. SSR support is not recorded, because it needs a test per framework. Native tools without an npm package are not in the table.
+- Added `scripts/check_skill.py`: frontmatter and folder name, every path in the skill resolves inside the skill folder, relative Markdown links exist, the Stitch skill count matches the data file.
+- Added `evals/` with five cases, a runner that checks the files an agent produced, and pass and fail fixtures that CI runs to test the checks themselves. These are static checks. They do not run an agent, and no agent results are stored.
+- The link workflow now also runs on pull requests, together with the skill and generated-file checks.
+- Example designs: the README now shows the four images as a plain showcase. Platform labels and app names were removed from the text and the image files were renamed.
+
 ## 2026-12-05 (review fixes)
 Fixes after a strict external review. Each claim was checked against its source before changing anything.
 - Added the agent skill `skills/ui-design-engineer` (SKILL.md with workflow, library-choice rules, design system, visual review, Arabic/RTL checklist, manual acceptance prompts), following the Agent Skills specification.
@@ -16,10 +26,10 @@ Fixes after a strict external review. Each claim was checked against its source 
 ## 2026-12-05 (later)
 - Rewrote the README intro and the GitHub description and topics.
 - Removed the earlier sample Stitch preview images and the Previews section. Only the 4 approved example designs remain.
-- Added 4 example designs (iOS Arabic video editor, Android dubbing, Windows VPN, Mac voice changer) in images/examples/ and a README section.
+- Added 4 example designs and a README section for them.
 
 ## 2026-12-05
-- Replaced the copied Stitch docs with short original summaries and source links (stitch-skills/README.md). Git history was reset so the copies are not kept.
+- Replaced the copied Stitch docs with short original summaries and source links (the Stitch skills summary). Git history was reset so the copies are not kept.
 - Redesigned README to follow the Standard Readme spec (badges, short description, table of contents, tables, previews section). Repo made public.
 - Added Stitch design screenshots (images/) to the README Previews section, with the overview cropped to the screens only.
 - Added SOURCES.md, MAINTENANCE.md and CHANGELOG.md.

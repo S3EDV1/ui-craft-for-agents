@@ -69,7 +69,40 @@ Licenses come from the GitHub license field or the vendor's own page.
 | Web Animations API (https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) | Native browser animation API | Web standard | Check browser support for the features you use |
 | Leva (https://github.com/pmndrs/leva) | Debug controls for tweaking values | MIT | Last push on GitHub: 2025-11. A dev tool, not for production UI. |
 
-Compatibility (React versions, SSR, bundle size) is not recorded here. Check each project's own docs before adding it.
+## Compatibility data
+
+<!-- BEGIN generated:compat -->
+| Tool | npm package | Latest version | Published | License (npm field) | React peer range | Runtime deps | Min / gzip KB |
+|---|---|---|---|---|---|---|---|
+| Motion | motion | 15.0.1 | 2026-12-04 | MIT | ^18.0.0 or ^19.0.0 | 1 | 196.2 / 68.2 |
+| AutoAnimate | @formkit/auto-animate | 0.11.0 | 2026-11-23 | MIT | none declared | 0 | 10.4 / 4.0 |
+| React Spring | @react-spring/web | 10.1.2 | 2026-06-24 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0.0 | 5 | 50.1 / 19.8 |
+| GSAP | gsap | 3.15.1 | 2026-11-04 | GSAP 'no charge' license | none declared | 0 | 69.0 / 26.8 |
+| Lenis | lenis | 1.3.30 | 2026-12-01 | MIT | >=17.0.0 | 0 | 21.9 / 6.2 |
+| Anime.js | animejs | 5.0.0 | 2026-12-01 | MIT | none declared | 0 | 127.4 / 44.5 |
+| Rive | @rive-app/react-canvas | 4.42.0 | 2026-12-03 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0 | 1 | 375.7 / 93.3 |
+| Lottie | lottie-web | 5.13.0 | 2025-05-21 | MIT | none declared | 0 | 298.7 / 75.0 |
+| three.js | three | 0.187.0 | 2026-10-30 | MIT | none declared | 0 | 724.9 / 181.3 |
+| React Three Fiber | @react-three/fiber | 9.8.2 | 2026-10-14 | MIT | >=19 <19.4 | 10 | 178.6 / 56.3 |
+| Spline | @splinetool/react-spline | 4.2.0 | 2026-11-05 | not stated on npm | any | 4 | 4.0 / 1.9 |
+| React Native Reanimated | react-native-reanimated | 4.8.1 | 2026-12-04 | MIT | any | 2 | not measured |
+| React Native Gesture Handler | react-native-gesture-handler | 3.5.1 | 2026-12-01 | MIT | any | 2 | not measured |
+| React Native Skia | @shopify/react-native-skia | 2.14.0 | 2026-10-01 | MIT | >=19.0 | 6 | not measured |
+| lottie-react-native | lottie-react-native | 7.5.1 | 2026-11-13 | Apache-2.0 | >=19.2 | 0 | not measured |
+| Rive for React Native | rive-react-native | 9.8.6 | 2026-10-15 | MIT | any | 0 | not measured |
+| Swup | swup | 4.10.0 | 2026-09-03 | MIT | none declared | 2 | 25.9 / 9.0 |
+| Barba.js | @barba/core | 2.10.3 | 2024-08-12 | MIT | none declared | 2 | 30.5 / 9.6 |
+| Theatre.js | @theatre/core | 0.7.2 | 2024-05-19 | Apache-2.0 | none declared | 1 | 97.7 / 30.7 |
+| use-gesture | @use-gesture/react | 10.3.1 | 2024-03-21 | MIT | >= 16.8.0 | 1 | 27.9 / 8.7 |
+| Babylon.js | @babylonjs/core | 9.38.1 | 2026-12-01 | Apache-2.0 | none declared | 0 | 8158.5 / 1819.1 |
+| AOS | aos | 2.3.4 | 2018-10-03 | MIT | none declared | 3 | 13.8 / 4.6 |
+| tw-animate-css | tw-animate-css | 1.4.0 | 2025-09-24 | MIT | none declared | 0 | not measured |
+| Leva | leva | 0.10.1 | 2025-10-31 | MIT | ^18.0.0 or ^19.0.0 | 11 | 195.9 / 65.1 |
+
+Data read on 2026-12-05 from the npm registry (version, publish date, license field, peer and runtime dependencies) and the Bundlephobia API (minified and gzip size of the whole package, default import, so tree-shaking can make real bundles smaller).
+Not recorded: SSR support and framework-specific behavior. These need a test in your own stack, so check the project docs. A license shown here is the npm field only. The license notes above and the LICENSE file in each repo decide.
+Not listed: native and built-in tools (SwiftUI, Jetpack Compose, Flutter, View Transition API, Web Animations API), which have no npm package.
+<!-- END generated:compat -->
 
 ## Notes
 - Skipped: Popmotion (returned 403 to my check, and Motion supersedes it), docs.rive.app (did not load; rive.app/docs works instead), swup.js (bad domain; swup.js.org works).
@@ -77,7 +110,7 @@ Compatibility (React versions, SSR, bundle size) is not recorded here. Check eac
 - Licenses were read from GitHub's license field. Motion+, Rive plans, Spline and LottieFiles assets have paid tiers; check current prices on their sites before buying.
 
 ## Starting points by job (not defaults for every project)
-Pick one engine per job and add another only when the project needs it. Combining Motion, GSAP and Lenis is a project-specific decision, because they can compete for control of animation and scroll. See skills/ui-design-engineer/references/library-choice.md.
+Pick one engine per job and add another only when the project needs it. Combining Motion, GSAP and Lenis is a project-specific decision, because they can compete for control of animation and scroll. See `references/library-choice.md`.
 - React web app: Motion for component animation. Add GSAP only for complex timelines or scroll sequences. Add Lenis only if smooth scrolling is a design requirement and you have tested keyboard and anchor behavior.
 - Vector or illustrated animation: Rive (interactive) or Lottie (playback only). 3D: three.js or React Three Fiber, only when 3D is the point.
 - Mobile app (React Native): Reanimated + Gesture Handler. Rive or Lottie for vector animation, Skia for custom effects.

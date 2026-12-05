@@ -1,6 +1,6 @@
 # Library choice rules
 
-Sources and licenses live in `animation/motion-engines-reference.md` and `animation/ui-component-collections-reference.md`. This file only says how to choose.
+Sources and licenses live in `references/motion-engines.md` and `references/ui-component-collections.md`. Versions, peer dependencies and sizes are in the compatibility table in `references/motion-engines.md`. This file only says how to choose.
 
 ## Order of preference
 
@@ -35,6 +35,6 @@ Motion, GSAP and Lenis can all control animation or scroll. Using them together 
 ## Before you use a library
 
 - Is the license in the reference file marked verified, with a date? If not, treat it as unverified.
-- Does it match the project's framework and version (React, Tailwind version, SSR)? Check its own docs.
+- Does it match the project's framework and version? Compare the React peer range and Tailwind version with the compatibility table in `references/motion-engines.md`. SSR behavior is not recorded there, so check the project's docs and test it.
 - Is the repo active? Check the last release date yourself, do not assume.
 - Copying components from a collection is not the same as depending on a package. Read the license for redistribution limits.

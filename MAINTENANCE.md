@@ -4,27 +4,32 @@ What is automated and what is manual. Nothing here is claimed unless it exists i
 
 ## Automated (GitHub Actions)
 
-- `.github/workflows/link-check.yml` runs `scripts/check_links.sh` on every push to main, every Saturday at 07:00 UTC, and on demand. It fails the run if any link fails. The workflow badge in README.md shows the latest result.
-- `scripts/check_links.sh` reads every URL in the Markdown files and exits 1 if any is not OK. A 403 is excused only for hosts listed with a reason in `scripts/link-allowlist.txt` (today: uiverse.io, which blocks command-line clients). Re-check allowlisted hosts by hand in a browser.
+`.github/workflows/link-check.yml` (workflow name "Checks") runs on every push to main, every pull request, every Saturday at 07:00 UTC, and on demand. It has two jobs:
+
+- **Skill, generated files and evals:** `python3 scripts/build_sources.py --check` (SOURCES.md and the generated tables match `skills/ui-design-engineer/data/sources.json`), `python3 scripts/check_skill.py` (frontmatter and folder name, every path in the skill resolves inside the skill folder, relative links exist, Stitch counts match the data file) and `python3 evals/run_evals.py selftest` (the eval checks work on their pass and fail fixtures).
+- **Link check:** `scripts/check_links.sh` reads every URL in the Markdown files and exits 1 if any is not OK. A 403 is excused only for hosts listed with a reason in `scripts/link-allowlist.txt` (today: uiverse.io, which blocks command-line clients). Re-check allowlisted hosts by hand in a browser.
+
+The workflow badge in README.md shows the latest result.
 
 ## Manual weekly review
 
 The Saturday review is done by the repo owner's assistant, not by GitHub. Each review:
 
 1. **Links.** Check the latest link-check run, or run `scripts/check_links.sh`. Fix moved URLs and remove dead ones from the reference files.
-2. **Stitch skills.** Compare the skills repo (https://github.com/google-labs-code/stitch-skills, the list of skills under `plugins/`) and the docs reference page (needs a real browser, the site is script-rendered) with `stitch-skills/README.md`. Update the summary in your own words. Never paste Google's page text, because this repo is public. If the repo and the docs page disagree, say so in the file.
+2. **Stitch skills.** Compare the skills repo (https://github.com/google-labs-code/stitch-skills, the list of skills under `plugins/`) and the docs reference page (needs a real browser, the site is script-rendered) with `skills/ui-design-engineer/data/sources.json` and `references/stitch-skills.md`. Update the data file and the summary in your own words. Never paste Google's page text, because this repo is public. If the repo and the docs page disagree, say so in the file.
 3. **Libraries.** Look for notable new or changed animation engines and free UI component libraries. Add one only if it is free for commercial use under a license you have read, has an official site or repo, and shows recent activity on GitHub. Record the code license, the asset license if different, and the date verified. If something is not verified, mark it Unverified.
 4. **Licenses.** Re-read the LICENSE file of any library whose entry changed. Update the "Notes on licenses" section if conditions changed.
-5. **Regenerate.** Run `python3 scripts/build_sources.py` to rebuild SOURCES.md from the reference files.
+5. **Regenerate.** Edit `skills/ui-design-engineer/data/sources.json` (Stitch list, library entries, versions), then run `python3 scripts/build_sources.py` to rebuild SOURCES.md and the generated tables. To refresh the compatibility table, re-read each package's latest version, peer dependencies and size from the npm registry and Bundlephobia and update its `npm` entry in the data file.
 6. **Changelog.** Add a dated entry to CHANGELOG.md, even if it says "no changes".
 
 ## Conventions
 
 - README.md follows the Standard Readme section order. CHANGELOG.md follows Keep a Changelog. Sources are listed in SOURCES.md.
-- The number of Stitch skills is stated in `stitch-skills/README.md` only. Other files link there instead of repeating the number.
+- The Stitch skills list lives in the data file. The count sentence in `references/stitch-skills.md` must match it (CI checks this). Other files link there instead of repeating the number.
+- The skill folder must stay self-contained: nothing in it may point outside the folder.
 
 ## What is not automated
 
-- Stitch and library changes are found by hand during the weekly review.
-- The acceptance prompts in `skills/ui-design-engineer/references/evals.md` are run by hand.
-- The example designs in `images/examples/` have no design specification yet (tokens, type, spacing). They are inspiration images only.
+- Stitch and library changes are found by hand during the weekly review, and the compatibility data is refreshed by hand.
+- SSR support and framework-specific behavior of the libraries are not recorded.
+- Running an agent on the eval prompts is manual. `evals/` checks the files an agent produced with static heuristics. No agent results are stored, and design quality still needs a human review.

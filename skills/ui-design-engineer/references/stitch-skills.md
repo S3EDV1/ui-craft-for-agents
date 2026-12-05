@@ -6,6 +6,7 @@ Skills are instructions for a coding agent (Gemini CLI, Claude Code, Cursor, Ant
 
 ## Pages
 
+<!-- BEGIN generated:stitch-pages -->
 | Topic | Source | In short |
 |---|---|---|
 | Get started | https://stitch.google.com/docs/skills/get-started | Install the plugin suite with the `plugins` CLI for your agent (or pick skills one by one, but many depend on each other), connect the Stitch MCP server, check it by listing projects, then make a first screen. The enhance-prompt skill turns a vague idea into a structured prompt. |
@@ -14,11 +15,13 @@ Skills are instructions for a coding agent (Gemini CLI, Claude Code, Cursor, Ant
 | Walkthrough videos | https://stitch.google.com/docs/skills/walkthrough-videos | The remotion skill turns Stitch screens into a demo video with fade, slide or zoom transitions, text overlays and a progress bar, previewed in Remotion Studio, then rendered to MP4. |
 | Taste | https://stitch.google.com/docs/skills/taste | The taste-design skill (community contribution) creates a DESIGN.md that avoids generic AI looks: restrained colors, no pure black, one accent, a musical-ratio type scale, banned overused fonts, spring-style motion. |
 | Reference | https://stitch.google.com/docs/skills/reference | The list of all skills, what each does and which MCP tools it uses. |
+<!-- END generated:stitch-pages -->
 
 Index of all pages: https://stitch.google.com/docs/skills/
 
-## The 16 skills
+## All skills
 
+<!-- BEGIN generated:stitch-skills -->
 | Plugin | Skill | What it does | On the docs page? |
 |---|---|---|---|
 | stitch-design | code-to-design | Runs the full import pipeline from a codebase into Stitch | yes |
@@ -37,6 +40,7 @@ Index of all pages: https://stitch.google.com/docs/skills/
 | stitch-utilities | site-md | Turns a project description into a SITE.md for the build loop | no (repo only) |
 | stitch-utilities | stitch-loop | The page-by-page baton build loop | yes |
 | stitch-utilities | taste-design | Generates a premium design system from a concept | yes |
+<!-- END generated:stitch-skills -->
 
 Install commands change, so read the install section of the repo README. Verified 2026-12-05: `npx skills add google-labs-code/stitch-skills --skill '*'` installs all skills, and `npx plugins add google-labs-code/stitch-skills` installs the three plugins.
 

@@ -1,14 +1,27 @@
-name: Link check
+name: Checks
 
 on:
   schedule:
     - cron: "0 7 * * 6"   # Saturdays 07:00 UTC
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 jobs:
+  skill:
+    name: Skill, generated files and evals
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generated files are up to date
+        run: python3 scripts/build_sources.py --check
+      - name: Skill layout and paths
+        run: python3 scripts/check_skill.py
+      - name: Eval fixtures
+        run: python3 evals/run_evals.py selftest
   links:
+    name: Link check
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

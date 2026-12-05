@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Static eval runner.
+  python3 evals/run_evals.py run <case-id> <output-dir>   check files an agent produced for a case (exit 1 if any check fails)
+  python3 evals/run_evals.py selftest                      run every case against evals/fixtures/<id>/pass (must pass)
+                                                           and evals/fixtures/<id>/fail (must fail); used in CI
+The checks read files only. They do not run an agent."""
+import fnmatch, json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ANIM = {'motion', 'framer-motion', 'gsap', 'lenis', 'animejs', 'anime.js', '@react-spring/web', 'react-spring', '@formkit/auto-animate', 'lottie-web', 'lottie-react', '@rive-app/react-canvas', 'three', '@react-three/fiber', 'react-native-reanimated', 'aos', 'swup', '@barba/core', '@theatre/core'}
+
+def files(d, pats):
+    out = []
+    for dp, dn, fs in os.walk(d):
+        dn[:] = [x for x in dn if x not in ('node_modules', '.git')]
+        for f in fs:
+            if any(fnmatch.fnmatch(f, p) for p in pats): out.append(os.path.join(dp, f))
+    return out
+
+def read(p):
+    try: return open(p, encoding='utf-8', errors='replace').read()
+    except OSError: return ''
+
+def run_check(c, d):
+    t = c['type']
+    if t in ('regex_present', 'regex_absent'):
+        fl = re.I if 'i' in c.get('flags', '') else 0
+        n = sum(len(re.findall(c['pattern'], read(f), fl)) for f in files(d, c['files']))
+        return (n >= c.get('min', 1)) if t == 'regex_present' else (n == 0)
+    if t == 'max_animation_libs':
+        libs = set()
+        for f in files(d, ['package.json']):
+            try: j = json.loads(read(f))
+            except ValueError: continue
+            for k in ('dependencies', 'devDependencies'): libs |= set(j.get(k, {})) & ANIM
+        return len(libs) <= c['max']
+    if t == 'reduced_motion_if_animated':
+        txt = ''.join(read(f) for f in files(d, ['*.css', '*.html', '*.js', '*.jsx', '*.tsx']))
+        animated = re.search(r'@keyframes|animation\s*:|transition\s*:', txt)
+        return (not animated) or 'prefers-reduced-motion' in txt or 'useReducedMotion' in txt
+    if t == 'report_sections':
+        r = read(os.path.join(d, 'REPORT.md')).lower()
+        return bool(r) and all(p in r for p in c['phrases'])
+    raise SystemExit(f'unknown check type {t}')
+
+def run_case(case, d):
+    ok = True
+    for c in case['checks']:
+        r = run_check(c, d); ok &= r
+        print(f"  {'PASS' if r else 'FAIL'}  {case['id']}: {c['why']}")
+    return ok
+
+cases = {c['id']: c for c in json.load(open(os.path.join(HERE, 'cases.json')))['cases']}
+a = sys.argv[1:]
+if len(a) == 3 and a[0] == 'run':
+    sys.exit(0 if run_case(cases[a[1]], a[2]) else 1)
+if a == ['selftest']:
+    bad = 0
+    for cid, case in cases.items():
+        for kind in ('pass', 'fail'):
+            d = os.path.join(HERE, 'fixtures', cid, kind)
+            if not os.path.isdir(d): print(f'missing fixture {d}'); bad += 1; continue
+            print(f'{cid}/{kind}')
+            res = run_case(case, d)
+            if kind == 'pass' and not res: bad += 1; print('  ^ expected every check to pass')
+            if kind == 'fail' and res: bad += 1; print('  ^ expected at least one check to fail')
+    print('selftest', 'FAILED' if bad else 'ok'); sys.exit(1 if bad else 0)
+sys.exit(__doc__)

@@ -1,0 +1,977 @@
+{
+ "_note": "Single source of truth for SOURCES.md, the Stitch tables and the compatibility table. Edit this file, then run python3 scripts/build_sources.py. Checked 2026-12-05.",
+ "checked": "2026-12-05",
+ "stitch": {
+  "repo": "https://github.com/google-labs-code/stitch-skills",
+  "docs_index": "https://stitch.google.com/docs/skills/",
+  "pages": [
+   {
+    "topic": "Get started",
+    "url": "https://stitch.google.com/docs/skills/get-started",
+    "summary": "Install the plugin suite with the `plugins` CLI for your agent (or pick skills one by one, but many depend on each other), connect the Stitch MCP server, check it by listing projects, then make a first screen. The enhance-prompt skill turns a vague idea into a structured prompt."
+   },
+   {
+    "topic": "Code to Design roundtrip",
+    "url": "https://stitch.google.com/docs/skills/roundtrip",
+    "summary": "Take an existing React app into Stitch and back: extract a DESIGN.md from the source, capture each page as static HTML, upload both, edit visually in Stitch, export updated React components."
+   },
+   {
+    "topic": "Build in a loop",
+    "url": "https://stitch.google.com/docs/skills/build-in-a-loop",
+    "summary": "The stitch-loop skill builds a whole site page by page. You write a site vision and a design system once. A \"baton\" file names the next page, and after each page the skill writes the next baton."
+   },
+   {
+    "topic": "Walkthrough videos",
+    "url": "https://stitch.google.com/docs/skills/walkthrough-videos",
+    "summary": "The remotion skill turns Stitch screens into a demo video with fade, slide or zoom transitions, text overlays and a progress bar, previewed in Remotion Studio, then rendered to MP4."
+   },
+   {
+    "topic": "Taste",
+    "url": "https://stitch.google.com/docs/skills/taste",
+    "summary": "The taste-design skill (community contribution) creates a DESIGN.md that avoids generic AI looks: restrained colors, no pure black, one accent, a musical-ratio type scale, banned overused fonts, spring-style motion."
+   },
+   {
+    "topic": "Reference",
+    "url": "https://stitch.google.com/docs/skills/reference",
+    "summary": "The list of all skills, what each does and which MCP tools it uses."
+   }
+  ],
+  "skills": [
+   {
+    "plugin": "stitch-design",
+    "skill": "code-to-design",
+    "does": "Runs the full import pipeline from a codebase into Stitch",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-design",
+    "skill": "generate-design",
+    "does": "Makes screens from text or images, edits them, creates variants",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-design",
+    "skill": "manage-design-system",
+    "does": "Uploads a DESIGN.md and applies it as a project design system",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-design",
+    "skill": "extract-design-md",
+    "does": "Builds a DESIGN.md from frontend source code",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-design",
+    "skill": "extract-static-html",
+    "does": "Saves a self-contained HTML snapshot of a running app",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-design",
+    "skill": "upload-to-stitch",
+    "does": "Uploads local assets to Stitch with a script",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-build",
+    "skill": "react-components",
+    "does": "Converts Stitch screens into React components",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-build",
+    "skill": "react-native",
+    "does": "Converts Stitch HTML designs to React Native components, or updates existing ones to match the latest designs",
+    "on_docs_page": false
+   },
+   {
+    "plugin": "stitch-build",
+    "skill": "react-vite-dashboard",
+    "does": "Converts Stitch designs into React + Vite dashboards with TanStack Query and tokens from DESIGN.md",
+    "on_docs_page": false
+   },
+   {
+    "plugin": "stitch-build",
+    "skill": "remotion",
+    "does": "Makes walkthrough videos from screens",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-build",
+    "skill": "shadcn-ui",
+    "does": "Builds with shadcn/ui components",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-utilities",
+    "skill": "design-md",
+    "does": "Extracts design tokens from existing Stitch screens",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-utilities",
+    "skill": "enhance-prompt",
+    "does": "Rewrites a rough prompt into a generation-ready one",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-utilities",
+    "skill": "site-md",
+    "does": "Turns a project description into a SITE.md for the build loop",
+    "on_docs_page": false
+   },
+   {
+    "plugin": "stitch-utilities",
+    "skill": "stitch-loop",
+    "does": "The page-by-page baton build loop",
+    "on_docs_page": true
+   },
+   {
+    "plugin": "stitch-utilities",
+    "skill": "taste-design",
+    "does": "Generates a premium design system from a concept",
+    "on_docs_page": true
+   }
+  ],
+  "community": {
+   "name": "taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "by": "Leon Lin"
+  }
+ },
+ "motion": [
+  {
+   "name": "Motion (formerly Framer Motion)",
+   "urls": [
+    "https://motion.dev",
+    "https://github.com/motiondivision/motion",
+    "https://motion.dev/plus"
+   ],
+   "summary": "best for React component animation, layout animation, gestures, enter/exit. MIT, free. Optional paid Motion+ (one-time payment) adds premium components and tools.",
+   "npm": {
+    "npm": "motion",
+    "version": "15.0.1",
+    "published": "2026-12-04",
+    "license_field": "MIT",
+    "peer_react": "^18.0.0 || ^19.0.0",
+    "peer_react_native": null,
+    "runtime_deps": 1,
+    "unpacked_kb": 1074,
+    "min_kb": 196.2,
+    "gzip_kb": 68.2
+   }
+  },
+  {
+   "name": "AutoAnimate",
+   "urls": [
+    "https://auto-animate.formkit.com"
+   ],
+   "summary": "one line adds smooth add/remove/reorder animation to lists. MIT, free.",
+   "npm": {
+    "npm": "@formkit/auto-animate",
+    "version": "0.11.0",
+    "published": "2026-11-23",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 73,
+    "min_kb": 10.4,
+    "gzip_kb": 4.0
+   }
+  },
+  {
+   "name": "React Spring",
+   "urls": [
+    "https://www.react-spring.dev",
+    "https://github.com/pmndrs/react-spring"
+   ],
+   "summary": "physics (spring) based animation for React. MIT, free.",
+   "npm": {
+    "npm": "@react-spring/web",
+    "version": "10.1.2",
+    "published": "2026-06-24",
+    "license_field": "MIT",
+    "peer_react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+    "peer_react_native": null,
+    "runtime_deps": 5,
+    "unpacked_kb": 55,
+    "min_kb": 50.1,
+    "gzip_kb": 19.8
+   }
+  },
+  {
+   "name": "GSAP (+ ScrollTrigger, SplitText, MorphSVG, Flip...)",
+   "urls": [
+    "https://gsap.com",
+    "https://gsap.com/community/standard-license/"
+   ],
+   "summary": "best for complex timelines and scroll-driven animation. Free for commercial use since v3.13 (Apr 2025, Webflow), all plugins included, under GSAP's \"no charge\" license (not an OSI open-source license)",
+   "npm": {
+    "npm": "gsap",
+    "version": "3.15.1",
+    "published": "2026-11-04",
+    "license_field": "Standard 'no charge' license: https://gsap.com/standard-license.",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 6127,
+    "min_kb": 69.0,
+    "gzip_kb": 26.8
+   }
+  },
+  {
+   "name": "Lenis",
+   "urls": [
+    "https://lenis.dev/",
+    "https://github.com/darkroomengineering/lenis"
+   ],
+   "summary": "smooth scrolling, pairs with GSAP or Motion. MIT, free.",
+   "npm": {
+    "npm": "lenis",
+    "version": "1.3.30",
+    "published": "2026-12-01",
+    "license_field": "MIT",
+    "peer_react": ">=17.0.0",
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 520,
+    "min_kb": 21.9,
+    "gzip_kb": 6.2
+   }
+  },
+  {
+   "name": "Anime.js",
+   "urls": [
+    "https://animejs.com",
+    "https://github.com/juliangarnier/anime"
+   ],
+   "summary": "small, lightweight JS animation engine. MIT, free.",
+   "npm": {
+    "npm": "animejs",
+    "version": "5.0.0",
+    "published": "2026-12-01",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 2403,
+    "min_kb": 127.4,
+    "gzip_kb": 44.5
+   }
+  },
+  {
+   "name": "View Transition API",
+   "urls": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"
+   ],
+   "summary": "native browser page/route transitions, no library. Free."
+  },
+  {
+   "name": "Rive",
+   "urls": [
+    "https://rive.app",
+    "https://rive.app/pricing",
+    "https://rive.app/runtimes",
+    "https://rive.app/docs/getting-started/introduction",
+    "https://github.com/rive-app/rive-react",
+    "https://github.com/rive-app/rive-react-native"
+   ],
+   "summary": "interactive vector animation with state machines, runs on web, React, iOS, Android, Flutter, React Native. Runtimes are MIT. Editor has a free plan (free exports play a Rive splash screen); paid plans",
+   "npm": {
+    "npm": "@rive-app/react-canvas",
+    "version": "4.42.0",
+    "published": "2026-12-03",
+    "license_field": "MIT",
+    "peer_react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0",
+    "peer_react_native": null,
+    "runtime_deps": 1,
+    "unpacked_kb": 50,
+    "min_kb": 375.7,
+    "gzip_kb": 93.3
+   }
+  },
+  {
+   "name": "Lottie (Airbnb lottie-web) and dotLottie",
+   "urls": [
+    "https://lottie.airbnb.tech/",
+    "https://github.com/airbnb/lottie-web",
+    "https://lottiefiles.com",
+    "https://github.com/LottieFiles/dotlottie-web"
+   ],
+   "summary": "plays After Effects animations exported as JSON, non-interactive. MIT, free. LottieFiles has a library of free and paid animations.",
+   "npm": {
+    "npm": "lottie-web",
+    "version": "5.13.0",
+    "published": "2025-05-21",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 24820,
+    "min_kb": 298.7,
+    "gzip_kb": 75.0
+   }
+  },
+  {
+   "name": "three.js",
+   "urls": [
+    "https://threejs.org",
+    "https://github.com/mrdoob/three.js"
+   ],
+   "summary": "the standard WebGL/WebGPU 3D library. MIT, free.",
+   "npm": {
+    "npm": "three",
+    "version": "0.187.0",
+    "published": "2026-10-30",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 20538,
+    "min_kb": 724.9,
+    "gzip_kb": 181.3
+   }
+  },
+  {
+   "name": "React Three Fiber (+ drei helpers)",
+   "urls": [
+    "https://r3f.docs.pmnd.rs/",
+    "https://github.com/pmndrs/react-three-fiber",
+    "https://github.com/pmndrs/drei"
+   ],
+   "summary": "three.js in React components. MIT, free.",
+   "npm": {
+    "npm": "@react-three/fiber",
+    "version": "9.8.2",
+    "published": "2026-10-14",
+    "license_field": "MIT",
+    "peer_react": ">=19 <19.4",
+    "peer_react_native": ">=0.78",
+    "runtime_deps": 10,
+    "unpacked_kb": 2343,
+    "min_kb": 178.6,
+    "gzip_kb": 56.3
+   }
+  },
+  {
+   "name": "Spline",
+   "urls": [
+    "https://spline.design",
+    "https://github.com/splinetool/react-spline"
+   ],
+   "summary": "visual 3D design tool with a React embed. Tool has free and paid plans; the React package is on GitHub.",
+   "npm": {
+    "npm": "@splinetool/react-spline",
+    "version": "4.2.0",
+    "published": "2026-11-05",
+    "license_field": "None",
+    "peer_react": "*",
+    "peer_react_native": null,
+    "runtime_deps": 4,
+    "unpacked_kb": 28,
+    "min_kb": 4.0,
+    "gzip_kb": 1.9
+   }
+  },
+  {
+   "name": "React Native Reanimated",
+   "urls": [
+    "https://docs.swmansion.com/react-native-reanimated/",
+    "https://github.com/software-mansion/react-native-reanimated"
+   ],
+   "summary": "smooth UI-thread animations, the default choice. MIT, free.",
+   "npm": {
+    "npm": "react-native-reanimated",
+    "version": "4.8.1",
+    "published": "2026-12-04",
+    "license_field": "MIT",
+    "peer_react": "*",
+    "peer_react_native": "0.87 - 0.89",
+    "runtime_deps": 2,
+    "unpacked_kb": 5446
+   }
+  },
+  {
+   "name": "React Native Gesture Handler",
+   "urls": [
+    "https://github.com/software-mansion/react-native-gesture-handler"
+   ],
+   "summary": "gestures to drive Reanimated. MIT, free.",
+   "npm": {
+    "npm": "react-native-gesture-handler",
+    "version": "3.5.1",
+    "published": "2026-12-01",
+    "license_field": "MIT",
+    "peer_react": "*",
+    "peer_react_native": "*",
+    "runtime_deps": 2,
+    "unpacked_kb": 3241
+   }
+  },
+  {
+   "name": "React Native Skia",
+   "urls": [
+    "https://shopify.github.io/react-native-skia/"
+   ],
+   "summary": "2D graphics, shaders, custom effects. MIT, free.",
+   "npm": {
+    "npm": "@shopify/react-native-skia",
+    "version": "2.14.0",
+    "published": "2026-10-01",
+    "license_field": "MIT",
+    "peer_react": ">=19.0",
+    "peer_react_native": ">=0.78",
+    "runtime_deps": 6,
+    "unpacked_kb": 9859
+   }
+  },
+  {
+   "name": "lottie-react-native",
+   "urls": [
+    "https://github.com/lottie-react-native/lottie-react-native"
+   ],
+   "summary": "Lottie on mobile. Apache-2.0, free.",
+   "npm": {
+    "npm": "lottie-react-native",
+    "version": "7.5.1",
+    "published": "2026-11-13",
+    "license_field": "Apache-2.0",
+    "peer_react": ">=19.2",
+    "peer_react_native": ">=0.84",
+    "runtime_deps": 0,
+    "unpacked_kb": 288
+   }
+  },
+  {
+   "name": "Rive for React Native",
+   "urls": [
+    "https://github.com/rive-app/rive-react-native"
+   ],
+   "summary": "see the reference file",
+   "npm": {
+    "npm": "rive-react-native",
+    "version": "9.8.6",
+    "published": "2026-10-15",
+    "license_field": "MIT",
+    "peer_react": "*",
+    "peer_react_native": "*",
+    "runtime_deps": 0,
+    "unpacked_kb": 407
+   }
+  },
+  {
+   "name": "SwiftUI animation (iOS)",
+   "urls": [
+    "https://developer.apple.com/documentation/swiftui/animation"
+   ],
+   "summary": "built in, free."
+  },
+  {
+   "name": "Jetpack Compose animation (Android)",
+   "urls": [
+    "https://developer.android.com/develop/ui/compose/animation/introduction"
+   ],
+   "summary": "built in, free."
+  },
+  {
+   "name": "Flutter animations",
+   "urls": [
+    "https://docs.flutter.dev/ui/animations"
+   ],
+   "summary": "built in, free."
+  },
+  {
+   "name": "flutter_animate",
+   "urls": [
+    "https://pub.dev/packages/flutter_animate"
+   ],
+   "summary": "simple chained effects for Flutter."
+  },
+  {
+   "name": "Flutter packages",
+   "urls": [
+    "https://pub.dev/packages/rive",
+    "https://pub.dev/packages/lottie"
+   ],
+   "summary": "see the reference file"
+  },
+  {
+   "name": "Swup",
+   "urls": [
+    "https://swup.js.org/",
+    "https://github.com/swup/swup"
+   ],
+   "summary": "Page transitions for multi-page sites",
+   "npm": {
+    "npm": "swup",
+    "version": "4.10.0",
+    "published": "2026-09-03",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 2,
+    "unpacked_kb": 689,
+    "min_kb": 25.9,
+    "gzip_kb": 9.0
+   }
+  },
+  {
+   "name": "Barba.js",
+   "urls": [
+    "https://barba.js.org/",
+    "https://github.com/barbajs/barba"
+   ],
+   "summary": "Page transitions",
+   "npm": {
+    "npm": "@barba/core",
+    "version": "2.10.3",
+    "published": "2024-08-12",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 2,
+    "unpacked_kb": 688,
+    "min_kb": 30.5,
+    "gzip_kb": 9.6
+   }
+  },
+  {
+   "name": "Theatre.js",
+   "urls": [
+    "https://www.theatrejs.com/",
+    "https://github.com/theatre-js/theatre"
+   ],
+   "summary": "Visual timeline editor for motion and 3D scenes",
+   "npm": {
+    "npm": "@theatre/core",
+    "version": "0.7.2",
+    "published": "2024-05-19",
+    "license_field": "Apache-2.0",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 1,
+    "unpacked_kb": 882,
+    "min_kb": 97.7,
+    "gzip_kb": 30.7
+   }
+  },
+  {
+   "name": "use-gesture",
+   "urls": [
+    "https://github.com/pmndrs/use-gesture"
+   ],
+   "summary": "Drag, pinch and scroll gestures for React",
+   "npm": {
+    "npm": "@use-gesture/react",
+    "version": "10.3.1",
+    "published": "2024-03-21",
+    "license_field": "MIT",
+    "peer_react": ">= 16.8.0",
+    "peer_react_native": null,
+    "runtime_deps": 1,
+    "unpacked_kb": 36,
+    "min_kb": 27.9,
+    "gzip_kb": 8.7
+   }
+  },
+  {
+   "name": "Babylon.js",
+   "urls": [
+    "https://www.babylonjs.com/"
+   ],
+   "summary": "Alternative 3D engine",
+   "npm": {
+    "npm": "@babylonjs/core",
+    "version": "9.38.1",
+    "published": "2026-12-01",
+    "license_field": "Apache-2.0",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 72646,
+    "min_kb": 8158.5,
+    "gzip_kb": 1819.1
+   }
+  },
+  {
+   "name": "AOS",
+   "urls": [
+    "https://aos.js.org/",
+    "https://github.com/michalsnik/aos"
+   ],
+   "summary": "Simple animate-on-scroll",
+   "npm": {
+    "npm": "aos",
+    "version": "2.3.4",
+    "published": "2018-10-03",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 3,
+    "unpacked_kb": 288,
+    "min_kb": 13.8,
+    "gzip_kb": 4.6
+   }
+  },
+  {
+   "name": "tw-animate-css",
+   "urls": [
+    "https://github.com/Wombosvideo/tw-animate-css"
+   ],
+   "summary": "Tailwind animation utilities, replaces tailwindcss-animate",
+   "npm": {
+    "npm": "tw-animate-css",
+    "version": "1.4.0",
+    "published": "2025-09-24",
+    "license_field": "MIT",
+    "peer_react": null,
+    "peer_react_native": null,
+    "runtime_deps": 0,
+    "unpacked_kb": 46,
+    "size_error": "HTTP Error 422: Unprocessable Entity"
+   }
+  },
+  {
+   "name": "Expo GL",
+   "urls": [
+    "https://docs.expo.dev/versions/latest/sdk/gl-view/"
+   ],
+   "summary": "OpenGL view for Expo"
+  },
+  {
+   "name": "Web Animations API",
+   "urls": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API"
+   ],
+   "summary": "Native browser animation API"
+  },
+  {
+   "name": "Leva",
+   "urls": [
+    "https://github.com/pmndrs/leva"
+   ],
+   "summary": "Debug controls for tweaking values",
+   "npm": {
+    "npm": "leva",
+    "version": "0.10.1",
+    "published": "2025-10-31",
+    "license_field": "MIT",
+    "peer_react": "^18.0.0 || ^19.0.0",
+    "peer_react_native": null,
+    "runtime_deps": 11,
+    "unpacked_kb": 661,
+    "min_kb": 195.9,
+    "gzip_kb": 65.1
+   }
+  }
+ ],
+ "components": [
+  {
+   "name": "Magic UI",
+   "urls": [
+    "https://magicui.design",
+    "https://github.com/magicuidesign/magicui"
+   ],
+   "best_for": "The default pick: big set of animated sections, cards, marquees, backgrounds built on Motion.",
+   "license": "MIT"
+  },
+  {
+   "name": "Motion Primitives",
+   "urls": [
+    "https://motion-primitives.com",
+    "https://github.com/ibelick/motion-primitives"
+   ],
+   "best_for": "Small, well-built animated primitives (text effects, transitions, carousels) that drop into shadcn projects.",
+   "license": "MIT"
+  },
+  {
+   "name": "React Bits",
+   "urls": [
+    "https://www.reactbits.dev",
+    "https://github.com/DavidHDev/react-bits"
+   ],
+   "best_for": "100+ showy text and background animations.",
+   "license": "MIT + Commons Clause Condition . Free commercial use inside an app, website or product. You may not sell, sublicense or redistribute the components themselves alone, in a bundle or as a port. The same applies to its tools and sounds, and you may not offer the tools as a hosted service."
+  },
+  {
+   "name": "Aceternity UI",
+   "urls": [
+    "https://ui.aceternity.com"
+   ],
+   "best_for": "Landing-page effects: beams, spotlights, 3D cards, scroll reveals. Free tier is generous.",
+   "license": "Free components usable in unlimited personal and commercial client projects, no redistribution; 200+ premium blocks need the paid plan"
+  },
+  {
+   "name": "Animata",
+   "urls": [
+    "https://animata.design",
+    "https://github.com/codse/animata"
+   ],
+   "best_for": "167 free components and effects aimed at dashboards, forms and landing pages.",
+   "license": "MIT, free personal + commercial"
+  },
+  {
+   "name": "Kokonut UI",
+   "urls": [
+    "https://kokonutui.com",
+    "https://github.com/kokonut-labs/kokonutui"
+   ],
+   "best_for": "Clean, restrained micro-interactions for product UI.",
+   "license": "MIT"
+  },
+  {
+   "name": "Eldora UI",
+   "urls": [
+    "https://www.eldoraui.site",
+    "https://github.com/karthikmudunuri/eldoraui"
+   ],
+   "best_for": "150+ free animated components and effects, plain React + Tailwind.",
+   "license": "MIT"
+  },
+  {
+   "name": "HextaUI",
+   "urls": [
+    "https://hextaui.com",
+    "https://github.com/preetsuthar17/hextaui"
+   ],
+   "best_for": "shadcn/ui + Base UI blocks with motion baked in.",
+   "license": "Components, hooks and utilities MIT and free for personal and commercial work; Pro blocks paid"
+  },
+  {
+   "name": "Animate UI",
+   "urls": [
+    "https://animate-ui.com",
+    "https://github.com/imskyleen/animate-ui"
+   ],
+   "best_for": "Animated drop-in primitives for Radix UI, Base UI and React Aria. Use when the app already uses those primitives.",
+   "license": "MIT + Commons Clause Condition . Free commercial use as part of an application, website or product. You may not sell or redistribute the components themselves in their original form, alone or in a bundle."
+  },
+  {
+   "name": "Cult UI",
+   "urls": [
+    "https://www.cult-ui.com",
+    "https://github.com/nolly-studio/cult-ui"
+   ],
+   "best_for": "Distinctive blocks and effects when the design should not look like stock shadcn.",
+   "license": "MIT ; some templates are paid"
+  },
+  {
+   "name": "Skiper UI",
+   "urls": [
+    "https://skiper-ui.com"
+   ],
+   "best_for": "Unusual interactive components. Check the badge before using.",
+   "license": "Free components mixed with premium ones (free/premium labelled per component)"
+  },
+  {
+   "name": "coss ui (formerly Origin UI)",
+   "urls": [
+    "https://coss.com/ui",
+    "https://github.com/cosscom/ui"
+   ],
+   "best_for": "Solid base component set with Motion-based primitives; the least flashy option here.",
+   "license": "MIT"
+  },
+  {
+   "name": "Transitions.dev",
+   "urls": [
+    "https://transitions.dev/transitions/"
+   ],
+   "best_for": "Production-ready CSS transitions (modal, panel, tabs, toast, skeleton, toggle). Namespaced CSS, motion tokens, reduced-motion guard included.",
+   "license": "35 of 46 transitions free; 11 behind Pro"
+  },
+  {
+   "name": "Uiverse",
+   "urls": [
+    "https://uiverse.io",
+    "https://github.com/uiverse-io/galaxy"
+   ],
+   "best_for": "Community CSS elements: buttons, loaders, toggles, cards. Copy as HTML/CSS, Tailwind, React or Figma. Quality varies by author.",
+   "license": "Repo license MIT . Elements are community-submitted, so check the element page. Unverified per element."
+  },
+  {
+   "name": "Animista",
+   "urls": [
+    "https://animista.net"
+   ],
+   "best_for": "Build a custom keyframe animation and copy the CSS. Good when nothing off-the-shelf fits.",
+   "license": "Free generator; you own the CSS it outputs"
+  },
+  {
+   "name": "Easings.net",
+   "urls": [
+    "https://easings.net"
+   ],
+   "best_for": "Pick the right easing curve and copy the cubic-bezier value.",
+   "license": "Free reference"
+  },
+  {
+   "name": "tailwindcss-motion (Rombo)",
+   "urls": [
+    "https://rombo.co/tailwind/"
+   ],
+   "best_for": "Adds motion utilities directly in Tailwind classes, e.g. animate-in / slide-in, without a component library.",
+   "license": "MIT (npm tailwindcss-motion)"
+  },
+  {
+   "name": "Animate.css",
+   "urls": [
+    "https://animate.style"
+   ],
+   "best_for": "The classic class-based library (fade, bounce, zoom). Free, but the license carries ethical-use conditions, so check it if the client is strict about licenses.",
+   "license": "Hippocratic License 2.1 (not OSI-standard)"
+  },
+  {
+   "name": "Magic Animations",
+   "urls": [
+    "https://minimamente.com/project/magic/",
+    "https://github.com/miniMAC/magic"
+   ],
+   "best_for": "Simple entrance/exit effects as CSS classes.",
+   "license": "MIT"
+  },
+  {
+   "name": "CSShake",
+   "urls": [
+    "https://elrumordelaluz.github.io/csshake/",
+    "https://github.com/elrumordelaluz/csshake"
+   ],
+   "best_for": "Shake/attention effects for errors and validation.",
+   "license": "MIT"
+  },
+  {
+   "name": "AnimXYZ",
+   "urls": [
+    "https://animxyz.com",
+    "https://github.com/ingram-projects/animxyz"
+   ],
+   "best_for": "Composable CSS animation through attributes, for plain HTML or Vue/React.",
+   "license": "MIT"
+  },
+  {
+   "name": "tw-animate-css",
+   "urls": [],
+   "best_for": "Tailwind v4 replacement for tailwindcss-animate; needed by several shadcn-style libraries.",
+   "license": "MIT"
+  },
+  {
+   "name": "CSS Loaders",
+   "urls": [
+    "https://css-loaders.com",
+    "https://github.com/vineethtrv/css-loader"
+   ],
+   "best_for": "600+ single-element CSS loading animations, copy one line of CSS.",
+   "license": "MIT"
+  },
+  {
+   "name": "uiball Loaders (ldrs)",
+   "urls": [
+    "https://uiball.com/loaders/"
+   ],
+   "best_for": "Modern, tasteful loaders as web components or React. Best-looking set here.",
+   "license": "MIT (npm ldrs)"
+  },
+  {
+   "name": "SpinKit",
+   "urls": [
+    "https://tobiasahlin.com/spinkit/",
+    "https://github.com/tobiasahlin/spinkit"
+   ],
+   "best_for": "The old reliable CSS spinners.",
+   "license": "MIT"
+  },
+  {
+   "name": "Loaders.css",
+   "urls": [
+    "https://connoratherton.com/loaders",
+    "https://github.com/ConnorAtherton/loaders.css"
+   ],
+   "best_for": "Pure-CSS loaders with no JS dependency.",
+   "license": "MIT"
+  },
+  {
+   "name": "lucide-animated",
+   "urls": [
+    "https://lucide-animated.com",
+    "https://github.com/pqoqubbw/icons"
+   ],
+   "best_for": "350+ animated Lucide icons built with Motion. Matches a Lucide/shadcn icon system exactly.",
+   "license": "MIT"
+  },
+  {
+   "name": "AnimateIcons",
+   "urls": [
+    "https://animateicons.in",
+    "https://github.com/Avijit07x/animateicons"
+   ],
+   "best_for": "1,500 free animated icons for React, Vue, Angular and plain JS. Widest coverage.",
+   "license": "MIT"
+  },
+  {
+   "name": "Its Hover",
+   "urls": [
+    "https://www.itshover.com",
+    "https://github.com/itshover/itshover"
+   ],
+   "best_for": "263 animated React icons built with Motion; hover-triggered micro-interactions.",
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "useAnimations",
+   "urls": [
+    "https://useanimations.com",
+    "https://github.com/useanimations/react-useanimations"
+   ],
+   "best_for": "Animated Lottie icons as React components; also a browsable icon gallery.",
+   "license": "MIT (npm react-useanimations, https://github.com/useanimations/react-useanimations)"
+  },
+  {
+   "name": "Lordicon",
+   "urls": [
+    "https://lordicon.com"
+   ],
+   "best_for": "49,000+ animated icons. Free only with credit.",
+   "license": "Asset license, not a code license. Freemium: the free tier requires attribution, paid plans remove it. Read the current terms on the site before use (not re-read in this pass)."
+  },
+  {
+   "name": "LottieFiles",
+   "urls": [
+    "https://lottiefiles.com"
+   ],
+   "best_for": "Ready-made Lottie animations for web and mobile.",
+   "license": "Asset license per animation, set by each creator. Some are free, some paid or attribution-required. Unverified overall; check every asset."
+  }
+ ],
+ "conventions": [
+  {
+   "url": "https://github.com/RichardLitt/standard-readme",
+   "used_for": "README section order and rules"
+  },
+  {
+   "url": "https://keepachangelog.com/en/1.1.0/",
+   "used_for": "CHANGELOG format"
+  },
+  {
+   "url": "https://shields.io",
+   "used_for": "Badges in README.md"
+  },
+  {
+   "url": "https://agentskills.io/specification",
+   "used_for": "Layout and frontmatter of skills/ui-design-engineer"
+  },
+  {
+   "url": "https://github.com/othneildrew/Best-README-Template",
+   "used_for": "Considered, not used (app-oriented template)"
+  },
+  {
+   "url": "https://github.com/matiassingers/awesome-readme",
+   "used_for": "Considered, examples of good READMEs"
+  },
+  {
+   "url": "https://github.com/sindresorhus/awesome",
+   "used_for": "Considered, curated-list conventions"
+  }
+ ]
+}

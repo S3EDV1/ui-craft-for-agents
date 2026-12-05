@@ -14,7 +14,7 @@ Follow these steps in order. Do not skip the review steps. Read a reference file
 
 ## 1. Understand the job
 
-- Write down: who uses it, the main task on each screen, the platform (web, iOS, Android, Windows, Mac), the language and direction (LTR or RTL), and the stack already in the project.
+- Write down: who uses it, the main task on each screen, the target platform, the language and direction (LTR or RTL), and the stack already in the project.
 - If the project already has a design system or components, use them. Do not add a second one.
 - If something that changes the design is missing (audience, brand, platform), ask once. Otherwise state your assumption and continue.
 
@@ -22,7 +22,7 @@ Follow these steps in order. Do not skip the review steps. Read a reference file
 
 - Pick one direction in a sentence (for example: "calm, dense, dark, one amber accent"). Avoid the generic AI look: purple-blue gradients, three identical cards in a row, Inter everywhere, invented statistics.
 - Write design tokens before any screen: colors (with roles), type scale, spacing scale, radius, shadow, motion durations. Read `references/design-system.md`.
-- If Google Stitch is available, the `taste-design` skill can generate a DESIGN.md. See `stitch-skills/README.md` at the repo root.
+- If Google Stitch is available, the `taste-design` skill can generate a DESIGN.md. See `references/stitch-skills.md`.
 
 ## 3. Choose libraries
 
@@ -30,7 +30,7 @@ Read `references/library-choice.md`. The short rules:
 
 - Prefer what the project already uses. Prefer plain CSS or the platform's own animation before adding a library.
 - Add at most one animation engine and one component source per project unless the user asks for more.
-- Check the license of anything you copy. License details are in `animation/ui-component-collections-reference.md`. If a license is marked unverified, do not use it in client work without telling the user.
+- Check the license of anything you copy. License details are in `references/ui-component-collections.md` and `references/motion-engines.md`. If a license is marked unverified, do not use it in client work without telling the user.
 
 ## 4. Build
 
@@ -57,8 +57,8 @@ Never say a check passed if you did not run it.
 
 ## Examples to compare against
 
-`images/examples/` in the repo root holds four finished screen sets (iOS, Android, Windows, Mac). They are inspiration, not templates. Each has its own palette and type.
+`assets/examples/` holds four example designs (`assets/examples/design-1.png` to `assets/examples/design-4.png`). They show what can be built with this toolkit. Look at them for level of finish. Do not copy them.
 
 ## Acceptance prompts
 
-`references/evals.md` lists prompts and pass criteria for testing whether this skill changes an agent's output.
+`references/evals.md` lists prompts and pass criteria for testing whether this skill changes an agent's output. Reference data (sources, licenses, compatibility) is in `data/sources.json`.
