@@ -2,11 +2,18 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (review round 6 fixes)
+- SOURCES.md no longer cuts license text at 160 characters, so the redistribution limits of React Bits and Animate UI are shown in full.
+- `check_skill.py` now rejects dates that are not real calendar dates (for example 2026-99-99).
+- Both workflows use `actions/checkout@v7` (Node 24) and `permissions: contents: read`.
+- README: the intro and the components row no longer imply guaranteed results or shipped components, and the four example images have alt text that says what each screen shows. `llms.txt` scopes the MIT license to the text, scripts and skill files. `evals/README.md` says all six prompts are in `references/evals.md`. The banner pill says "32 motion resources".
+- The uiverse.io 403 exception stays: it still answers 403 to command-line clients (tested 4 times on 2026-12-05).
+
 ## 2026-12-05 (dark banner only)
 - Only the dark banner is kept, for both GitHub themes. The light SVG, the `<picture>` element and the light branch of `scripts/make_banner.py` were removed.
 
 ## 2026-12-05 (new banner, showcase crops)
-- New light and dark banner (`assets/banner-*.svg`, built by `scripts/make_banner.py`): project name as outlines of Inter ExtraBold (SIL Open Font License; the font file is not stored here), other text on the system font stack, three fanned cards on the right. Pills: MIT · text & code, 16 Stitch skills (the count in `data/sources.json`), 32 motion libraries & APIs (the 32 entries in the motion list: 24 npm packages and 8 platform or web APIs).
+- New light and dark banner (`assets/banner-*.svg`, built by `scripts/make_banner.py`): project name as outlines of Inter ExtraBold (SIL Open Font License; the font file is not stored here), other text on the system font stack, three fanned cards on the right. Pills: MIT · text & code, 16 Stitch skills (the count in `data/sources.json`), 32 motion resources (the 32 entries in the motion list: 24 npm packages with recorded versions, and 8 other entries that are platform or web APIs or packages without npm data).
 - Showcase: designs 3 and 4 are wide three-window strips. Their thumbnails now use one window each (`assets/showcase/design-3-crop.png`, `design-4-crop.png`), so the text is readable. The thumbnails still open the unchanged full-size originals.
 
 ## 2026-12-05 (display name)

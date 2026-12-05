@@ -41,7 +41,7 @@
 
 - Not a component package, not an MCP server, not a hosted design builder.
 - Does not ship component code. It points to third-party collections and states their licenses.
-- Not everything is MIT: only the original content. React Bits and Animate UI, for example, are MIT with a Commons Clause condition.
+- Not everything is MIT: the MIT license covers the text, scripts and skill files only. Third-party libraries and linked resources keep their own licenses, and some add conditions. React Bits and Animate UI, for example, are MIT with a Commons Clause condition.
 - SSR support and Tailwind compatibility of the libraries are not recorded.
 - No React Native component kit list. React Native animation libraries are listed.
 - The evals are static checks. They do not run an agent, and no agent results are stored.

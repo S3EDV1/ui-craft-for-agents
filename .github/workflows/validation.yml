@@ -6,12 +6,15 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   skill:
     name: Skill, generated files and evals
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Generated files are up to date
         run: python3 scripts/build_sources.py --check
       - name: Skill layout, paths and README

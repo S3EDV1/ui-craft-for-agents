@@ -4,7 +4,7 @@
 
 # UI Craft for Agents
 
-An open-source UI design skill for AI coding agents. It gives them a design workflow, library-choice rules and review steps for building UIs that do not look generated.
+An open-source design skill for AI coding agents. It guides interface planning, design-token decisions, library selection, implementation, and screenshot-based review to help agents produce more intentional, less generic UIs.
 It comes with reference files for React and Tailwind component collections, animation and motion libraries, Arabic and RTL interfaces, and Google Stitch's agent skills.
 
 <p align="center">
@@ -56,7 +56,7 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 | Category | What is included | Link |
 |---|---|---|
 | Agent skill | The workflow, library-choice rules and acceptance prompts | [SKILL.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md) |
-| Components | Free copy-paste animated components, transitions, loaders, animated icons, with license limits | [ui-component-collections.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/ui-component-collections.md) |
+| Component references | Links to third-party copy-paste animated component collections, transitions, loaders and icon sets, with license limits | [ui-component-collections.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/ui-component-collections.md) |
 | Motion | Animation engines by job, with licenses and a compatibility table | [motion-engines.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/motion-engines.md) |
 | Design references | Design system basics, visual review checklist, summary of Google Stitch's agent skills | [design-system.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/design-system.md), [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md) |
 | Arabic and RTL | A checklist for right-to-left interfaces | [rtl-arabic.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/rtl-arabic.md) |
@@ -98,21 +98,21 @@ Four illustrative UI designs. Click an image to open it full size.
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/showcase/design-1-thumb.jpg" alt="Example design 1: dark interface with a warm coral to amber accent" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/showcase/design-1-thumb.jpg" alt="Arabic mobile video editor with export settings, caption controls, a video timeline, and a project list." width="440"></a><br>
       <sub>Dark, warm coral to amber accent</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/showcase/design-2-thumb.jpg" alt="Example design 2: light green and amber interface" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/showcase/design-2-thumb.jpg" alt="Arabic video translation workflow with source captions, English translations, audio status, and language selection." width="440"></a><br>
       <sub>Light and dark greens with amber</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/showcase/design-3-thumb.jpg" alt="Example design 3: deep navy interface with a violet accent" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/showcase/design-3-thumb.jpg" alt="Dark secure-connection desktop dashboard showing protection status, session time, and network speed metrics." width="440"></a><br>
       <sub>Deep navy with a violet accent</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/showcase/design-4-thumb.jpg" alt="Example design 4: soft lilac interface with a pink to violet gradient" width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/showcase/design-4-thumb.jpg" alt="Light voice-selection desktop interface with speaker profiles and an audio waveform preview." width="440"></a><br>
       <sub>Soft lilac, pink to violet gradient</sub>
     </td>
   </tr>

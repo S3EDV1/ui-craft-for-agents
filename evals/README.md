@@ -1,6 +1,6 @@
 # Evals
 
-Repeatable checks for what an agent produced when given a prompt from `cases.json`. Five of the six prompts are also described in the skill's `references/evals.md`.
+Repeatable checks for what an agent produced when given a prompt from `cases.json`. All six prompts are also described in the skill's `references/evals.md`.
 
 ## How to use
 

@@ -33,7 +33,7 @@ def build(k, c):
     p1, w1 = outline('UI Craft', 64, 146, 72)
     p2, w2 = outline('for Agents', 64, 220, 72)
     assert max(w1, w2) < 520, (w1, w2)
-    pills = [('MIT · text & code', 164), ('16 Stitch skills', 156), ('32 motion libraries & APIs', 236)]
+    pills = [('MIT · text & code', 164), ('16 Stitch skills', 156), ('32 motion resources', 190)]
     px, pill_svg = 64, ''
     for txt, w in pills:
         pill_svg += (f'<rect x="{px}" y="312" width="{w}" height="36" rx="18" fill="{c["pill_fill"]}" fill-opacity="{c["pill_op"]}" stroke="{c["pill_stroke"]}" stroke-opacity="{c["pill_sop"]}"/>'

@@ -64,7 +64,7 @@ def sources():
     L += ['## Animation and motion engines', '', '| Tool | Links | What it is |', '|---|---|---|']
     L += [f"| {esc(m['name'])} | {' , '.join(m['urls'])} | {esc(m['summary'])} |" for m in data['motion']]
     L += ['', '## UI component collections', '', '| Tool | Links | Best for | License (see the reference file for conditions) |', '|---|---|---|---|']
-    L += [f"| {esc(c['name'])} | {' , '.join(c['urls']) or 'npm package, see the reference file'} | {esc(c['best_for'])} | {esc(c['license'][:160])} |" for c in data['components']]
+    L += [f"| {esc(c['name'])} | {' , '.join(c['urls']) or 'npm package, see the reference file'} | {esc(c['best_for'])} | {esc(c['license'])} |" for c in data['components']]
     L += ['', '## Repo conventions', '', '| Source | Used for |', '|---|---|']
     L += [f"| {c['url']} | {esc(c['used_for'])} |" for c in data['conventions']]
     return '\n'.join(L) + '\n'

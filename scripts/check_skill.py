@@ -2,12 +2,16 @@
 """Validates skills/ui-design-engineer. Run from the repo root: python3 scripts/check_skill.py
 Exit 1 on any problem. Checks: frontmatter and folder name, every path in the skill resolves
 inside the skill folder, relative Markdown links in the repo exist, Stitch counts match the data file."""
-import json, os, re, sys
+import datetime, json, os, re, sys
 
 ROOT = os.getcwd()
 SK = 'skills/ui-design-engineer'
 errors = []
 def err(m): errors.append(m)
+def isodate(s):
+    """True for a real calendar date written YYYY-MM-DD (2026-99-99 is rejected)."""
+    try: datetime.date.fromisoformat(str(s)); return re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(s)) is not None
+    except ValueError: return False
 
 # 1. frontmatter
 text = open(f'{SK}/SKILL.md', encoding='utf-8').read()
@@ -70,10 +74,10 @@ for lib in data['motion']:
     n = lib.get('npm')
     if not n or 'version' not in n: continue
     nm = lib['name']
-    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(n.get('published', ''))): err(f'{nm}: published must be YYYY-MM-DD')
+    if not isodate(n.get('published', '')): err(f'{nm}: published must be YYYY-MM-DD')
     if not isinstance(n.get('runtime_deps'), int) or n['runtime_deps'] < 0: err(f'{nm}: runtime_deps must be a non-negative integer')
     if 'min_kb' in n or 'gzip_kb' in n:
-        if not n.get('size_source') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(n.get('size_checked', ''))): err(f'{nm}: measured size needs size_source and size_checked')
+        if not n.get('size_source') or not isodate(n.get('size_checked', '')): err(f'{nm}: measured size needs size_source and size_checked')
         mk, gk = n.get('min_kb'), n.get('gzip_kb')
         if not (isinstance(mk, (int, float)) and isinstance(gk, (int, float)) and 0 < gk <= mk): err(f'{nm}: sizes must satisfy 0 < gzip_kb <= min_kb')
     elif n.get('size_source') or n.get('size_checked'): err(f'{nm}: size source given without a size')
@@ -102,7 +106,7 @@ def is_url(u): return isinstance(u, str) and re.fullmatch(r'https?://[^\s]+', u)
 def need(rec, where, keys):
     for k in keys:
         if not isinstance(rec.get(k), str) or not rec[k].strip(): err(f'{where}: "{k}" must be a non-empty string')
-if not re.fullmatch(D, str(data.get('checked', ''))): err('data file: checked must be YYYY-MM-DD')
+if not isodate(data.get('checked', '')): err('data file: checked must be YYYY-MM-DD')
 for key in ('motion', 'components'):
     if not isinstance(data.get(key), list) or not data[key]: err(f'data file: {key} must be a non-empty list'); continue
     names = [r.get('name') for r in data[key]]
@@ -119,7 +123,7 @@ for key in ('motion', 'components'):
                 for k in ('version', 'license_field'):
                     if not isinstance(n.get(k), str) or not n[k]: err(f'{w}: npm.{k} must be a non-empty string')
                 if not re.fullmatch(r'\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?', str(n.get('version'))): err(f"{w}: npm.version must look like 1.2.3")
-                if not re.fullmatch(D, str(n.get('published', ''))): err(f'{w}: npm.published must be YYYY-MM-DD')
+                if not isodate(n.get('published', '')): err(f'{w}: npm.published must be YYYY-MM-DD')
                 if not isinstance(n.get('runtime_deps'), int) or isinstance(n.get('runtime_deps'), bool) or n['runtime_deps'] < 0: err(f'{w}: npm.runtime_deps must be a non-negative integer')
                 for k in ('peer_react', 'peer_react_native'):
                     if k not in n or not (n[k] is None or isinstance(n[k], str)): err(f'{w}: npm.{k} must be a string or null')
