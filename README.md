@@ -15,6 +15,7 @@ Point your coding agent at this repo before starting a UI task. It tells you whi
 - [Contents](#contents)
 - [Usage](#usage)
 - [Previews](#previews)
+- [Example designs](#example-designs)
 - [Maintenance](#maintenance)
 - [Contributing](#contributing)
 - [License](#license)
@@ -56,6 +57,29 @@ Screens designed in Google Stitch for a sample Arabic RTL location-sharing app, 
 |---|---|
 | ![Live map screen](images/stitch-live-map-screen.png) | ![Settings screen with confirm dialog](images/stitch-settings-screen.png) |
 | *Live map with active shares and a share-link button* | *Settings with a confirm dialog for stopping all shares* |
+
+## Example designs
+
+Four approved example designs, one per platform. Each has its own palette, type and components, so none looks like a template.
+
+| Platform | App | Screens |
+|---|---|---|
+| iOS | Arabic video editor (RTL) | Projects, timeline editor, auto-captions, export |
+| Android | Arabic dubbing and translation (RTL) | Home, processing, translation review, result |
+| Windows | Orbit VPN | Connected, server list, settings |
+| Mac | Timbre voice changer | Live voice, voice library, recordings |
+
+![iOS Arabic video editor](images/examples/ios-arabic-video-editor.png)
+*iOS: Arabic video editor. Dark ink with a coral-to-amber gradient.*
+
+![Android dubbing and translation app](images/examples/android-dubbing.png)
+*Android: dubbing and translation. Emerald and saffron, Material 3 style.*
+
+![Windows Orbit VPN](images/examples/windows-vpn.png)
+*Windows: Orbit VPN. Navy and violet with a cyan glow, Fluent style.*
+
+![Mac Timbre voice changer](images/examples/mac-voice-changer.png)
+*Mac: Timbre voice changer. Light lilac with a pink-violet gradient.*
 
 ## Maintenance
 

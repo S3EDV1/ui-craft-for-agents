@@ -2,6 +2,9 @@
 
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-05 (later)
+- Added 4 example designs (iOS Arabic video editor, Android dubbing, Windows VPN, Mac voice changer) in images/examples/ and a README section.
+
 ## 2026-12-05
 - Replaced the copied Stitch docs with short original summaries and source links (stitch-skills/README.md). Git history was reset so the copies are not kept.
 - Redesigned README to follow the Standard Readme spec (badges, short description, table of contents, tables, previews section). Repo made public.
