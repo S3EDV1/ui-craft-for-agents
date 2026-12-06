@@ -1,5 +1,3 @@
-<a id="readme-top"></a>
-
 <div align="center">
 
 <img src="assets/banner.svg" alt="ui-craft-for-agents: an agent skill for interfaces that look designed" width="100%" />
@@ -32,8 +30,6 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 
 **What this is not.** It is not a component package you install with npm, not an MCP server, and not a hosted design builder.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Getting Started
 
 ### Prerequisites
@@ -60,8 +56,6 @@ Tested on 2026-12-05 with the skills CLI for the Claude Code target only: the re
 
 For other agents, manual installation is provided as a general fallback, not as a verified installation path. Copy the skill folder to the location supported by your agent, then confirm that the agent can discover and read SKILL.md and its referenced files.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Project facts
 
 | | |
@@ -74,16 +68,12 @@ For other agents, manual installation is provided as a general fallback, not as 
 | License | MIT for the original text, scripts and skill files. Third-party libraries and linked resources keep their own licenses. |
 | Last reviewed | 2026-12-05 |
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Usage
 
 - **Which reference when.** Starting a UI task: open the skill and follow its steps in order. Choosing a library: `references/library-choice.md`. Arabic or RTL: `references/rtl-arabic.md`. Checking your own output: `references/visual-review.md`.
 - **Choosing between libraries.** Use what the project already has, then plain CSS or the platform's own animation, then one engine chosen by the job. Do not combine Motion, GSAP and Lenis by default.
 - **Checking compatibility.** Compare the project's React or React Native version with the peer ranges in the motion table. SSR support and Tailwind compatibility are not recorded, so read the project's docs and test it.
 - **Never invent sources.** If a library, license or version is not in the references or `data/sources.json`, say it is unverified. Do not fill the gap from memory.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Project structure
 
@@ -107,8 +97,6 @@ ui-craft-for-agents/
 ├── scripts/
 ├── skills/
 ```
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Example UI designs
 
@@ -137,8 +125,6 @@ Four illustrative interface designs included as visual references. They demonstr
   </tr>
 </table>
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## What's included
 
 - **Agent skill.** The workflow, library-choice rules and acceptance prompts. [skill](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md)
@@ -149,8 +135,6 @@ Four illustrative interface designs included as visual references. They demonstr
 - **Sources and data.** Every source URL, and the data file the tables are built from. [SOURCES](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), [data](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json)
 - **Checks.** Link checker, skill validator, eval runner and fixtures. [checks](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md), [evals](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/evals/README.md)
 - **For AI assistants.** A plain summary of the repo with links. [llms.txt](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/llms.txt)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## References
 
@@ -170,15 +154,11 @@ A checklist for right-to-left interfaces: direction, logical CSS properties, mix
 
 Short original summaries of Google Stitch's agent skills and docs pages, each linked to the official page. They include the taste skill that steers a project away from the generic AI look. Details: [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md).
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Compatibility and sources
 
 Every source URL is in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), built from [sources.json](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json). License notes and their conditions are in the component and motion reference files. A license shown in a table is the npm field only: the LICENSE file in each project decides.
 
 ---
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## FAQ
 
@@ -208,8 +188,6 @@ No. It gives an agent a process and checks. The evals are static checks on files
 
 ---
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Maintenance
 
 Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md). Maintained by [@S3EDV1](https://github.com/S3EDV1); issues are triaged weekly. What shipped: [Releases](https://github.com/S3EDV1/ui-craft-for-agents/releases).
@@ -227,8 +205,6 @@ llms.txt  SOURCES.md  MAINTENANCE.md  LICENSE  NOTICE.md
 
 </details>
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## Contact
 
 A defect in a rule, a rubric or a reference file goes to [Issues](https://github.com/S3EDV1/ui-craft-for-agents/issues). Say which file and which line, and what the interface looked like when the rule failed it.
@@ -239,10 +215,6 @@ A security problem goes through [SECURITY.md](SECURITY.md), never a public issue
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. A library belongs here if it is free for commercial use, actively maintained, and has an official site or repo. Security reports go through [SECURITY.md](SECURITY.md), never a public issue.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## License
 
 MIT covers the text, scripts and skill files. The images and the artwork they reference stay with their owners; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
