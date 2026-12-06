@@ -11,7 +11,9 @@
 [![Link check](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?style=for-the-badge&label=links)](../../actions/workflows/link-check.yml)
 [![Last commit](https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?style=for-the-badge)](../../commits)
 
-[What it is](#-what-it-is) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
+![Version](https://img.shields.io/badge/version-1.1.1-4f8cff?style=for-the-badge)](CHANGELOG.md)
+
+[Overview](#-overview) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
 
 </div>
 
@@ -50,8 +52,7 @@ flowchart LR
   C --> D[score]
 ```
 
-## What is it
-
+## ✨ Overview
 AI-built interfaces tend to look the same. This repo is a reference for avoiding that, written to be read by a person or a coding agent before a UI task starts.
 
 An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md). The skill gives it a workflow (direction, tokens, library choice, build, visual review, honest report) and points to the reference files only when a step needs them. Sources are listed in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md). Reference tables are generated from one data file, and CI checks file structure, generated content consistency, and links. Source accuracy and library changes still require periodic manual verification.
@@ -213,6 +214,10 @@ llms.txt  SOURCES.md  MAINTENANCE.md  CHANGELOG.md  LICENSE  NOTICE.md
 
 </details>
 
+
+## 🗺 Roadmap
+
+Nothing scheduled; the `[Unreleased]` section of [CHANGELOG.md](CHANGELOG.md) is where the next change lands.
 
 ## Contributing
 
