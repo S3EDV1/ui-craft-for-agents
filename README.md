@@ -31,6 +31,7 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 - What is not known is said so: SSR support is not recorded, and unverified items are marked unverified.
 
 **What this is not.** It is not a component package you install with npm, not an MCP server, and not a hosted design builder.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Getting Started
@@ -58,6 +59,7 @@ npx skills add S3EDV1/ui-craft-for-agents --skill ui-design-engineer -a claude-c
 Tested on 2026-12-05 with the skills CLI for the Claude Code target only: the repo was cloned, the skill was discovered, and the full skill folder was copied to `.claude/skills/ui-design-engineer`. Other agent targets have not been tested.
 
 For other agents, manual installation is provided as a general fallback, not as a verified installation path. Copy the skill folder to the location supported by your agent, then confirm that the agent can discover and read SKILL.md and its referenced files.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Project facts
@@ -71,6 +73,7 @@ For other agents, manual installation is provided as a general fallback, not as 
 | Audience | AI coding agents, and the developers who use them |
 | License | MIT for the original text, scripts and skill files. Third-party libraries and linked resources keep their own licenses. |
 | Last reviewed | 2026-12-05 |
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Usage
@@ -79,6 +82,7 @@ For other agents, manual installation is provided as a general fallback, not as 
 - **Choosing between libraries.** Use what the project already has, then plain CSS or the platform's own animation, then one engine chosen by the job. Do not combine Motion, GSAP and Lenis by default.
 - **Checking compatibility.** Compare the project's React or React Native version with the peer ranges in the motion table. SSR support and Tailwind compatibility are not recorded, so read the project's docs and test it.
 - **Never invent sources.** If a library, license or version is not in the references or `data/sources.json`, say it is unverified. Do not fill the gap from memory.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Project structure
@@ -103,6 +107,7 @@ ui-craft-for-agents/
 ├── scripts/
 ├── skills/
 ```
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Example UI designs
@@ -131,6 +136,7 @@ Four illustrative interface designs included as visual references. They demonstr
     </td>
   </tr>
 </table>
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## What's included
@@ -143,6 +149,7 @@ Four illustrative interface designs included as visual references. They demonstr
 - **Sources and data.** Every source URL, and the data file the tables are built from. [SOURCES](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), [data](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json)
 - **Checks.** Link checker, skill validator, eval runner and fixtures. [checks](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md), [evals](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/evals/README.md)
 - **For AI assistants.** A plain summary of the repo with links. [llms.txt](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/llms.txt)
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## References
@@ -162,6 +169,7 @@ A checklist for right-to-left interfaces: direction, logical CSS properties, mix
 ### Google Stitch references
 
 Short original summaries of Google Stitch's agent skills and docs pages, each linked to the official page. They include the taste skill that steers a project away from the generic AI look. Details: [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md).
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Compatibility and sources
@@ -169,6 +177,7 @@ Short original summaries of Google Stitch's agent skills and docs pages, each li
 Every source URL is in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), built from [sources.json](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json). License notes and their conditions are in the component and motion reference files. A license shown in a table is the npm field only: the LICENSE file in each project decides.
 
 ---
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## FAQ
@@ -198,6 +207,7 @@ No. The original text, scripts and skill files are MIT. Third-party libraries an
 No. It gives an agent a process and checks. The evals are static checks on files an agent produced, they do not run an agent, and no agent results are stored here. These checks verify whether generated files meet selected structural and implementation criteria. They do not measure whether using the skill produces better results than working without it.
 
 ---
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Maintenance
@@ -216,6 +226,7 @@ llms.txt  SOURCES.md  MAINTENANCE.md  LICENSE  NOTICE.md
 ```
 
 </details>
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Contact
@@ -227,9 +238,11 @@ A security problem goes through [SECURITY.md](SECURITY.md), never a public issue
 ## Contributing
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. A library belongs here if it is free for commercial use, actively maintained, and has an official site or repo. Security reports go through [SECURITY.md](SECURITY.md), never a public issue.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## License
 
 MIT covers the text, scripts and skill files. The images and the artwork they reference stay with their owners; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
