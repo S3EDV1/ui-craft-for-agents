@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="AGENT SKILL">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070d1a"/><stop offset="1" stop-color="#111c33"/></linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3a7"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff08"/></pattern>
-  </defs>
-  <rect width="1280" height="300" fill="url(#bg)"/>
-  <rect width="1280" height="300" fill="url(#grid)"/>
-  <rect width="1280" height="5" fill="url(#ac)"/>
-  <text x="64" y="112" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" letter-spacing="4" fill="#22d3a7">AGENT SKILL</text>
-  <text x="64" y="168" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Interfaces that look designed</text>
-  <rect x="64" y="216" rx="14" width="147" height="30" fill="#ffffff14" stroke="#ffffff22"/><text x="137.5" y="237" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" letter-spacing="1.5" fill="#cfe0ff">CRAFT RULES</text><rect x="223" y="216" rx="14" width="92" height="30" fill="#ffffff14" stroke="#ffffff22"/><text x="269.0" y="237" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" letter-spacing="1.5" fill="#cfe0ff">RUBRIC</text><rect x="327" y="216" rx="14" width="125" height="30" fill="#ffffff14" stroke="#ffffff22"/><text x="389.5" y="237" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" letter-spacing="1.5" fill="#cfe0ff">CHECKLIST</text>
-  <rect x="806" y="70" rx="14" width="150" height="110" fill="#0d1730" stroke="#f472b6" stroke-opacity="0.55"/><rect x="896" y="86" rx="6" width="60" height="8" fill="#f472b6" fill-opacity="0.9"/><rect x="896" y="106" rx="6" width="112" height="6" fill="#ffffff22"/><rect x="896" y="122" rx="6" width="94" height="6" fill="#ffffff18"/><rect x="896" y="146" rx="6" width="40" height="14" fill="#f472b6" fill-opacity="0.35"/><rect x="934" y="94" rx="14" width="150" height="110" fill="#0d1730" stroke="#22d3a7" stroke-opacity="0.55"/><rect x="1024" y="110" rx="6" width="60" height="8" fill="#22d3a7" fill-opacity="0.9"/><rect x="1024" y="130" rx="6" width="112" height="6" fill="#ffffff22"/><rect x="1024" y="146" rx="6" width="94" height="6" fill="#ffffff18"/><rect x="1024" y="170" rx="6" width="40" height="14" fill="#22d3a7" fill-opacity="0.35"/><rect x="1062" y="118" rx="14" width="150" height="110" fill="#0d1730" stroke="#f472b6" stroke-opacity="0.55"/><rect x="1152" y="134" rx="6" width="60" height="8" fill="#f472b6" fill-opacity="0.9"/><rect x="1152" y="154" rx="6" width="112" height="6" fill="#ffffff22"/><rect x="1152" y="170" rx="6" width="94" height="6" fill="#ffffff18"/><rect x="1152" y="194" rx="6" width="40" height="14" fill="#f472b6" fill-opacity="0.35"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-label="ui-craft-for-agents">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3a7"/></linearGradient></defs>
+  <rect width="1280" height="260" fill="url(#bg)"/><rect width="1280" height="6" fill="url(#ac)"/>
+  <text x="72" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#fff">ui-craft-for-agents</text>
+  <text x="74" y="178" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#9fb2d6">An agent skill for interfaces that look designed: craft rules, a scoring rubric and a review checklist.</text></svg>

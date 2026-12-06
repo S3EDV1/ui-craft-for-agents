@@ -20,15 +20,6 @@ It comes with reference files for React and Tailwind component collections, anim
 > [!NOTE]
 > Every link in this repository is checked by CI; a dead link fails the build.
 
-## How it works
-
-```mermaid
-flowchart LR
-  A[request] --> B[skill rules]
-  B --> C[review checklist]
-  C --> D[score]
-```
-
 ## Overview
 AI-built interfaces tend to look the same. This repo is a reference for avoiding that, written to be read by a person or a coding agent before a UI task starts.
 
