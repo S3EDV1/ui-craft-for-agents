@@ -121,16 +121,14 @@ Four illustrative interface designs included as visual references. They demonstr
 
 ## What's included
 
-| Category | What is included | Link |
-|---|---|---|
-| Agent skill | The workflow, library-choice rules and acceptance prompts | [skill](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md) |
-| Component references | Links to third-party copy-paste animated component collections, transitions, loaders and icon sets, with license limits | [components](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/ui-component-collections.md) |
-| Motion | Animation engines by job, with licenses and a compatibility table | [motion](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/motion-engines.md) |
-| Design references | Design system basics, visual review checklist, summary of Google Stitch's agent skills | [design](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/design-system.md), [stitch](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md) |
-| Arabic and RTL | A checklist for right-to-left interfaces | [RTL](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/rtl-arabic.md) |
-| Sources and data | Every source URL, and the data file the tables are built from | [SOURCES](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), [data](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json) |
-| Checks | Link checker, skill validator, eval runner and fixtures | [checks](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md), [evals](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/evals/README.md) |
-| For AI assistants | A plain summary of the repo with links | [llms.txt](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/llms.txt) |
+- **Agent skill.** The workflow, library-choice rules and acceptance prompts. [skill](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md)
+- **Component references.** Links to third-party copy-paste animated component collections, transitions, loaders and icon sets, with license limits. [components](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/ui-component-collections.md)
+- **Motion.** Animation engines by job, with licenses and a compatibility table. [motion](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/motion-engines.md)
+- **Design references.** Design system basics, visual review checklist, summary of Google Stitch's agent skills. [design](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/design-system.md), [stitch](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md)
+- **Arabic and RTL.** A checklist for right-to-left interfaces. [RTL](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/rtl-arabic.md)
+- **Sources and data.** Every source URL, and the data file the tables are built from. [SOURCES](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), [data](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json)
+- **Checks.** Link checker, skill validator, eval runner and fixtures. [checks](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md), [evals](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/evals/README.md)
+- **For AI assistants.** A plain summary of the repo with links. [llms.txt](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/llms.txt)
 
 ## References
 
