@@ -10,7 +10,7 @@
 [![Validation](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=for-the-badge&label=validation)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml)
 [![Link check](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?style=for-the-badge&label=links)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/link-check.yml)
 
-[Overview](#-overview) • [Install](#install) • [Usage](#-usage) • [Examples](#example-ui-designs) • [Structure](#project-structure) • [Contributing](#-contributing)
+[Overview](#overview) • [Install](#install) • [Usage](#usage) • [Examples](#example-ui-designs) • [Structure](#project-structure) • [Contributing](#contributing)
 
 </div>
 
@@ -20,7 +20,7 @@ It comes with reference files for React and Tailwind component collections, anim
 > [!NOTE]
 > Every link in this repository is checked by CI; a dead link fails the build.
 
-## 🧭 How it works
+## How it works
 
 ```mermaid
 flowchart LR
@@ -29,7 +29,7 @@ flowchart LR
   C --> D[score]
 ```
 
-## ✨ Overview
+## Overview
 AI-built interfaces tend to look the same. This repo is a reference for avoiding that, written to be read by a person or a coding agent before a UI task starts.
 
 An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md). The skill gives it a workflow (direction, tokens, library choice, build, visual review, honest report) and points to the reference files only when a step needs them. Sources are listed in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md). Reference tables are generated from one data file, and CI checks file structure, generated content consistency, and links. Source accuracy and library changes still require periodic manual verification.
@@ -195,11 +195,7 @@ No. It gives an agent a process and checks. The evals are static checks on files
 
 ## Maintenance
 
-Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md).
-
-**License.** The original text, scripts and skill files are under the [MIT License](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/LICENSE). The third-party libraries and sites this repo links to keep their own licenses. Stitch is a Google product, and the taste skill is by Leon Lin. The MIT License applies to the original text, scripts, and skill files only. It does not grant reuse rights for images or other visual assets. Reuse rights for these assets have not been verified.
-
-**Contributing.** Suggestions are welcome as issues. A library belongs here if it is free for commercial use, actively maintained, and has an official site or repo.
+Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md). Maintained by [@S3EDV1](https://github.com/S3EDV1); issues are triaged weekly.
 
 <details>
 <summary>Repo layout</summary>
@@ -214,18 +210,10 @@ llms.txt  SOURCES.md  MAINTENANCE.md  LICENSE  NOTICE.md
 
 </details>
 
-## 🗺 Roadmap
+## Contributing
 
-Nothing scheduled. There are no versioned releases yet, so there is no changelog to keep; changes land as commits on `main`.
+Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. A library belongs here if it is free for commercial use, actively maintained, and has an official site or repo. Security reports go through [SECURITY.md](SECURITY.md), never a public issue.
 
-## 🤝 Contributing
+## License
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. Security reports go through [SECURITY.md](SECURITY.md), never a public issue.
-
-## 📄 License
-
-MIT, see [LICENSE](LICENSE).
-
-## 🧭 Maintenance
-
-Maintained by [@S3EDV1](https://github.com/S3EDV1). Issues are triaged weekly.
+MIT covers the text, scripts and skill files. The images and the artwork they reference stay with their owners; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
