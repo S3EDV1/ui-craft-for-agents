@@ -10,7 +10,6 @@
 [![Validation](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=for-the-badge&label=validation)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml)
 [![Link check](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?style=for-the-badge&label=links)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/link-check.yml)
 [![Version](https://img.shields.io/badge/version-1.1.1-4f8cff?style=for-the-badge)](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md)
-[![Last commit](https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?style=for-the-badge)](https://github.com/S3EDV1/ui-craft-for-agents/commits)
 
 [Overview](#-overview) • [Install](#install) • [Usage](#-usage) • [Examples](#example-ui-designs) • [Structure](#project-structure) • [Contributing](#-contributing)
 
