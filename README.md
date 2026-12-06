@@ -9,7 +9,6 @@
 [![License](https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents?style=for-the-badge&label=license)](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/LICENSE)
 [![Validation](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=for-the-badge&label=validation)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml)
 [![Link check](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?style=for-the-badge&label=links)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/link-check.yml)
-[![Version](https://img.shields.io/badge/version-1.1.1-4f8cff?style=for-the-badge)](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md)
 
 [Overview](#-overview) • [Install](#install) • [Usage](#-usage) • [Examples](#example-ui-designs) • [Structure](#project-structure) • [Contributing](#-contributing)
 
@@ -87,7 +86,6 @@ ui-craft-for-agents/
 ├── .github/
 ├── .gitignore
 ├── .pre-commit-config.yaml
-├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
@@ -197,7 +195,7 @@ No. It gives an agent a process and checks. The evals are static checks on files
 
 ## Maintenance
 
-Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md). History: [CHANGELOG.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md).
+Last review: 2026-12-05. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md).
 
 **License.** The original text, scripts and skill files are under the [MIT License](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/LICENSE). The third-party libraries and sites this repo links to keep their own licenses. Stitch is a Google product, and the taste skill is by Leon Lin. The MIT License applies to the original text, scripts, and skill files only. It does not grant reuse rights for images or other visual assets. Reuse rights for these assets have not been verified.
 
@@ -211,14 +209,14 @@ assets/                     banner image and show thumbnails
 skills/ui-design-engineer/  the agent skill: SKILL.md, references/, data/, assets/examples/
 evals/                      eval cases, runner and fixtures
 scripts/                    link checker, SOURCES builder, skill validator
-llms.txt  SOURCES.md  MAINTENANCE.md  CHANGELOG.md  LICENSE  NOTICE.md
+llms.txt  SOURCES.md  MAINTENANCE.md  LICENSE  NOTICE.md
 ```
 
 </details>
 
 ## 🗺 Roadmap
 
-Nothing scheduled; the `[Unreleased]` section of [CHANGELOG.md](CHANGELOG.md) is where the next change lands.
+Nothing scheduled. There are no versioned releases yet, so there is no changelog to keep; changes land as commits on `main`.
 
 ## 🤝 Contributing
 

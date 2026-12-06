@@ -35,7 +35,6 @@
 - [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md): every source URL
 - [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md): what is automated and what is reviewed by hand
 - [Evals](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/evals/README.md): static checks on files an agent produced, with fixtures
-- [CHANGELOG.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md): dated history
 
 ## Scope and limitations
 
