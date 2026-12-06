@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="ui-craft-for-agents: an agent skill for interfaces that look designed" width="100%" />
+<img src="assets/banner.png" alt="ui-craft-for-agents: an agent skill for interfaces that look designed" width="100%" />
 
 # ui-craft-for-agents
 
