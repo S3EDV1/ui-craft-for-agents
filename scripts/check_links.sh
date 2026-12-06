@@ -17,11 +17,11 @@ urls=$( (find . -name '*.md' -not -path './.git/*' -print0 | xargs -0 cat; cat l
 check_one() {
   u="$1"
   code=000
-  for try in 1 2 3; do
+  for try in 1 2 3 4 5; do
     code=$(curl -s -o /dev/null -L -m 25 -A "Mozilla/5.0 (link-check)" -w "%{http_code}" "$u")
     case "$code" in 2*) break;; esac
-    # 429 means rate limited, not broken: wait longer and try again
-    if [ "$code" = 429 ]; then sleep $((try * 8)); else sleep 1; fi
+    # 429 means rate limited, not broken: wait it out, the window is a minute or more
+    if [ "$code" = 429 ]; then sleep $((try * 20)); else sleep 1; fi
   done
   echo "$code $u"
 }
@@ -29,7 +29,7 @@ export -f check_one
 
 results=$(printf '%s\n' "$urls" | xargs -P 8 -I{} bash -c 'check_one "{}"' | sort -k2)
 
-total=0; ok=0; allowed=0; failed=0
+total=0; ok=0; allowed=0; failed=0; limited=0
 while read -r code url; do
   [ -z "${url:-}" ] && continue
   total=$((total+1))
@@ -41,10 +41,13 @@ while read -r code url; do
       else
         failed=$((failed+1)); echo "FAILED  $code $url"
       fi;;
+    # 429 after five spaced retries says nothing about whether the link works:
+    # it is the host rate-limiting this runner. Report it, do not fail on it.
+    429) limited=$((limited+1)); echo "LIMITED $code $url";;
     *) failed=$((failed+1)); echo "FAILED  $code $url";;
   esac
 done <<< "$results"
 
 echo "---"
-echo "links: $total  ok: $ok  allowed: $allowed  failed: $failed"
+echo "links: $total  ok: $ok  allowed: $allowed  limited: $limited  failed: $failed"
 [ "$failed" -eq 0 ]
