@@ -21,3 +21,19 @@ jobs:
         run: python3 scripts/check_skill.py
       - name: Eval fixtures
         run: python3 evals/run_evals.py selftest
+
+  markdown:
+    name: Markdown
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # The repo's own docs only. SOURCES.md and the skill reference files are
+      # generated link lists where bare URLs are the content, not a defect.
+      - name: Lint the repo's own docs
+        uses: DavidAnson/markdownlint-cli2-action@v17
+        with:
+          globs: |
+            README.md
+            CONTRIBUTING.md
+            SECURITY.md
+            MAINTENANCE.md

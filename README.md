@@ -19,6 +19,7 @@ It comes with reference files for React and Tailwind component collections, anim
 > Every link in this repository is checked by CI; a dead link fails the build.
 
 ## About The Project
+
 AI-built interfaces tend to look the same. This repo is a reference for avoiding that, written to be read by a person or a coding agent before a UI task starts.
 
 An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/SKILL.md). The skill gives it a workflow (direction, tokens, library choice, build, visual review, honest report) and points to the reference files only when a step needs them. Sources are listed in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md). Reference tables are generated from one data file, and CI checks file structure, generated content consistency, and links. Source accuracy and library changes still require periodic manual verification.
@@ -166,7 +167,7 @@ Every source URL is in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agent
 An Agent Skill plus reference files that tell an AI coding agent how to design and review a UI: a workflow, rules for choosing libraries, and checklists. It is guidance, not code you run.
 
 **How do I install it?**
-Run `npx skills add S3EDV1/ui-craft-for-agents --skill ui-design-engineer`, or copy the folder `skills/ui-design-engineer/` by hand. See [Install](#install).
+Run `npx skills add S3EDV1/ui-craft-for-agents --skill ui-design-engineer`, or copy the folder `skills/ui-design-engineer/` by hand. See [Install](#installation).
 
 **Which agents does it work with?**
 It works with agents that load the open Agent Skills format (a folder with a SKILL.md). This repo has only tested the install into Claude Code. It has not tested how well any specific agent follows the skill.
@@ -195,7 +196,7 @@ Last review: 2026-12-05. Links are checked on every push, pull request and each 
 <details>
 <summary>Repo layout</summary>
 
-```
+```text
 assets/                     banner image and show thumbnails
 skills/ui-design-engineer/  the agent skill: SKILL.md, references/, data/, assets/examples/
 evals/                      eval cases, runner and fixtures
