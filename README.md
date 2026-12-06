@@ -132,21 +132,21 @@ Four illustrative interface designs included as visual references. They demonstr
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/showcase/design-1-thumb.jpg" alt="Arabic video editor with a scene properties panel, a vertical video preview, a three-track timeline, a media library and export settings." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/show/design-1-thumb.jpg" alt="Arabic video editor with a scene properties panel, a vertical video preview, a three-track timeline, a media library and export settings." width="440"></a><br>
       <sub>Video editor with a scene timeline, media library and export settings</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/showcase/design-2-thumb.jpg" alt="Three screens showing a translation project's progress steps, source captions beside English translations in a review table, and export settings." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/show/design-2-thumb.jpg" alt="Three screens showing a translation project's progress steps, source captions beside English translations in a review table, and export settings." width="440"></a><br>
       <sub>Translation review with source captions beside English translations</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/showcase/design-3-thumb.jpg" alt="Three screens showing a server location list, secure connection status with speed and session information, and privacy controls." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/show/design-3-thumb.jpg" alt="Three screens showing a server location list, secure connection status with speed and session information, and privacy controls." width="440"></a><br>
       <sub>Connection status, server list and privacy controls</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/showcase/design-4-thumb.jpg" alt="Audio editor showing original and cleaned waveforms on a timeline, a voice profile with tone and pitch controls, and export and recording options." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/show/design-4-thumb.jpg" alt="Audio editor showing original and cleaned waveforms on a timeline, a voice profile with tone and pitch controls, and export and recording options." width="440"></a><br>
       <sub>Audio editor with original and cleaned waveforms, voice profile and export</sub>
     </td>
   </tr>
@@ -229,7 +229,7 @@ Last review: 2026-12-05. Links are checked on every push, pull request and each 
 <summary>Repo layout</summary>
 
 ```
-assets/                     banner image and showcase thumbnails
+assets/                     banner image and show thumbnails
 skills/ui-design-engineer/  the agent skill: SKILL.md, references/, data/, assets/examples/
 evals/                      eval cases, runner and fixtures
 scripts/                    link checker, SOURCES builder, skill validator
