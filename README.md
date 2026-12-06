@@ -238,4 +238,18 @@ llms.txt  SOURCES.md  MAINTENANCE.md  CHANGELOG.md  LICENSE  NOTICE.md
 
 </details>
 
+## 🗺 Roadmap
 
+Nothing scheduled; the `[Unreleased]` section of [CHANGELOG.md](CHANGELOG.md) is where the next change lands.
+
+## 🤝 Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. Security reports go through [SECURITY.md](SECURITY.md), never a public issue.
+
+## 📄 License
+
+MIT, see [LICENSE](LICENSE).
+
+## 🧭 Maintenance
+
+Maintained by [@S3EDV1](https://github.com/S3EDV1). Issues are triaged weekly.
