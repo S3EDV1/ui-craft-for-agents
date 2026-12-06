@@ -94,12 +94,36 @@ For other agents, manual installation is provided as a general fallback, not as 
 | License | MIT for the original text, scripts and skill files. Third-party libraries and linked resources keep their own licenses. |
 | Last reviewed | 2026-12-05 |
 
-## How to use
+## Usage
 
 - **Which reference when.** Starting a UI task: open the skill and follow its steps in order. Choosing a library: `references/library-choice.md`. Arabic or RTL: `references/rtl-arabic.md`. Checking your own output: `references/visual-review.md`.
 - **Choosing between libraries.** Use what the project already has, then plain CSS or the platform's own animation, then one engine chosen by the job. Do not combine Motion, GSAP and Lenis by default.
 - **Checking compatibility.** Compare the project's React or React Native version with the peer ranges in the motion table. SSR support and Tailwind compatibility are not recorded, so read the project's docs and test it.
 - **Never invent sources.** If a library, license or version is not in the references or `data/sources.json`, say it is unverified. Do not fill the gap from memory.
+
+## Project structure
+
+```text
+ui-craft-for-agents/
+├── .editorconfig
+├── .github/
+├── .gitignore
+├── .pre-commit-config.yaml
+├── CHANGELOG.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── MAINTENANCE.md
+├── NOTICE.md
+├── README.md
+├── SECURITY.md
+├── SOURCES.md
+├── assets/
+├── evals/
+├── llms.txt
+├── scripts/
+├── skills/
+```
 
 ## Example UI designs
 
@@ -215,20 +239,3 @@ llms.txt  SOURCES.md  MAINTENANCE.md  CHANGELOG.md  LICENSE  NOTICE.md
 </details>
 
 
-## 🗺 Roadmap
-
-Nothing scheduled; the `[Unreleased]` section of [CHANGELOG.md](CHANGELOG.md) is where the next change lands.
-
-## Contributing
-
-Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. Security
-reports go through [SECURITY.md](SECURITY.md), never a public issue.
-
-## License
-
-See [LICENSE](LICENSE).
-
-## Maintenance
-
-Maintained by [@S3EDV1](https://github.com/S3EDV1) in spare time. Issues are
-triaged weekly.
