@@ -87,6 +87,7 @@ rd = open('README.md', encoding='utf-8').read()
 mm = re.search(r'Last review(?:ed)?(?::| \|) (\d{4}-\d{2}-\d{2})', rd)
 if not mm or mm.group(1) != data['checked']: err(f"README 'Last review' date ({mm.group(1) if mm else 'missing'}) does not match data file ({data['checked']})")
 heads = {re.sub(r'[^a-z0-9 -]', '', h.lower()).strip().replace(' ', '-') for h in re.findall(r'^#+ (.+)$', rd, re.M)}
+heads |= set(re.findall(r'<a\s+(?:id|name)="([^"]+)"', rd))  # HTML anchors are valid targets too
 for a in re.findall(r'href="#([^"]+)"', rd):
     if a not in heads: err(f'README anchor #{a} has no matching heading')
 

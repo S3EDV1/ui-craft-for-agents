@@ -35,6 +35,12 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 
 ## Getting Started
 
+### Prerequisites
+
+An agent that reads Markdown and can load a folder of reference files: Claude Code is the target that has been tested, and the skill is plain text with no build step.
+
+`npx` is needed for the one-line install below. If you would rather not run it, manual installation needs nothing but a copy.
+
 ### Installation
 
 For an interactive install, run:
@@ -211,6 +217,12 @@ llms.txt  SOURCES.md  MAINTENANCE.md  LICENSE  NOTICE.md
 
 </details>
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Contact
+
+A defect in a rule, a rubric or a reference file goes to [Issues](https://github.com/S3EDV1/ui-craft-for-agents/issues). Say which file and which line, and what the interface looked like when the rule failed it.
+
+A security problem goes through [SECURITY.md](SECURITY.md), never a public issue.
 
 ## Contributing
 
