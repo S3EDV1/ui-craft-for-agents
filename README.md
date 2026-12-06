@@ -189,3 +189,18 @@ llms.txt  SOURCES.md  MAINTENANCE.md  CHANGELOG.md  LICENSE  NOTICE.md
 ```
 
 </details>
+
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md). One pull request, one idea. Security
+reports go through [SECURITY.md](SECURITY.md), never a public issue.
+
+## License
+
+See [LICENSE](LICENSE).
+
+## Maintenance
+
+Maintained by [@S3EDV1](https://github.com/S3EDV1) in spare time. Issues are
+triaged weekly.
