@@ -1,44 +1,23 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="ui-craft-for-agents: An agent skill for interfaces that look designed: craft rules, a scoring rubric and a review checklist." width="100%" />
+<img src="assets/banner.svg" alt="ui-craft-for-agents: an agent skill for interfaces that look designed" width="100%" />
 
 # ui-craft-for-agents
 
 **An agent skill for interfaces that look designed: craft rules, a scoring rubric and a review checklist.**
 
-[![License](https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents?style=for-the-badge&label=license)](LICENSE)
-[![Validation](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=for-the-badge&label=validation)](../../actions/workflows/validation.yml)
-[![Link check](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?style=for-the-badge&label=links)](../../actions/workflows/link-check.yml)
-[![Last commit](https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?style=for-the-badge)](../../commits)
+[![License](https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents?style=for-the-badge&label=license)](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/LICENSE)
+[![Validation](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=for-the-badge&label=validation)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml)
+[![Link check](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?style=for-the-badge&label=links)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/link-check.yml)
+[![Version](https://img.shields.io/badge/version-1.1.1-4f8cff?style=for-the-badge)](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md)
+[![Last commit](https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?style=for-the-badge)](https://github.com/S3EDV1/ui-craft-for-agents/commits)
 
-![Version](https://img.shields.io/badge/version-1.1.1-4f8cff?style=for-the-badge)](CHANGELOG.md)
-
-[Overview](#-overview) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
+[Overview](#-overview) • [Install](#install) • [Usage](#-usage) • [Examples](#example-ui-designs) • [Structure](#project-structure) • [Contributing](#-contributing)
 
 </div>
 
 An open-source design skill for AI coding agents. It guides interface planning, design-token decisions, library selection, implementation, and screenshot-based review to help agents produce more intentional, less generic UIs.
 It comes with reference files for React and Tailwind component collections, animation and motion libraries, Arabic and RTL interfaces, and Google Stitch's agent skills.
-
-<p align="center">
-  <a href="https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml"><img alt="Validation" src="https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?branch=main&label=validation"></a>
-  <a href="https://github.com/S3EDV1/ui-craft-for-agents/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents"></a>
-  <a href="https://github.com/S3EDV1/ui-craft-for-agents/releases"><img alt="Release" src="https://img.shields.io/github/v/release/S3EDV1/ui-craft-for-agents?label=release"></a>
-  <a href="https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/link-check.yml"><img alt="Sources status" src="https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?branch=main&label=sources%20links"></a>
-  <a href="https://github.com/S3EDV1/ui-craft-for-agents/blob/main/CHANGELOG.md"><img alt="Last updated" src="https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?label=last%20updated"></a>
-</p>
-
-<p align="center">
-  <a href="#what-is-it">What is it</a> ·
-  <a href="#install">Install</a> ·
-  <a href="#how-to-use">How to use</a> ·
-  <a href="#example-ui-designs">Examples</a> ·
-  <a href="#react-component-collections">Components</a> ·
-  <a href="#animation-and-motion-libraries">Motion</a> ·
-  <a href="#arabic-and-rtl">Arabic and RTL</a> ·
-  <a href="#faq">FAQ</a> ·
-  <a href="#compatibility-licenses-and-sources">Sources</a>
-</p>
 
 > [!NOTE]
 > Every link in this repository is checked by CI; a dead link fails the build.
@@ -132,21 +111,21 @@ Four illustrative interface designs included as visual references. They demonstr
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/show/design-1-thumb.jpg" alt="Arabic video editor with a scene properties panel, a vertical video preview, a three-track timeline, a media library and export settings." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-1.png"><img src="assets/showcase/design-1-thumb.jpg" alt="Arabic video editor with a scene properties panel, a vertical video preview, a three-track timeline, a media library and export settings." width="440"></a><br>
       <sub>Video editor with a scene timeline, media library and export settings</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/show/design-2-thumb.jpg" alt="Three screens showing a translation project's progress steps, source captions beside English translations in a review table, and export settings." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-2.png"><img src="assets/showcase/design-2-thumb.jpg" alt="Three screens showing a translation project's progress steps, source captions beside English translations in a review table, and export settings." width="440"></a><br>
       <sub>Translation review with source captions beside English translations</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/show/design-3-thumb.jpg" alt="Three screens showing a server location list, secure connection status with speed and session information, and privacy controls." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-3.png"><img src="assets/showcase/design-3-thumb.jpg" alt="Three screens showing a server location list, secure connection status with speed and session information, and privacy controls." width="440"></a><br>
       <sub>Connection status, server list and privacy controls</sub>
     </td>
     <td align="center" width="50%">
-      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/show/design-4-thumb.jpg" alt="Audio editor showing original and cleaned waveforms on a timeline, a voice profile with tone and pitch controls, and export and recording options." width="440"></a><br>
+      <a href="skills/ui-design-engineer/assets/examples/design-4.png"><img src="assets/showcase/design-4-thumb.jpg" alt="Audio editor showing original and cleaned waveforms on a timeline, a voice profile with tone and pitch controls, and export and recording options." width="440"></a><br>
       <sub>Audio editor with original and cleaned waveforms, voice profile and export</sub>
     </td>
   </tr>
