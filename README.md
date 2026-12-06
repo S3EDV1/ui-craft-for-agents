@@ -183,7 +183,7 @@ A checklist for right-to-left interfaces: direction, logical CSS properties, mix
 
 Short original summaries of Google Stitch's agent skills and docs pages, each linked to the official page, including the taste skill that steers a project away from the generic AI look. Details: [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md).
 
-## Compatibility, licenses and sources
+## Compatibility and sources
 
 Every source URL is in [SOURCES.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/SOURCES.md), built from [sources.json](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/data/sources.json). License notes and their conditions are in the component and motion reference files. A license shown in a table is the npm field only: the LICENSE file in each project decides.
 
