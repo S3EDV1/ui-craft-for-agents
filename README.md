@@ -1,8 +1,19 @@
-<p align="center">
-  <img src="assets/banner-dark.svg" alt="UI Craft for Agents, an AI coding agent skill for intentional React and Tailwind interfaces, motion guidance, and Arabic RTL reviews." width="900">
-</p>
+<div align="center">
 
-# UI Craft for Agents
+<img src="assets/banner.svg" alt="ui-craft-for-agents: An agent skill for interfaces that look designed: craft rules, a scoring rubric and a review checklist." width="100%" />
+
+# ui-craft-for-agents
+
+**An agent skill for interfaces that look designed: craft rules, a scoring rubric and a review checklist.**
+
+[![License](https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents?style=for-the-badge&label=license)](LICENSE)
+[![Validation](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=for-the-badge&label=validation)](../../actions/workflows/validation.yml)
+[![Link check](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/link-check.yml?style=for-the-badge&label=links)](../../actions/workflows/link-check.yml)
+[![Last commit](https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?style=for-the-badge)](../../commits)
+
+[What it is](#-what-it-is) • [Quick start](#-quick-start) • [Usage](#-usage) • [Structure](#-project-structure) • [Contributing](#-contributing)
+
+</div>
 
 An open-source design skill for AI coding agents. It guides interface planning, design-token decisions, library selection, implementation, and screenshot-based review to help agents produce more intentional, less generic UIs.
 It comes with reference files for React and Tailwind component collections, animation and motion libraries, Arabic and RTL interfaces, and Google Stitch's agent skills.
@@ -26,6 +37,18 @@ It comes with reference files for React and Tailwind component collections, anim
   <a href="#faq">FAQ</a> ·
   <a href="#compatibility-licenses-and-sources">Sources</a>
 </p>
+
+> [!NOTE]
+> Every link in this repository is checked by CI; a dead link fails the build.
+
+## 🧭 How it works
+
+```mermaid
+flowchart LR
+  A[request] --> B[skill rules]
+  B --> C[review checklist]
+  C --> D[score]
+```
 
 ## What is it
 
