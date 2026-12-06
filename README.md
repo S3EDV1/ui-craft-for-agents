@@ -40,7 +40,7 @@ An agent uses it by loading the skill [`ui-design-engineer`](https://github.com/
 
 An agent that reads Markdown and can load a folder of reference files: Claude Code is the target that has been tested, and the skill is plain text with no build step.
 
-`npx` is needed for the one-line install below. If you would rather not run it, manual installation needs nothing but a copy.
+The one-line install below runs through `npx`, which comes with Node.js; install Node 18 or newer first. If you would rather not run it, manual installation needs nothing but a copy.
 
 ### Installation
 
