@@ -6,7 +6,7 @@
 
 **An agent skill for interfaces that look designed: craft rules, a scoring rubric and a review checklist.**
 
-[![License](https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents?style=flat)](LICENSE) [![Version](https://img.shields.io/github/v/release/S3EDV1/ui-craft-for-agents?style=flat&label=version)](https://github.com/S3EDV1/ui-craft-for-agents/releases) [![Validation](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=flat&label=validation)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml) [![Last commit](https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?style=flat)](https://github.com/S3EDV1/ui-craft-for-agents/commits/main)
+[![License](https://img.shields.io/github/license/S3EDV1/ui-craft-for-agents?style=flat)](LICENSE) [![v1.1.1](https://img.shields.io/github/v/release/S3EDV1/ui-craft-for-agents?style=flat)](https://github.com/S3EDV1/ui-craft-for-agents/releases) [![CI](https://img.shields.io/github/actions/workflow/status/S3EDV1/ui-craft-for-agents/validation.yml?style=flat&label=ci)](https://github.com/S3EDV1/ui-craft-for-agents/actions/workflows/validation.yml) [![Commit](https://img.shields.io/github/last-commit/S3EDV1/ui-craft-for-agents?style=flat&label=commit)](https://github.com/S3EDV1/ui-craft-for-agents/commits/main)
 
 [Overview](#overview) • [Install](#install) • [Usage](#usage) • [Examples](#example-ui-designs) • [Structure](#project-structure) • [Contributing](#contributing)
 
