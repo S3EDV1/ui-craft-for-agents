@@ -181,7 +181,7 @@ A checklist for right-to-left interfaces: direction, logical CSS properties, mix
 
 ### Google Stitch references
 
-Short original summaries of Google Stitch's agent skills and docs pages, each linked to the official page, including the taste skill that steers a project away from the generic AI look. Details: [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md).
+Short original summaries of Google Stitch's agent skills and docs pages, each linked to the official page. They include the taste skill that steers a project away from the generic AI look. Details: [stitch-skills.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/skills/ui-design-engineer/references/stitch-skills.md).
 
 ## Compatibility and sources
 
