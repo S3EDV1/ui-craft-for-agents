@@ -1,7 +1,6 @@
 # Contributing
 
-Thanks for looking. This repository follows the standard in
-[github-repo-standards](https://github.com/S3EDV1/github-repo-standards).
+Thanks for looking.
 
 ## Before you start
 
