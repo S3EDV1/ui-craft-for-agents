@@ -1,6 +1,6 @@
 {
- "_note": "Single source of truth for SOURCES.md, the Stitch tables and the compatibility table. Edit this file, then run python3 scripts/build_sources.py. Checked 2026-12-05.",
- "checked": "2026-12-05",
+ "_note": "Single source of truth for SOURCES.md, the Stitch tables and the compatibility table. Edit this file, then run python3 scripts/build_sources.py. Checked 2026-12-12.",
+ "checked": "2026-12-12",
  "stitch": {
   "repo": "https://github.com/google-labs-code/stitch-skills",
   "docs_index": "https://stitch.google.com/docs/skills/",
@@ -151,17 +151,17 @@
    "summary": "best for React component animation, layout animation, gestures, enter/exit. MIT, free. Optional paid Motion+ (one-time payment) adds premium components and tools.",
    "npm": {
     "npm": "motion",
-    "version": "15.0.1",
-    "published": "2026-12-04",
+    "version": "15.0.2",
+    "published": "2026-12-08",
     "license_field": "MIT",
     "peer_react": "^18.0.0 || ^19.0.0",
     "peer_react_native": null,
     "runtime_deps": 1,
-    "unpacked_kb": 1074,
-    "min_kb": 196.2,
-    "gzip_kb": 68.2,
+    "unpacked_kb": 1084,
+    "min_kb": 197.8,
+    "gzip_kb": 68.9,
     "size_source": "Bundlephobia API",
-    "size_checked": "2026-12-05"
+    "size_checked": "2026-12-12"
    }
   },
   {
@@ -260,17 +260,17 @@
    "summary": "small, lightweight JS animation engine. MIT, free.",
    "npm": {
     "npm": "animejs",
-    "version": "5.0.0",
-    "published": "2026-12-01",
+    "version": "5.0.1",
+    "published": "2026-12-08",
     "license_field": "MIT",
     "peer_react": null,
     "peer_react_native": null,
     "runtime_deps": 0,
-    "unpacked_kb": 2403,
-    "min_kb": 127.4,
+    "unpacked_kb": 2407,
+    "min_kb": 127.6,
     "gzip_kb": 44.5,
     "size_source": "Bundlephobia API",
-    "size_checked": "2026-12-05"
+    "size_checked": "2026-12-12"
    }
   },
   {
@@ -293,17 +293,17 @@
    "summary": "interactive vector animation with state machines, runs on web, React, iOS, Android, Flutter, React Native. Runtimes are MIT. Editor has a free plan (free exports play a Rive splash screen); paid plans",
    "npm": {
     "npm": "@rive-app/react-canvas",
-    "version": "4.42.0",
-    "published": "2026-12-03",
+    "version": "4.43.0",
+    "published": "2026-12-10",
     "license_field": "MIT",
     "peer_react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0",
     "peer_react_native": null,
     "runtime_deps": 1,
     "unpacked_kb": 50,
-    "min_kb": 375.7,
-    "gzip_kb": 93.3,
+    "min_kb": 392.6,
+    "gzip_kb": 96.9,
     "size_source": "Bundlephobia API",
-    "size_checked": "2026-12-05"
+    "size_checked": "2026-12-12"
    }
   },
   {
@@ -458,8 +458,8 @@
    "summary": "Lottie on mobile. Apache-2.0, free.",
    "npm": {
     "npm": "lottie-react-native",
-    "version": "7.5.1",
-    "published": "2026-11-13",
+    "version": "7.5.2",
+    "published": "2026-12-08",
     "license_field": "Apache-2.0",
     "peer_react": ">=19.2",
     "peer_react_native": ">=0.84",
@@ -616,17 +616,17 @@
    "summary": "Alternative 3D engine",
    "npm": {
     "npm": "@babylonjs/core",
-    "version": "9.38.1",
-    "published": "2026-12-01",
+    "version": "9.39.0",
+    "published": "2026-12-08",
     "license_field": "Apache-2.0",
     "peer_react": null,
     "peer_react_native": null,
     "runtime_deps": 0,
-    "unpacked_kb": 72646,
-    "min_kb": 8158.5,
-    "gzip_kb": 1819.1,
+    "unpacked_kb": 73614,
+    "min_kb": 8269.3,
+    "gzip_kb": 1845.3,
     "size_source": "Bundlephobia API",
-    "size_checked": "2026-12-05"
+    "size_checked": "2026-12-12"
    }
   },
   {
