@@ -67,7 +67,7 @@ For other agents, manual installation is provided as a general fallback, not as 
 | Format | `SKILL.md` plus `references/`, `data/` and `assets/` in one folder |
 | Audience | AI coding agents, and the developers who use them |
 | License | MIT for the original text, scripts and skill files. Third-party libraries and linked resources keep their own licenses. |
-| Last reviewed | 2026-12-12 |
+| Last reviewed | 2026-12-19 |
 
 ## Usage
 
@@ -191,7 +191,7 @@ No. It gives an agent a process and checks. The evals are static checks on files
 
 ## Maintenance
 
-Last review: 2026-12-12. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md). Maintained by [@S3EDV1](https://github.com/S3EDV1); issues are triaged weekly. What shipped: [Releases](https://github.com/S3EDV1/ui-craft-for-agents/releases).
+Last review: 2026-12-19. Links are checked on every push, pull request and each Saturday. Stitch and library changes are reviewed by hand each week. What is automated and what is not: [MAINTENANCE.md](https://github.com/S3EDV1/ui-craft-for-agents/blob/main/MAINTENANCE.md). Maintained by [@S3EDV1](https://github.com/S3EDV1); issues are triaged weekly. What shipped: [Releases](https://github.com/S3EDV1/ui-craft-for-agents/releases).
 
 <details>
 <summary>Repo layout</summary>

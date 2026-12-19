@@ -1,8 +1,8 @@
 # Stitch skills: summary
 
-Short original summaries of Google Stitch's Agent Skills docs. The full text lives on Google's site, so read the source page when you need exact steps or options. Last checked: 2026-12-05.
+Short original summaries of Google Stitch's Agent Skills docs. The full text lives on Google's site, so read the source page when you need exact steps or options. Last checked: 2026-12-19.
 
-Skills are instructions for a coding agent (Gemini CLI, Claude Code, Cursor, Antigravity). They talk to Stitch through its MCP server. Google ships them as three plugins. The skills repo (https://github.com/google-labs-code/stitch-skills, Apache-2.0) packages **16 skills**: 6 in stitch-design, 5 in stitch-build, 5 in stitch-utilities. Note: the docs reference page (checked 2026-12-05) still lists 13 of them. The three it does not list yet are react-native, react-vite-dashboard and site-md. When the two disagree, the GitHub repo is the source of truth for what exists.
+Skills are instructions for a coding agent (Gemini CLI, Claude Code, Cursor, Antigravity). They talk to Stitch through its MCP server. Google ships them as three plugins. The skills repo (https://github.com/google-labs-code/stitch-skills, Apache-2.0) packages **16 skills**: 6 in stitch-design, 5 in stitch-build, 5 in stitch-utilities. The docs reference page (checked 2026-12-19) lists all 16. When the two disagree, the GitHub repo is the source of truth for what exists.
 
 ## Pages
 
@@ -31,13 +31,13 @@ Index of all pages: https://stitch.google.com/docs/skills/
 | stitch-design | extract-static-html | Saves a self-contained HTML snapshot of a running app | yes |
 | stitch-design | upload-to-stitch | Uploads local assets to Stitch with a script | yes |
 | stitch-build | react-components | Converts Stitch screens into React components | yes |
-| stitch-build | react-native | Converts Stitch HTML designs to React Native components, or updates existing ones to match the latest designs | no (repo only) |
-| stitch-build | react-vite-dashboard | Converts Stitch designs into React + Vite dashboards with TanStack Query and tokens from DESIGN.md | no (repo only) |
+| stitch-build | react-native | Converts Stitch HTML designs to React Native components, or updates existing ones to match the latest designs | yes |
+| stitch-build | react-vite-dashboard | Converts Stitch designs into React + Vite dashboards with TanStack Query and tokens from DESIGN.md | yes |
 | stitch-build | remotion | Makes walkthrough videos from screens | yes |
 | stitch-build | shadcn-ui | Builds with shadcn/ui components | yes |
 | stitch-utilities | design-md | Extracts design tokens from existing Stitch screens | yes |
 | stitch-utilities | enhance-prompt | Rewrites a rough prompt into a generation-ready one | yes |
-| stitch-utilities | site-md | Turns a project description into a SITE.md for the build loop | no (repo only) |
+| stitch-utilities | site-md | Turns a project description into a SITE.md for the build loop | yes |
 | stitch-utilities | stitch-loop | The page-by-page baton build loop | yes |
 | stitch-utilities | taste-design | Generates a premium design system from a concept | yes |
 <!-- END generated:stitch-skills -->
