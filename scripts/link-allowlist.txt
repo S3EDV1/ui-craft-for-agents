@@ -1,2 +1,3 @@
 # host  reason. Only a 403 from this host is excused. Everything else counts as a failure.
 uiverse.io  Blocks command-line clients with 403 (bot protection). Opens normally in a browser; re-check by hand when reviewing.
+bundlephobia.com  Sits behind a Cloudflare bot challenge (403 'Just a moment...' to command-line clients). Opens normally in a browser; re-check by hand when reviewing.
