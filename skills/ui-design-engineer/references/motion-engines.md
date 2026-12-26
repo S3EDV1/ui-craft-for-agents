@@ -82,13 +82,13 @@ Licenses come from the GitHub license field or the vendor's own page.
 | Anime.js | animejs | 5.1.0 | 2026-12-16 | MIT | none declared | none declared | 0 | 127.6 / 44.6 | [Bundlephobia API](https://bundlephobia.com/package/animejs@5.1.0), 2026-12-19 |
 | Rive | @rive-app/react-canvas | 4.45.0 | 2026-12-18 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0 | none declared | 1 | 377.9 / 94.2 | [Bundlephobia API](https://bundlephobia.com/package/@rive-app/react-canvas@4.45.0), 2026-12-19 |
 | Lottie | lottie-web | 5.13.0 | 2025-05-21 | MIT | none declared | none declared | 0 | 298.7 / 75.0 | [Bundlephobia API](https://bundlephobia.com/package/lottie-web@5.13.0), 2026-12-05 |
-| three.js | three | 0.187.0 | 2026-10-30 | MIT | none declared | none declared | 0 | 724.9 / 181.3 | [Bundlephobia API](https://bundlephobia.com/package/three@0.187.0), 2026-12-05 |
+| three.js | three | 0.188.0 | 2026-12-21 | MIT | none declared | none declared | 0 | not measured | none |
 | React Three Fiber | @react-three/fiber | 9.8.2 | 2026-10-14 | MIT | >=19 <19.4 | >=0.78 | 10 | 178.6 / 56.3 | [Bundlephobia API](https://bundlephobia.com/package/@react-three/fiber@9.8.2), 2026-12-05 |
 | Spline | @splinetool/react-spline | 4.2.0 | 2026-11-05 | not stated on npm | any | none declared | 4 | 4.0 / 1.9 | [Bundlephobia API](https://bundlephobia.com/package/@splinetool/react-spline@4.2.0), 2026-12-05 |
-| React Native Reanimated | react-native-reanimated | 4.8.1 | 2026-12-04 | MIT | any | 0.87 - 0.89 | 2 | not measured | none |
-| React Native Gesture Handler | react-native-gesture-handler | 3.5.1 | 2026-12-01 | MIT | any | any | 2 | not measured | none |
+| React Native Reanimated | react-native-reanimated | 4.9.0 | 2026-12-23 | MIT | any | 0.87 - 0.89 | 2 | not measured | none |
+| React Native Gesture Handler | react-native-gesture-handler | 3.5.2 | 2026-12-23 | MIT | any | any | 2 | not measured | none |
 | React Native Skia | @shopify/react-native-skia | 2.14.0 | 2026-10-01 | MIT | >=19.0 | >=0.78 | 6 | not measured | none |
-| lottie-react-native | lottie-react-native | 7.5.2 | 2026-12-08 | Apache-2.0 | >=19.2 | >=0.84 | 0 | not measured | none |
+| lottie-react-native | lottie-react-native | 7.5.3 | 2026-12-23 | Apache-2.0 | >=19.2 | >=0.84 | 0 | not measured | none |
 | Rive for React Native | rive-react-native | 9.8.6 | 2026-10-15 | MIT | any | any | 0 | not measured | none |
 | Swup | swup | 4.10.0 | 2026-09-03 | MIT | none declared | none declared | 2 | 25.9 / 9.0 | [Bundlephobia API](https://bundlephobia.com/package/swup@4.10.0), 2026-12-05 |
 | Barba.js | @barba/core | 2.10.3 | 2024-08-12 | MIT | none declared | none declared | 2 | 30.5 / 9.6 | [Bundlephobia API](https://bundlephobia.com/package/@barba/core@2.10.3), 2026-12-05 |
@@ -99,7 +99,7 @@ Licenses come from the GitHub license field or the vendor's own page.
 | tw-animate-css | tw-animate-css | 1.5.0 | 2026-12-15 | MIT | none declared | none declared | 0 | 29.9 / 2.2 | [Bundlephobia API](https://bundlephobia.com/package/tw-animate-css@1.5.0), 2026-12-19 |
 | Leva | leva | 0.10.1 | 2025-10-31 | MIT | ^18.0.0 or ^19.0.0 | none declared | 11 | 195.9 / 65.1 | [Bundlephobia API](https://bundlephobia.com/package/leva@0.10.1), 2026-12-05 |
 
-Data read on 2026-12-19 from the npm registry (version, publish date, license field, peer and runtime dependencies) and the Bundlephobia API (minified and gzip size of the whole package, default import, so tree-shaking can make real bundles smaller).
+Data read on 2026-12-26 from the npm registry (version, publish date, license field, peer and runtime dependencies) and the Bundlephobia API (minified and gzip size of the whole package, default import, so tree-shaking can make real bundles smaller).
 Not recorded: SSR support, Tailwind compatibility and other framework-specific behavior. These need a test in your own stack, so check the project docs. A license shown here is the npm field only. The license notes above and the LICENSE file in each repo decide.
 Not listed: native and built-in tools (SwiftUI, Jetpack Compose, Flutter, View Transition API, Web Animations API), which have no npm package.
 <!-- END generated:compat -->
