@@ -74,7 +74,7 @@ Licenses come from the GitHub license field or the vendor's own page.
 <!-- BEGIN generated:compat -->
 | Tool | npm package | Latest version | Published | License (npm field) | React peer | React Native peer | Runtime deps | Min / gzip KB | Size source |
 |---|---|---|---|---|---|---|---|---|---|
-| Motion | motion | 15.0.3 | 2026-12-15 | MIT | ^18.0.0 or ^19.0.0 | none declared | 1 | 200.6 / 70.1 | [Bundlephobia API](https://bundlephobia.com/package/motion@15.0.3), 2026-12-19 |
+| Motion | motion | 15.1.0 | 2026-12-31 | MIT | ^18.0.0 or ^19.0.0 | none declared | 1 | not measured | none |
 | AutoAnimate | @formkit/auto-animate | 0.11.0 | 2026-11-23 | MIT | none declared | none declared | 0 | 10.4 / 4.0 | [Bundlephobia API](https://bundlephobia.com/package/@formkit/auto-animate@0.11.0), 2026-12-05 |
 | React Spring | @react-spring/web | 10.1.2 | 2026-06-24 | MIT | ^16.8.0 or ^17.0.0 or ^18.0.0 or ^19.0.0 | none declared | 5 | 50.1 / 19.8 | [Bundlephobia API](https://bundlephobia.com/package/@react-spring/web@10.1.2), 2026-12-05 |
 | GSAP | gsap | 3.15.1 | 2026-11-04 | GSAP 'no charge' license | none declared | none declared | 0 | 69.0 / 26.8 | [Bundlephobia API](https://bundlephobia.com/package/gsap@3.15.1), 2026-12-05 |
@@ -88,7 +88,7 @@ Licenses come from the GitHub license field or the vendor's own page.
 | React Native Reanimated | react-native-reanimated | 4.9.0 | 2026-12-23 | MIT | any | 0.87 - 0.89 | 2 | not measured | none |
 | React Native Gesture Handler | react-native-gesture-handler | 3.5.2 | 2026-12-23 | MIT | any | any | 2 | not measured | none |
 | React Native Skia | @shopify/react-native-skia | 2.14.0 | 2026-10-01 | MIT | >=19.0 | >=0.78 | 6 | not measured | none |
-| lottie-react-native | lottie-react-native | 7.5.3 | 2026-12-23 | Apache-2.0 | >=19.2 | >=0.84 | 0 | not measured | none |
+| lottie-react-native | lottie-react-native | 7.5.4 | 2026-12-30 | Apache-2.0 | >=19.2 | >=0.84 | 0 | not measured | none |
 | Rive for React Native | rive-react-native | 9.8.6 | 2026-10-15 | MIT | any | any | 0 | not measured | none |
 | Swup | swup | 4.10.0 | 2026-09-03 | MIT | none declared | none declared | 2 | 25.9 / 9.0 | [Bundlephobia API](https://bundlephobia.com/package/swup@4.10.0), 2026-12-05 |
 | Barba.js | @barba/core | 2.10.3 | 2024-08-12 | MIT | none declared | none declared | 2 | 30.5 / 9.6 | [Bundlephobia API](https://bundlephobia.com/package/@barba/core@2.10.3), 2026-12-05 |
@@ -99,7 +99,7 @@ Licenses come from the GitHub license field or the vendor's own page.
 | tw-animate-css | tw-animate-css | 1.5.0 | 2026-12-15 | MIT | none declared | none declared | 0 | 29.9 / 2.2 | [Bundlephobia API](https://bundlephobia.com/package/tw-animate-css@1.5.0), 2026-12-19 |
 | Leva | leva | 0.10.1 | 2025-10-31 | MIT | ^18.0.0 or ^19.0.0 | none declared | 11 | 195.9 / 65.1 | [Bundlephobia API](https://bundlephobia.com/package/leva@0.10.1), 2026-12-05 |
 
-Data read on 2026-12-26 from the npm registry (version, publish date, license field, peer and runtime dependencies) and the Bundlephobia API (minified and gzip size of the whole package, default import, so tree-shaking can make real bundles smaller).
+Data read on 2027-01-02 from the npm registry (version, publish date, license field, peer and runtime dependencies) and the Bundlephobia API (minified and gzip size of the whole package, default import, so tree-shaking can make real bundles smaller).
 Not recorded: SSR support, Tailwind compatibility and other framework-specific behavior. These need a test in your own stack, so check the project docs. A license shown here is the npm field only. The license notes above and the LICENSE file in each repo decide.
 Not listed: native and built-in tools (SwiftUI, Jetpack Compose, Flutter, View Transition API, Web Animations API), which have no npm package.
 <!-- END generated:compat -->

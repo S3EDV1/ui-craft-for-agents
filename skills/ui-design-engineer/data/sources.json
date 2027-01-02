@@ -1,6 +1,6 @@
 {
- "_note": "Single source of truth for SOURCES.md, the Stitch tables and the compatibility table. Edit this file, then run python3 scripts/build_sources.py. Checked 2026-12-26.",
- "checked": "2026-12-26",
+ "_note": "Single source of truth for SOURCES.md, the Stitch tables and the compatibility table. Edit this file, then run python3 scripts/build_sources.py. Checked 2027-01-02.",
+ "checked": "2027-01-02",
  "stitch": {
   "repo": "https://github.com/google-labs-code/stitch-skills",
   "docs_index": "https://stitch.google.com/docs/skills/",
@@ -151,17 +151,14 @@
    "summary": "best for React component animation, layout animation, gestures, enter/exit. MIT, free. Optional paid Motion+ (one-time payment) adds premium components and tools.",
    "npm": {
     "npm": "motion",
-    "version": "15.0.3",
-    "published": "2026-12-15",
+    "version": "15.1.0",
+    "published": "2026-12-31",
     "license_field": "MIT",
     "peer_react": "^18.0.0 || ^19.0.0",
     "peer_react_native": null,
     "runtime_deps": 1,
-    "unpacked_kb": 1103,
-    "min_kb": 200.6,
-    "gzip_kb": 70.1,
-    "size_source": "Bundlephobia API",
-    "size_checked": "2026-12-19"
+    "unpacked_kb": 1098,
+    "size_error": "Bundlephobia build queue full on 2026-12-26 and 2027-01-02 (QueueFullError / QueueTimeoutError); size to be measured when the queue clears"
    }
   },
   {
@@ -346,7 +343,7 @@
     "peer_react_native": null,
     "runtime_deps": 0,
     "unpacked_kb": 18775,
-    "size_error": "Bundlephobia build queue full on 2026-12-26 (QueueFullError); size to be measured at the next review"
+    "size_error": "Bundlephobia build queue full on 2026-12-26 and 2027-01-02 (QueueFullError / QueueTimeoutError); size to be measured when the queue clears"
    }
   },
   {
@@ -455,13 +452,13 @@
    "summary": "Lottie on mobile. Apache-2.0, free.",
    "npm": {
     "npm": "lottie-react-native",
-    "version": "7.5.3",
-    "published": "2026-12-23",
+    "version": "7.5.4",
+    "published": "2026-12-30",
     "license_field": "Apache-2.0",
     "peer_react": ">=19.2",
     "peer_react_native": ">=0.84",
     "runtime_deps": 0,
-    "unpacked_kb": 288
+    "unpacked_kb": 289
    }
   },
   {

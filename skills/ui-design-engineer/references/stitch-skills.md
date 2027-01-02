@@ -1,6 +1,6 @@
 # Stitch skills: summary
 
-Short original summaries of Google Stitch's Agent Skills docs. The full text lives on Google's site, so read the source page when you need exact steps or options. Last checked: 2026-12-26.
+Short original summaries of Google Stitch's Agent Skills docs. The full text lives on Google's site, so read the source page when you need exact steps or options. Last checked: 2027-01-02.
 
 Skills are instructions for a coding agent (Gemini CLI, Claude Code, Cursor, Antigravity). They talk to Stitch through its MCP server. Google ships them as three plugins. The skills repo (https://github.com/google-labs-code/stitch-skills, Apache-2.0) packages **16 skills**: 6 in stitch-design, 5 in stitch-build, 5 in stitch-utilities. The docs reference page (checked 2026-12-19) lists all 16. When the two disagree, the GitHub repo is the source of truth for what exists.
 
